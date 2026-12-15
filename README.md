@@ -8,22 +8,22 @@ The paper compares four ways of dividing the design, building and financing of I
 
 | File | What it is |
 |---|---|
-| `Paper Analysis - DTIA Fall 2026.xlsx` | Every number in the paper's comparison. Tabs: **Inputs** (each input with its source), **Evidence** (the eleven-programme delay and cost panel), **HeadToHead** (the four configurations and the effect of each single change), **Sensitivity** (the robustness checks quoted in the paper), **Engines** (the F404 delivery record), **Checks**. |
-| `HAL Financial Model (Consolidated) - DTIA Fall 2026.xlsx` | A three-statement model of Hindustan Aeronautics Ltd (HAL), built from its stock-exchange filings and annual reports since listing (FY19 onward) and reconciled to the audited totals. It also holds the Tejas Mk1A delivery series behind Figure 1. |
-| `references.ris` | The 128 sources the paper cites or the workbooks use, in RIS format. |
-| `verify.py` | One script that recomputes both workbooks from their inputs and checks that every source ID they use is in `references.ris`. |
+| `Paper Analysis - DTIA Fall 2026.xlsx` | Every number in the paper's comparison. Tabs: **README**, **HeadToHead** (the four configurations and the effect of each single change, the paper's Table 1), **Inputs** (each input with its source), **Evidence** (the 12-programme delay and cost panel, with the source of each planned and actual date), **Sensitivity** (the robustness checks quoted in the paper), **Engines** (the F404 delivery record), **Checks** (nine checks and one information row). |
+| `HAL Financial Model (Consolidated) - DTIA Fall 2026.xlsx` | A three-statement model of Hindustan Aeronautics Ltd (HAL), built from its stock-exchange filings and annual reports since its listing in 2018 and reconciled to the audited totals. Its Sensitivities tab holds the Tejas Mk1A delivery series plotted in Figure 1. Its README tab lists the tabs the paper uses. |
+| `references.ris` | The 124 sources that the paper cites or the workbooks use, in RIS format. |
+| `verify.py` | One script that recomputes both workbooks from their inputs, checks the panel's grades and the figures printed in the paper, and checks that every source ID the workbooks use is in `references.ris`. |
 | `figures.py` and `figures/` | The script that draws Figures 1 and 2 from the workbooks, and the two images. |
 
 ## Sources
 
 Import `references.ris` into Zotero with File > Import. Each record carries:
 
-- its source ID (for example `H41`) in the ID field and in the note, which is the ID the workbooks cite;
-- a tag for its grade: *Verified*, *Verified as reporting (attribute in the sentence)*, *Citation verified*, *Secondary (do not cite for a claim)* or *Unverified*;
-- a tag saying whether the paper cites it or only a workbook uses it;
+- its source ID (for example `H41`) in the ID field and in the note, which is the ID the workbooks cite,
+- a tag for its grade, in the words the file uses: *Verified*, *Verified as reporting (attribute in the sentence)*, *Citation verified* or *Secondary (do not cite for a claim)*,
+- a tag saying whether the paper cites it (*Cited in paper*, 92 records) or only a workbook uses it (*Used in workbook only*, 32 records),
 - an abstract saying what the source gives.
 
-The records were generated from the author's working source list. Author and outlet fields were parsed automatically, so check a record in Zotero before you cite from it.
+A Verified source may carry a claim in the paper without attribution. A Verified-as-reporting source is attributed in the sentence. A Citation-verified source has a confirmed reference, but its text was not re-read for the paper. A Secondary source carries no claim. Undated web pages carry their access date in place of a publication date.
 
 ## Reproducing the checks and figures
 
@@ -34,17 +34,67 @@ python3 verify.py
 python3 figures.py
 ```
 
-On 14 December 2026 `verify.py` passed 55 of 55 tests. The script reads cached formula values. If you edit a workbook, recalculate it in Excel or LibreOffice before you run it.
+On 14 December 2026 `verify.py` passed 68 of 68 tests. The script reads cached formula values. If you edit a workbook, recalculate it in Excel or LibreOffice before you run it.
+
+The output ends with a short "Reminders (not tests)" section. These lines are not failures. "ok" marks a known gap that is within tolerance. "FLAG" marks an evidence date that should be checked again later, such as the Mk1A deliveries due by 31 March 2027.
+
+## Where each number in the paper lives
+
+PA is the Paper Analysis workbook and HAL the HAL Financial Model. Percentages and years are stored as decimals and rounded in the paper.
+
+| Figure in the paper | Workbook, tab, cell |
+|---|---|
+| Overrun tested: 31.8 percent | PA, Evidence I24 (also Inputs C5, input I02) |
+| Overrun in rupees: Rs 4,768 crore | PA, HeadToHead B7 |
+| AMCA outlay: Rs 15,000 crore | PA, Inputs C4 (I01) |
+| Assumption 1: one third of the overrun accepted by the Ministry | PA, Inputs C6 (I03) |
+| Illustrative fee in Configuration A: 10 percent | PA, Inputs C19 (I16) |
+| Tax rate 25.168 percent, government stake in HAL 71.64 percent | PA, Inputs C7 and C8 (I04, I05) |
+| BEML 30 percent of the consortium, government 54.03 percent of BEML, state stake 16.2 percent | PA, Inputs C9, C10 and C11 (I06 to I08) |
+| Share of a cost-plus fee the state recovers: about 79 percent | PA, Checks C10 (information row) |
+| Configuration A: 102 percent of the overrun, Rs 4,869 crore | PA, HeadToHead B8 and B9 |
+| Configuration A: Ministry's bill Rs 20,244 crore (Rs 5,244 crore on the overrun) | PA, HeadToHead B10 (B10 minus Inputs C4) |
+| Configuration A at a zero fee: 100 percent and Rs 19,768 crore | PA, HeadToHead B28 and B29 (the A to B changes at a zero fee are in B30 and B31) |
+| Configuration B: 86 percent, bill Rs 16,589 crore | PA, HeadToHead C8 and C10 |
+| Overrun the contractor finances: Rs 3,178 crore, 6.9 percent of HAL's cash | PA, HeadToHead C11 and C13 |
+| A to B: −16 percentage points, bill −Rs 3,655 crore | PA, HeadToHead B21 and C21 |
+| Configurations C and D: 44 percent, and B to C −42 percentage points | PA, HeadToHead D8, E8 and B22 |
+| Unsecured advance: Rs 2,250 crore (15 percent advance) | PA, HeadToHead B14, Inputs C13 (I10) |
+| HAL cash and deposits: Rs 46,197 crore | PA, Inputs C15 (I12), and HAL, KPIs I27 |
+| AMCA first-flight target: September 2028 | PA, Inputs C16 (I13, coded 2028.71) |
+| Years late, split programmes: mean 3.88 (n = 5), median 2.8 | PA, Evidence I18, I19 and I20 |
+| Years late, aligned programmes: mean 1.56 (n = 7), median 1.0 | PA, Evidence I21, I22 and I23 |
+| Gap from C to D: 2.3 years, first flight August 2032 (A to C) and April 2030 (D) | PA, HeadToHead E23, B17 and E17 |
+| Gap on medians: 1.8 years | PA, Sensitivity E5 |
+| Without India: split 1.4, aligned 1.65, gap −0.25 | PA, Sensitivity C6, D6 and E6 |
+| Sweden's Gripen E/F left out: aligned 0.60, gap 3.3, and without India 0.52 and 0.9 | PA, Sensitivity D7, E7, D8 and E8 |
+| Brazil's Gripen E/F coded aligned: split 4.35, aligned 1.61, gap 2.7, and without India 0.8, 1.70 and −0.9 | PA, Sensitivity C9, D9, E9, C10, D10 and E10 |
+| HJT-36 added at 7.3 years: aligned 2.28, gap 1.6 | PA, Sensitivity C14, D11 and E11 |
+| Each programme's years late (Table A1) | PA, Evidence I4 to I15 |
+| Cost growth: LCA 75 percent, T129 19 percent, Gripen E/F 2 percent, KF-21 −5 percent | PA, Evidence J6, J5, J4 and J11 |
+| Split mean cost growth without the LCA: about 10 percent | PA, Evidence I26 (10.2 percent) |
+| F404 engines: 99 ordered, 16 delivered by 7 December 2026, 58 due, about 8.8 a year, 113 more ordered | PA, Engines C4, C9, C8, C10, C11 and C12 |
+| Mk1A orders: 83 and 97 aircraft | HAL, Sensitivities B52 and B55 |
+| 51 Mk1A due by 31 March 2027 | HAL, Sensitivities E78 |
+| Projection: about nine engines a year, 99 aircraft by 2035–36 | HAL, Control D18 and Sensitivities N73 |
+| Contract schedule and capacity plan: 180 by 2033–34 | HAL, Sensitivities L78 and L98 |
+| Liquidated damages: cap 10 percent, Mk1A exposure Rs 1,927 crore, provisions Rs 1,814 crore, charged in 2025–26 Rs 722 crore | HAL, Control D21 and Sensitivities B94, B64 and B65 |
+| Revenue from operations 2025–26: Rs 33,089 crore | HAL, Sensitivities I33 |
+| Repair, overhaul and spares 62.5 percent (peak 70.3 percent in 2022–23), new aircraft, helicopters and engines 29 percent | HAL, Rev_Mix_A J38, G38 and J35 |
+| Customer advances Rs 73,936 crore, 2.2 times revenue | HAL, KPIs I24 and I26 |
+| Interest on deposits: 24.4 percent of profit before tax | HAL, Control C33 |
+| Order book Rs 254,538 crore, 7.7 years of revenue | HAL, Company_Stats K25 and K26 |
 
 ## Notes and limitations
 
-- **Two labelled assumptions.** Every input is sourced except two assumptions, both marked on the Inputs tab:
+- **Two labelled assumptions and one illustrative input.** Every input is sourced except these three, all marked on the Inputs tab:
   - The Ministry of Defence accepts one third of any overrun as scope change. The risk ranking holds for any value from 0 to 100 percent.
   - The AMCA slips like the panel average for programmes with the same design-build arrangement.
-- **Data as of 11 to 14 December 2026.** The AMCA award is reported and has not been officially announced. The request for proposals is not public, so the fixed price in Configurations B to D is a modelling choice.
-- **The panel is small.** It has eleven programmes, India's own programmes make up most of the split cases, and the aligned cases are mostly trainers. The Sensitivity tab shows how far the delay gap moves under other codings. The paper treats the delay result as an association.
-- **Use of AI.** An AI assistant (Claude, Anthropic) was used to transcribe HAL's filings, build the workbooks, write the scripts, search for and grade sources, and draft the figures. The same assistant wrote `verify.py`, so it checks internal arithmetic only. It cannot show whether the inputs are true. The independent checks are the HAL model's reconciliation to audited totals and the author's figure-by-figure check against sources. The paper's appendix gives the full disclosure.
+  - The fee on extra cost under cost-plus is set at 10 percent. It changes only the level of Configuration A.
+- **Data as of 11 to 14 December 2026.** The panel is coded to 11 December 2026. The workbooks and the source file are dated 14 December 2026. The AMCA award is reported and has not been officially announced. The request for proposals is not public, so the fixed price in Configurations B to D is a modelling choice.
+- **The panel is small.** It has 12 programmes. India's own programmes make up three of the five split cases, and four of the seven aligned cases are trainers or light attack aircraft. Without India's programmes the delay gap reverses on the base coding. The Sensitivity tab shows how far the gap moves under other codings.
+- **Use of AI.** An AI assistant (Claude, Anthropic) was used to transcribe HAL's filings, build the workbooks, write the scripts, search for and grade sources, and draft the figures. The same assistant wrote `verify.py`, so it checks internal arithmetic and the consistency of the source file. It cannot show whether the inputs are true. The independent checks are the HAL model's reconciliation to audited totals and the author's figure-by-figure check against sources. The paper's appendix gives the full disclosure.
 
 ## Citation
 
-Kit Kumar, "Dividing Up India's Fighter Pipeline: Data and Analysis," GitHub repository, December 2026.
+Kit Kumar, "Dividing Up India's Fighter Pipeline: Data and Analysis," GitHub repository, December 2026, https://github.com/kitisathreat/dividing-up-indias-fighter-pipeline.
