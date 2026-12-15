@@ -10,7 +10,7 @@ AB  - History (formed 1969, privatised 1994); golden share veto incl. defense pr
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID BK05. Status: Verified. Date as recorded: 2003-06-30. Used in: Comparative Cases.
+N1  - Source ID BK05. Grade: Verified.
 ER  - 
 
 TY  - ELEC
@@ -25,7 +25,7 @@ AB  - SEK 39.3bn, 28 single-seat + 8 two-seat; deliveries 2019-2024; Embraer 'le
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID BK14. Status: Verified. Date as recorded: 2014-10-27. Used in: Comparative Cases.
+N1  - Source ID BK14. Grade: Verified.
 ER  - 
 
 TY  - ELEC
@@ -40,21 +40,21 @@ AB  - 11 aircraft handed over to date; 14 more to be built in Brazil after the f
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID BK15. Status: Verified. Date as recorded: 2026-03-25. Used in: Comparative Cases.
+N1  - Source ID BK15. Grade: Verified.
 ER  - 
 
 TY  - ELEC
 ID  - BK17
 AU  - Korea Aerospace Industries,
-TI  - 연혁 (Company history timeline, image-based)
+TI  - 연혁 [Company History]
 PY  - 2026
 UR  - https://www.koreaaero.com/KO/Company/History.aspx
 M3  - Company
-AB  - Founding meeting 1999-10-01; KF-16 follow-on contract 2000-07-07; KT-1 first production flight/rollout 2000; T-50 first flight 2002-08-20; T-50 production No.1 2005-08-30; FA-50 first flight 2011-05-04; IPO 2011-06-30; KF-X preferred bidder 2015-03-30; KF-21 first flight 2022-07-19; first KF-21 production contract 2024-06-25; production No.1 rollout 2026-03-25; exports (Indonesia, Thailand, Peru,
+AB  - Founding meeting 1999-10-01; KF-16 follow-on contract 2000-07-07; KT-1 first production flight/rollout 2000; T-50 first flight 2002-08-20; T-50 production No.1 2005-08-30; FA-50 first flight 2011-05-04; IPO 2011-06-30; KF-X preferred bidder 2015-03-30; KF-21 first flight 2022-07-19; first KF-21 production contract 2024-06-25; production No.1 rollout 2026-03-25; exports (Indonesia, Thailand, Peru, Poland).
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID BK17. Status: Verified. Date as recorded: 2026. Used in: Comparative Cases. Verification note: 3 Nov 2026 review: 'T-50 production No.1 2005-08-30' is the first production aircraft's rollout/milestone, not a delivery: first deliveries to the ROKAF were in December 2005 (BK40, Lockheed Martin release).
+N1  - Source ID BK17. Grade: Verified. Image-based timeline.
 ER  - 
 
 TY  - NEWS
@@ -70,7 +70,7 @@ AB  - Contract expected ~28 Dec 2015; development 8.5tn won; +10tn won to produc
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID BK19. Status: Verified as reporting. Date as recorded: 2015-12-24. Used in: Comparative Cases. Verification note: Korea Times (Jun Ji-hye, 24 Dec 2015): signing expected around 28 Dec; development 8.5tn won; +10tn for 120 by 2032; Indonesia 20% (~1.7tn). Matches. No DAPA original located. | Status was: Secondary
+N1  - Source ID BK19. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -86,7 +86,7 @@ AB  - Programme 8.1tn won trimmed to 7.6tn; shares govt 60/KAI 20/Indonesia 20; 
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID BK20. Status: Verified as reporting. Date as recorded: 2024-08-16. Used in: Comparative Cases. Verification note: Confirms 8.1tn to 7.6tn, govt 60/KAI 20/Indonesia 20, Indonesia 1.6tn to 0.6tn, June 2024 1.96tn deal for 20, and 120 by 2032. The 20 are 'through 2027' and first production aircraft is due late 2026. DART/DAPA originals not reachable. | Title was: Indonesia's KF-21 cost share cut (DAPA approval) | Status was: Secondary | 3 Nov 2026 review: Opened (Jung Min-ho, 16 Aug 2024): 8.1tn -> 7.6tn; 60/20/
+N1  - Source ID BK20. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -94,14 +94,14 @@ ID  - BK21
 TI  - 정부, KF-21 인니 분담금 1조원 삭감 수용 가닥
 T2  - News1
 PY  - 2024
-DA  - 2024/08/05/
+DA  - 2024/05/08/
 UR  - https://v.daum.net/v/20240508114521608
 M3  - Press
 AB  - 2015-26 system development ~8.1tn won; govt 4.9tn (60%), Indonesia and KAI 1.6tn each (20%); Indonesia to pay 0.6tn total.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID BK21. Status: Verified as reporting. Date as recorded: 2024-05-08. Used in: Comparative Cases. Verification note: News1 via Daum (Park Eung-jin, 8 May 2024 11:45) confirms the 2015-26 development cost of ~8.1tn and govt 4.9tn (60%). Indonesia and KAI each 1.6tn (20%); Indonesia proposes 0.6tn total (0.4tn paid + 0.2tn). | Status was: Secondary
+N1  - Source ID BK21. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -117,7 +117,7 @@ AB  - First serial KF-21 delivered 22 Sep 2026; 20 Block I first batch (1.9tn wo
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID BK22. Status: Verified as reporting. Date as recorded: 2026-09-23. Used in: Comparative Cases. Verification note: Confirms first serial KF-21 (Block I two-seat, tail 001) delivered 22 Sep 2026 at Yecheon. Also confirms the 1.9tn won contract for 20 Block I, 40 Block I by 2028 and 80 Block II by 2032. | Author / institution was: The Aviationist | Status was: Secondary | 3 Nov 2026 review: Opened (Satam, 23 Sep 2026): first serial KF-21 (Block I, tail 001) delivered 22 Sep 2026 at Yecheon; 1.9tn won award for f
+N1  - Source ID BK22. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - ELEC
@@ -132,7 +132,7 @@ AB  - KAI prime contractor, LM principal subcontractor; ROKAF plans 94; flight t
 KW  - Verified
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID BK28. Status: Verified. Date as recorded: 2005-06-14. Used in: Comparative Cases.
+N1  - Source ID BK28. Grade: Verified.
 ER  - 
 
 TY  - ELEC
@@ -147,7 +147,7 @@ AB  - First production contract Dec 2003; ~50 more T-50/TA-50 Dec 2006; >70 orde
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID BK29. Status: Verified. Date as recorded: 2006-12-13. Used in: Comparative Cases.
+N1  - Source ID BK29. Grade: Verified.
 ER  - 
 
 TY  - NEWS
@@ -155,14 +155,14 @@ ID  - BK30
 TI  - KAI rolls out first T-50 Golden Eagle trainer
 T2  - Flight International
 PY  - 2001
-DA  - 2001/06/11/
+DA  - 2001/11/06/
 UR  - https://www.flightglobal.com/kai-rolls-out-first-t-50-golden-eagle-trainer-/40184.article
 M3  - Press
 AB  - Rollout 31 Oct 2001; designed with LM technical assistance as offset for earlier F-16 sale.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID BK30. Status: Verified as reporting. Date as recorded: 2001-11-06. Used in: Comparative Cases. Verification note: Flight 6 Nov 2001: rollout 31 Oct 2001 at Sachon, 'designed and built with technical assistance from Lockheed Martin as part of the offset deal' linked to the F-16 sale. Matches. | Status was: Secondary
+N1  - Source ID BK30. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - ELEC
@@ -177,12 +177,12 @@ AB  - First two production T-50s delivered to the ROKAF in December 2005; eight 
 KW  - Verified
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID BK40. Status: Verified. Date as recorded: 2006-02-22. Used in: Comparative Cases. Verification note: 3 Nov 2026 review: Opened: 'In December 2005 ... delivered the first two production T-50 Golden Eagle supersonic trainers to the Republic of Korea Air Force'; release date from URL (Asian Aerospace 2006). Company release of the prime's partner = primary for the delivery fact. Added at the Comparative Cases reviewer's request.
+N1  - Source ID BK40. Grade: Verified.
 ER  - 
 
 TY  - NEWS
 ID  - BZ09
-TI  - Embraer (ALX development status)
+TI  - Embraer [ALX development status]
 T2  - Flight International
 PY  - 1996
 DA  - 1996/10/23/
@@ -192,7 +192,7 @@ AB  - ALX development contract Aug 1995; two EMB-312H demonstrators; production 
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID BZ09. Status: Verified as reporting. Date as recorded: 1996-10-23. Used in: Comparative Cases (deep pass). Verification note: Opened. FlightGlobal 23 Oct 1996: Aug 1995 development contract; two EMB-312H demonstrators; 100-aircraft contract expected 'around the time the second prototype is flown'. | Status was: Secondary
+N1  - Source ID BZ09. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -205,9 +205,9 @@ UR  - https://www.flightglobal.com/brazilian-air-force-orders-76-alxs-/39107.art
 M3  - Press
 AB  - US$380m contract for 76 ALX (25 single-seat, 51 two-seat) + 23 options (body paywalled).
 KW  - Verified as reporting (attribute in the sentence)
-KW  - Used in workbook only
+KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID BZ10. Status: Verified as reporting. Date as recorded: 2001-08-14. Used in: Comparative Cases (deep pass). Verification note: Opened. FlightGlobal 14 Aug 2001: $380m for 76 ALX, 25 single-seat and 51 twin-seat, options for 23 more. Searched for an Embraer filing or FAB primary but found none. | Status was: Secondary
+N1  - Source ID BZ10. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -220,9 +220,9 @@ UR  - https://flightglobal.com/brazil-accepts-first-super-tucano-/52179.article
 M3  - Press
 AB  - First A/AT-29 ALX delivered to FAB 18 Dec 2003 at Gavião Peixoto.
 KW  - Verified as reporting (attribute in the sentence)
-KW  - Used in workbook only
+KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID BZ11. Status: Verified as reporting. Date as recorded: 2003-12-23. Used in: Comparative Cases (deep pass). Verification note: FlightGlobal 23 Dec 2003 (paywalled; checked via the page's description): first A/AT-29 delivered at Gavião Peixoto on 18 Dec. No Embraer/FAB primary found. | Status was: Secondary
+N1  - Source ID BZ11. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - ELEC
@@ -235,15 +235,15 @@ UR  - https://www.sec.gov/Archives/edgar/data/1117603/000127528705002381/ee2946.
 M3  - Company
 AB  - Net sales, net income, R&D 2000-04; deliveries 2000-04; employees 2002-04; geographic sales; defence 10.6% of 2004 sales; first AL-X delivery Dec 2003, 7 more in 2004; 76 firm + 23 options.
 KW  - Verified
-KW  - Used in workbook only
+KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID BZ13. Status: Verified. Date as recorded: 2005-06-30. Used in: Comparative Cases (deep pass).
+N1  - Source ID BZ13. Grade: Verified.
 ER  - 
 
 TY  - RPRT
 ID  - BZ15
 AU  - Comando da Aeronáutica,
-TI  - Relatório de Gestão 2025 (dated Brasília, 19 Jan 2026; copy hosted by Poder Aéreo, no gov.br copy found)
+TI  - Relatório de Gestão 2025
 PY  - 2026
 DA  - 2026/01/19/
 UR  - https://www.aereo.jor.br/wp-content/uploads//2026/07/Relatorio-COPAC-2025.pdf
@@ -252,7 +252,7 @@ AB  - Contract-level planned vs actual for KC-X (14 Apr 2009, R$3.03bn, end 2016
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID BZ15. Status: Verified. Date as recorded: 2026-01-19. Used in: Comparative Cases (deep pass).
+N1  - Source ID BZ15. Grade: Verified. Dated Brasília, 19 January 2026. Copy hosted by Poder Aéreo.
 ER  - 
 
 TY  - RPRT
@@ -267,12 +267,12 @@ AB  - Slide labels: KC-390 '9 anos de atraso', F-X2 '8 anos de atraso', attribut
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID BZ18. Status: Verified. Date as recorded: 2025-09-09. Used in: Comparative Cases (deep pass). Verification note: Senate document opened: KC-390 '9 anos de atraso', F-X2 '8 anos', KC-390 28->19 and F-X2 36 (unchanged), +18.60%/+13.43%. Slides do not state the causes; the link to budget comes from the hearing (PEC 55/2023). Hearing 9 Sep 2025 (e-Cidadania). | Date was: undated (c.2025, refers to 12th amendment 2025) | Author / institution was: Comando da Aeronáutica presentation to Senado Federal CRE (PEC 55/2
+N1  - Source ID BZ18. Grade: Verified.
 ER  - 
 
 TY  - NEWS
 ID  - CH39
-TI  - J-10 photo caption (lead units named 1984; approval Jan 1986)
+TI  - J-10 Fighter [photo caption]
 T2  - China News Service
 PY  - 2013
 DA  - 2013/03/29/
@@ -282,7 +282,7 @@ AB  - COSTIND/SPC picked 611 + CAC May 1984; State Council/CMC approval Jan 1986
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID CH39. Status: Verified. Date as recorded: 2013-03-29. Used in: Comparative Cases (China pass).
+N1  - Source ID CH39. Grade: Verified.
 ER  - 
 
 TY  - CHAP
@@ -303,7 +303,7 @@ AB  - Kit's assigned reading; repository record only (no full text; HAL hal-0214
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID FU22. Status: Verified (text read). Date as recorded: 2019. Used in: Comparative Cases. Verification note: OSKAR Bordeaux record (full view) confirms Belin, Malizard, Masson, 'French Defence Industry', in The Economics of the Global Defence Industry (Taylor & Francis/Routledge, 2019), HAL hal-02145117; Routledge lists book (Hartley & Belin eds, ISBN 9781138608092). Text not read. | Status was: Not accessed | 12 Dec 2026: course-folder PDF read; p. 152: separation of the DGA's industrial and state activ
+N1  - Source ID FU22. Grade: Verified.
 ER  - 
 
 TY  - ELEC
@@ -318,7 +318,7 @@ AB  - Turnover (total sales, standalone) Rs 30,105 crore (FY24: Rs 28,162 crore)
 KW  - Verified
 KW  - Used in workbook only
 KW  - Topic: HAL
-N1  - Source ID H02. Status: Verified. Date as recorded: Jul 2025. Used in: Revenue, order book and R&D series. Verification note: 3 Nov 2026 review: PDF text-searched: 'turnover of Rs 30,105 Crore for FY 2024-25'; Order Book Rs 1,89,30,200 lakh at 31 Mar 2025; R&D Rs 2,482 crore = 8.25% of turnover - confirmed. Correction: 30,105 is TURNOVER, not revenue from operations (Rs 30,98,092 lakh per AR 2025-26 comparatives). 'What it gives' corrected.
+N1  - Source ID H02. Grade: Verified.
 ER  - 
 
 TY  - RPRT
@@ -329,11 +329,11 @@ PY  - 2021
 DA  - 2021/02/03/
 UR  - https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1694844
 M3  - Primary — government release
-AB  - 73 Mk1A fighters and 10 Mk1 trainers; first 3 aircraft in year three then 16 a year; indigenous content 50% rising to 60%. Headline value 'Rs 48,000 crore' does not reconcile with the components given (Rs 45,696 crore + Rs 1,202 crore).
+AB  - 73 Mk1A fighters and 10 Mk1 trainers; first 3 aircraft in year three then 16 a year; indigenous content 50% rising to 60%. Headline value 'Rs 48,000 crore' does not reconcile with the components given (Rs 45,696 crore + Rs 1,202 crore). MoD signed 83 Mk1A after CCS approval (13 Jan 2021)
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H03. Status: Verified. Date as recorded: 3 Feb 2021. Used in: Schedule-versus-delivery comparison. Verification note: 3 Nov 2026 review: PIB opened: 'close to Rs. 48,000 crores'; 73 Mk1A + 10 Mk1 trainers; Rs 45,696 cr + Rs 1,202 cr; first 3 in year three then 16 a year; IC 50% rising to 60% - confirmed.
+N1  - Source ID H03. Grade: Verified. Also recorded earlier as RF04.
 ER  - 
 
 TY  - RPRT
@@ -344,11 +344,11 @@ PY  - 2025
 DA  - 2025/09/25/
 UR  - https://www.pib.gov.in/PressReleasePage.aspx?PRID=2171108
 M3  - Primary — government release
-AB  - 68 fighters and 29 twin-seaters; Rs 62,370 crore excluding taxes; over 64% indigenous; deliveries from 2027-28 over six years.
+AB  - 68 fighters and 29 twin-seaters; Rs 62,370 crore excluding taxes; over 64% indigenous; deliveries from 2027-28 over six years. MoD signed the 97 Mk1A contract (S4 signatory)
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H04. Status: Verified. Date as recorded: 25 Sep 2025. Used in: Shows orders growing while deliveries stall. Verification note: 3 Nov 2026 review: PIB opened: 97 (68 fighters + 29 twin seaters); 'over Rs. 62,370 crore (excluding taxes)'; IC over 64%; deliveries from 2027-28 over six years - confirmed.
+N1  - Source ID H04. Grade: Verified. Also recorded earlier as RF01.
 ER  - 
 
 TY  - RPRT
@@ -363,7 +363,7 @@ AB  - Nashik adds 8 aircraft a year for 24 a year in total; Nashik also provides
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H05. Status: Verified. Date as recorded: 17 Oct 2025. Used in: Capacity is not the binding constraint. Verification note: 3 Nov 2026 review: PIB opened: third line 'can produce eight aircraft per annum'; 'total production capacity of 24 aircraft per year' (HAL-wide); Nashik overhauled 'more than 1,900 military aircraft' of all types (not Su-30MKI alone) - confirmed with that nuance.
+N1  - Source ID H05. Grade: Verified.
 ER  - 
 
 TY  - RPRT
@@ -374,11 +374,11 @@ PY  - 2025
 DA  - 2025/05/27/
 UR  - https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2131528
 M3  - Primary — government release
-AB  - ADA implements; public and private firms compete on an equal footing, alone or in consortia.
+AB  - ADA implements; public and private firms compete on an equal footing, alone or in consortia. ADA executes AMCA through industry partnership; public and private eligible
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H06. Status: Verified. Date as recorded: 27 May 2025. Used in: The policy turn away from HAL.
+N1  - Source ID H06. Grade: Verified. Also recorded earlier as RF06.
 ER  - 
 
 TY  - NEWS
@@ -393,21 +393,7 @@ AB  - HAL failed the EoI: an order book above three times turnover scores zero, 
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H07. Status: Verified as reporting; sourced to an unnamed defence official. Date as recorded: 4 Feb 2026. Used in: The state's own judgement on HAL's capacity.
-ER  - 
-
-TY  - RPRT
-ID  - H08
-AU  - Comptroller and Auditor General of India,
-TI  - Design and Manufacture of Light Combat Aircraft, Report 17 of 2015, Chapter II (Project Progress) - file is named chapter_5 on cag.gov.in
-PY  - 2015
-UR  - https://cag.gov.in/uploads/download_audit_report/2015/Union_Performance_Defense_Design__Manufacture_Light_Combat%20Aircraft_17_2015_chapter_5.pdf
-M3  - Primary — audit
-AB  - HAL built facilities for 4 aircraft a year against 8 sanctioned; limited-series aircraft 4–51 months late, each to a different configuration as ADA changed the design; ADA used aircraft for its own testing.
-KW  - Verified
-KW  - Used in workbook only
-KW  - Topic: HAL
-N1  - Source ID H08. Status: Verified — PDF located. Date as recorded: 2015. Used in: Separates the ADA/HAL split from HAL's own capacity. Verification note: 3 Nov 2026 review: PDF opened: the file is Chapter II (paras 2.1-2.3), not ch. 5. Table II (para 2.2, p.10): facilities created at HAL 'only for manufacture of four aircraft' against 8 a year; seven LSP aircraft Apr 2007-Mar 2013 'with a delay ranging from 4 to 51 months, mainly due to design changes by ADA'; ADA used the LSPs for flight testing - confirmed. Title corrected.
+N1  - Source ID H07. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - RPRT
@@ -422,7 +408,7 @@ AB  - About Rs 13,500 crore; built at Nashik; 62.6% indigenous content.
 KW  - Verified
 KW  - Used in workbook only
 KW  - Topic: HAL
-N1  - Source ID H10. Status: Verified via mirror; find the PIB original. Date as recorded: 12 Dec 2024. Used in: Licence build continues alongside the indigenous programme.
+N1  - Source ID H10. Grade: Verified.
 ER  - 
 
 TY  - NEWS
@@ -438,13 +424,14 @@ AB  - 38 of 40 Mk1 delivered (all 32 fighters, 6 of 8 trainers); the remaining t
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: HAL
-N1  - Source ID H11. Status: Verified as reporting. Date as recorded: 8 Sep 2025. Used in: Delivery record. Verification note: Opened. 38/40 Mk1 delivered (32/32 fighters, 6/8 trainers) confirmed. Article gives NO reason for the 2 outstanding trainers; engine-supply delay is cited for Mk1A, not these trainers. Drop that clause. | Title was: IAF set to welcome first 2 Tejas Mk1As; earlier order of 40 Mk1 yet to be completed | Author / institution was: ThePrint | Status was: Secondary
+N1  - Source ID H11. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
 ID  - H13
-TI  - Tejas Mk1A Review Pushed to June Over Integration Challenges (current headline)
-T2  - Quwa Team
+AU  - Quwa Team,
+TI  - Tejas Mk1A Review Pushed to June Over Integration Challenges
+T2  - Quwa
 PY  - 2026
 DA  - 2026/05/22/
 UR  - https://quwa.org/india-defence-news/hal-iaf-tejas-mk1a-review-pushed-to-june-as-radar-engine-and-weapons-integration-challenges-compound/
@@ -453,7 +440,7 @@ AB  - About 30 airframes built against 6 engines received versus 16 a year plann
 KW  - Secondary (do not cite for a claim)
 KW  - Used in workbook only
 KW  - Topic: HAL
-N1  - Source ID H13. Status: Secondary — trade outlet, treat with care. Date as recorded: 22 May 2026. Used in: The competing explanations for the delay. Verification note: Opened (22 May 2026). ~30 airframes built/flown/tested, 6 F404s received, 16/yr planned; radar (EL/M-2052), EW, mission computer, Astra issues all present. Integration detail rests on unnamed sources. | Title was: HAL/IAF Tejas Mk1A review pushed to June as radar, engine and weapons integration challenges compound | Author / institution was: Quwa
+N1  - Source ID H13. Grade: Secondary (do not cite for a claim).
 ER  - 
 
 TY  - NEWS
@@ -469,7 +456,7 @@ AB  - 'I am just not confident of HAL, which is a very wrong thing to happen'; '
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H15. Status: Verified as reporting. Date as recorded: 11 Feb 2025. Used in: Quotable evidence of the relationship. Verification note: Opened (11 Feb 2025). Both quotes verbatim; 11 Mk1A promised by his visit, none ready, confirmed. | Title was: Overheard at Aero India: IAF chief A.P. Singh says not confident of HAL | Author / institution was: ThePrint | Status was: Secondary — remarks caught on video
+N1  - Source ID H15. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -485,13 +472,13 @@ AB  - Air Chief Marshal A.P. Singh at the Subroto Mukerjee Seminar.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H16. Status: Verified as reporting. Date as recorded: 7 Jan 2025. Used in: Framing quote. Verification note: Opened ThePrint: 21st Subroto Mukerjee Seminar, 'Technology delayed is technology denied' confirmed. Business Standard version not checked. | Title was: IAF chief on the pace of Tejas production: 'technology delayed is technology denied' | Date was: 7–8 Jan 2025 | Author / institution was: ThePrint / Business Standard | Status was: Secondary
+N1  - Source ID H16. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - RPRT
 ID  - H30
 AU  - Press Information Bureau,
-TI  - DAP 2026 proposes transformative leap in India's defence procurement framework (PRID 2227775)
+TI  - DAP 2026 Proposes Transformative Leap in India’s Defence Procurement Framework
 PY  - 2026
 DA  - 2026/02/13/
 UR  - https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2227775
@@ -500,7 +487,7 @@ AB  - Official announcement of the DRAFT DAP 2026. Procurement categories cut fr
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H30. Status: Verified. Date as recorded: 13 Feb 2026. Used in: Justification section; establishes draft status and date.
+N1  - Source ID H30. Grade: Verified. PIB release PRID 2227775.
 ER  - 
 
 TY  - RPRT
@@ -515,7 +502,7 @@ AB  - Indigenous design qualifies "only where the Indian entity owns the design 
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H31. Status: Verified (analysis of the draft). Date as recorded: 1 Mar 2026. Used in: Design authority as a procurement category.
+N1  - Source ID H31. Grade: Verified.
 ER  - 
 
 TY  - NEWS
@@ -530,7 +517,7 @@ AB  - Mk1 order of 40 complete with the final two trainers in Sept 2026. 27 Mk1A
 KW  - Secondary (do not cite for a claim)
 KW  - Used in workbook only
 KW  - Topic: HAL
-N1  - Source ID H33. Status: Secondary — aggregator, no byline. Date as recorded: 19 Sep 2026. Used in: Airframes built versus aircraft delivered. Verification note: Opened (19 Sep 2026). All 40 Mk1 done (last 2 trainers Sep 2026), 27 Mk1A built, 10 F404s, zero Mk1A delivered, first delivery by Dec 2026 (per HAL CMD) all present. Low-reliability site; corroborate. | Title was: Final Tejas Mk-1 delivery highlights urgent need for Mk-1A induction | Author / institution was: Indian Defence News | Status was: Secondary | 3 Nov 2026 review: No primary for the 27-ai
+N1  - Source ID H33. Grade: Secondary (do not cite for a claim).
 ER  - 
 
 TY  - NEWS
@@ -545,27 +532,13 @@ AB  - HAL chairman D.K. Sunil on the EoI criteria: "The EoI says if a company's 
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H35. Status: Verified as reporting. Date as recorded: Feb 2026. Used in: The argument that HAL has too much work, not too little money. Verification note: Sunil quote present but OpIndia says it dates from a 2025 media interview, not Feb 2026. HAL exchange reply (4 Feb 2026, CS Shailesh Bansal, BSE/NSE) verified: no official DRDO communication, cannot comment. | Status was: Secondary — carries a first-party quote
-ER  - 
-
-TY  - ELEC
-ID  - H37
-AU  - AIDC,
-TI  - Aerospace Industrial Development Corporation: company history
-PY  - 2026
-UR  - https://www.aidc.com.tw/en/about/history
-M3  - Primary — company history
-AB  - Founded 1969 under the RoC Air Force; transferred to the Chung-Shan Institute of Science and Technology in 1983; reorganised as a government-owned company in 1996; listed on the Taiwan Stock Exchange 25 Aug 2014 with the state retaining about 39%. Designed the F-CK-1 Ching-kuo, AT-3 and T-5 Brave Eagle.
-KW  - Verified
-KW  - Cited in paper
-KW  - Topic: HAL
-N1  - Source ID H37. Status: Verified on the company's own site. Date as recorded: accessed 21 Sep 2026. Used in: Taiwan: design and build stayed in one organisation across three ownership regimes.
+N1  - Source ID H35. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - RPRT
 ID  - H38
 AU  - Hindustan Aeronautics Ltd,
-TI  - Financial results, Q1 FY19 to Q1 FY27 (Reg. 33 filings, standalone and consolidated)
+TI  - Financial Results, Q1 FY19 to Q1 FY27
 PY  - 2026
 UR  - https://hal-india.co.in/investors/financial-results
 M3  - Primary — company filings (stock-exchange results)
@@ -573,13 +546,13 @@ AB  - Consolidated quarterly P&L (33 quarters); half-yearly balance sheet and ca
 KW  - Verified
 KW  - Used in workbook only
 KW  - Topic: HAL
-N1  - Source ID H38. Status: Verified — figures transcribed from the scanned filings and reconciled (see model Checks sheet). Date as recorded: accessed 28 Sep 2026. Used in: HAL Financial Model workbook: IS_Q, BS_H, CF_H.
+N1  - Source ID H38. Grade: Verified.
 ER  - 
 
 TY  - RPRT
 ID  - H39
 AU  - Hindustan Aeronautics Ltd,
-TI  - Annual Reports 2018-19 to 2025-26 (audited consolidated statements and notes; Board's Report)
+TI  - Annual Reports, 2018-19 to 2025-26
 PY  - 2026
 UR  - https://hal-india.co.in/investors/annual-report
 M3  - Primary — annual reports
@@ -587,13 +560,13 @@ AB  - Revenue by type (Note 36: ROH, spares, new build, development, exports); c
 KW  - Verified
 KW  - Used in workbook only
 KW  - Topic: HAL
-N1  - Source ID H39. Status: Verified. Date as recorded: accessed 28 Sep 2026. Used in: HAL Financial Model workbook: IS_A, BS_A, Rev_Mix_A, Notes_A, Company_Stats. Verification note: 3 Nov 2026 review: AR 2025-26 consolidated notes checked: Note 36 (revenue from operations) on printed p.363; Notes 29 and 33 (contract liabilities / customer advances) pp.360-362. FY23 revenue mix checked against the AR 2023-24 comparative (HAL model reviewer).
+N1  - Source ID H39. Grade: Verified.
 ER  - 
 
 TY  - RPRT
 ID  - H40
 AU  - Hindustan Aeronautics Ltd,
-TI  - Annual Report 2025-26 (Board's Report; Financial Highlights ten-year table)
+TI  - Annual Report 2025-26
 PY  - 2026
 DA  - 2026/07//
 UR  - https://hal-india.co.in/backend/wp-content/uploads/2026/07/HAL_AR-2025-26.pdf
@@ -602,13 +575,13 @@ AB  - Order book Rs 2,54,53,848 lakh at 31 Mar 2026; R&D expenditure Rs 2,79,447
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H40. Status: Verified. Date as recorded: Jul 2026. Used in: Key figures; model Company_Stats. Verification note: 3 Nov 2026 review: PDF text-searched: Order Book Rs 2,54,53,848 lakh at 31 Mar 2026; R&D Rs 2,79,447 lakh 'which is 8.79% of the Turnover'; employees 23,502; revenue from operations Rs 33,08,979 lakh standalone / Rs 33,08,882 lakh consolidated - confirmed. | 3 Nov 2026 review: R&D = 8.79% of turnover (HAL's own definition in the Board's Report); the HAL model and Key figures row 70 use 8.44% of re
+N1  - Source ID H40. Grade: Verified.
 ER  - 
 
 TY  - RPRT
 ID  - H41
 AU  - Press Information Bureau,
-TI  - Raksha Mantri and AP CM lay foundation stones for AMCA Core Integration & Flight Testing Centre (PRID 2261387)
+TI  - Raksha Mantri and AP CM Lay Foundation Stones for AMCA Core Integration & Flight Testing Centre
 PY  - 2026
 DA  - 2026/05/15/
 UR  - https://www.pib.gov.in/PressReleasePage.aspx?PRID=2261387
@@ -617,7 +590,7 @@ AB  - AMCA programme outlay 'around Rs 15,000 crore'; ADA's Core Integration & F
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H41. Status: Verified. Date as recorded: 15 May 2026. Used in: AMCA Deal Model Inputs (price0, capex). Verification note: 3 Nov 2026 review: PIB opened: 'total outlay for the AMCA programme is around Rs 15,000 crore'; Core Integration & Flight Testing Centre of ADA 'at a cost of approx. Rs 2,000 crore'; 15 May 2026 - confirmed.
+N1  - Source ID H41. Grade: Verified. PIB release PRID 2261387.
 ER  - 
 
 TY  - NEWS
@@ -633,13 +606,14 @@ AB  - RFP: first flight within 30 months of contract; 1,800 sorties within a man
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H42. Status: Verified as reporting. Date as recorded: 27 May 2026. Used in: Prospectus v2; deal model timeline. Verification note: Opened (27 May 2026, Snehesh Alex Philip). 30 months first flight, 1,800 sorties in 84 months, new company in 3 months, resident-Indian control, ADA retains configuration/architecture, 'end-to-end realisation' all confirmed. RFP itself not public. | Status was: Secondary — cites the RFP document | 3 Nov 2026 review: Re-opened: 30 months to first flight; 1,800 sorties in 84 months; new company with
+N1  - Source ID H42. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
 ID  - H47
+AU  - Team Livefist,
 TI  - It's Official: LCA Mk2 first flight Sept 2027, AMCA Sept 2028
-T2  - Team Livefist
+T2  - Livefist Defence
 PY  - 2026
 DA  - 2026/09/28/
 UR  - https://www.livefistdefence.com/its-official-lca-mk2-first-flight-sept-2027-amca-sept-2028/
@@ -648,37 +622,22 @@ AB  - Defence Secretary R.K. Singh (NDTV Defence Summit, 27 Sep 2026): AMCA firs
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H47. Status: Verified as reporting. Date as recorded: 28 Sep 2026. Verification note: Opened (28 Sep 2026). Rajesh Kumar Singh at NDTV Defence Summit 27 Sep: AMCA first flight Sep 2028. 'Routine technical grounds' is Livefist's paraphrase, not a verbatim quote; don't quote-mark it. | Author / institution was: Livefist | Status was: Secondary — on-record official | 3 Nov 2026 review: Re-opened: Defence Secretary Rajesh Kumar Singh, NDTV Defence Summit 27 Sep; first AMCA prototype 't
-ER  - 
-
-TY  - ELEC
-ID  - H48
-AU  - Defence Standard,
-TI  - AMCA RFP: ADA Is Building a New Kind of Defence Company From Scratch
-PY  - 2026
-DA  - 2026/05/28/
-UR  - https://defencestandard.com/amca-rfp-ada-new-company-stealth-fighter-development/
-M3  - Unverified — anonymous website
-AB  - Only source for the payment terms: 10% advance vs bank guarantee; 11% at month 24; 5% PWBG; LDs 0.25%/week capped at 10%; fixed price with up to 15% re-determination; IP to ADA with march-in rights. Domain registered 1 Mar 2026 (whois); no named staff; cites RFP paragraphs without a source.
-KW  - Unverified
-KW  - Used in workbook only
-KW  - Topic: HAL
-N1  - Source ID H48. Status: Unverified, partly corroborated. Date as recorded: 28 May 2026. Used in: Deal model S2 terms (labelled). Verification note: Opened: 10% advance vs BG, 11% at M4, 5% PWBG, LD 0.25%/wk cap 10%, 15% re-determination, IP to ADA with march-in, Rs 25 cr EMD all present. It cites NO RFP paragraph numbers. RFP not found publicly. | Title was: AMCA RFP: ADA demands new company for stealth fighter | Status was: Unverified, partly corroborated — its Rs 25 cr EMD, composite man-hour rates and 7-year period match the portal (H50) |
+N1  - Source ID H47. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - RPRT
 ID  - H50
 AU  - Aeronautical Development Agency,
-TI  - Tender Details: Development of Advanced Medium Combat Aircraft, tender ID 2026_DDRD_768135_1, ref. COM/IND/E066/2026-2027/SU
-T2  - Defence eProcurement portal
+TI  - Tender Details: Development of Advanced Medium Combat Aircraft
+T2  - Defence eProcurement Portal
 PY  - 2026
 UR  - https://defproc.gov.in
 M3  - Primary — government e-procurement portal
-AB  - Limited tender (invited bidders only); two covers (technical; financial = BOQ + 'Composite Manhour Rate'); EMD Rs 25 crore; tender value NA; period of work 2,557 days (7 years); bid validity 180 days; pre-bid meeting 22 Jun 2026; published 27 May 2026; documents Tendernotice_1.pdf (RFP), AMCARFP.pdf (RFP, 1.5 MB), BOQ_860298.xls; corrigenda: 1 due-date extension, 2 change in RFP/SOW, 3 change in R
+AB  - Limited tender (invited bidders only); two covers (technical; financial = BOQ + 'Composite Manhour Rate'); EMD Rs 25 crore; tender value NA; period of work 2,557 days (7 years); bid validity 180 days; pre-bid meeting 22 Jun 2026; published 27 May 2026; documents Tendernotice_1.pdf (RFP), AMCARFP.pdf (RFP, 1.5 MB), BOQ_860298.xls; corrigenda: 1 due-date extension, 2 change in RFP/SOW, 3 change in RFP/SOW/BOQ (type: Retender).
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H50. Status: Verified. Date as recorded: captured 29 Sep 2026. Used in: AMCA Deal Model (programme length, EMD); upgrades H46 and partly H48.
+N1  - Source ID H50. Grade: Verified. Tender ID 2026_DDRD_768135_1.
 ER  - 
 
 TY  - RPRT
@@ -692,21 +651,7 @@ AB  - Development contracts: LDs 0.25%/week capped at 10% (6.43.2(e), 10.8.1); a
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H51. Status: Verified (text read). Date as recorded: 2025. Used in: Used in AMCA Deal Model (Inputs, graded); supports S3 (FPIF).
-ER  - 
-
-TY  - RPRT
-ID  - H67
-AU  - Comptroller and Auditor General of India,
-TI  - Performance Audit on the Design, Development, Manufacture and Induction of LCA (Report No. 17 of 2015)
-PY  - 2015
-UR  - https://calm.cag.gov.in//storage/media/vpRHhLbblhN12eTPq2Dj5l4oPkyp8vTWYFebOrgM.pdf
-M3  - Primary — Indian audit
-AB  - LCA FSED Phase II cost +75%; IOC Dec 2013 vs Dec 2005 sanction
-KW  - Verified
-KW  - Cited in paper
-KW  - Topic: HAL
-N1  - Source ID H67. Status: Verified. Date as recorded: Tabled 8 May 2015. Used in: Used in AMCA Deal Model (Inputs, graded) (Control); also HAL chapter. Verification note: Read: FSED-II sanctioned Nov 2001 at Rs 3,301.78 cr, plus Rs 2,475.78 cr in Nov 2009 (+75% is our calculation, not CAG's). IOC planned Dec 2005, achieved Dec 2013; 53 waivers/concessions at IOC. | Title was: Report No. 17 of 2015: Design, development and manufacture of LCA | Date was: 2015 | URL was: https://cag.gov.in | Status was: Read by research agent | 3 Nov 2026 review: calm.cag.gov.in copy
+N1  - Source ID H51. Grade: Verified.
 ER  - 
 
 TY  - RPRT
@@ -716,24 +661,25 @@ TI  - Defence Acquisition Procedure 2020
 PY  - 2020
 UR  - https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf
 M3  - Primary - regulation
-AB  - 15% advance vs APBG (p.262); 5% PWBG (p.268); DPSU BG exemption (p.36); Make-I 70% (p.322); LD cap 10% (pp.425-426)
+AB  - 15% advance vs APBG (p.262); 5% PWBG (p.268); DPSU BG exemption (p.36); Make-I 70% (p.322); LD cap 10% (pp.425-426) AoN thresholds: SPB up to Rs 300 cr, DPB 300-500, DAC above 500; SQR drafting (Ch I-II)
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H78. Status: Verified (text read). Date as recorded: 2020. Used in: HAL model; AMCA Deal Model. Verification note: DAP 2020 PDF opened but only the first ~43 pages are readable. Confirmed ICDP/DCAP/AAP (p.8) and DPSU BG exemption (p.36). pp.262, 268, 322, 425-426 are beyond the fetch range; unchecked. | 3 Nov 2026 review: Full 691-page PDF downloaded and text-searched: ICDP 10 yr / DCAP 5 yr / AAP 2 yr (Ch I paras 24-25); offsets on Buy (Global) with AoN cost Rs 2,000 crore or more (Ch I para 12); advance paym
+N1  - Source ID H78. Grade: Verified. Also recorded earlier as RF14.
 ER  - 
 
 TY  - STAT
 ID  - H83
 AU  - Government of India,
 TI  - Income-tax Act 1961, s. 72
+PY  - 1961
 UR  - https://incometaxindia.gov.in
 M3  - Primary - statute
 AB  - Eight-year loss carry-forward
 KW  - Citation verified
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H83. Status: Citation verified. Date as recorded: current. Used in: AMCA Deal Model. Verification note: Not re-opened (generic URL). Flag: the Income-tax Act, 2025 is understood to replace the 1961 Act from 1 Apr 2026; check the successor section before citing s.72 for FY27+ losses. | 3 Nov 2026 review: Income-tax Act, 2025 applies from 1 Apr 2026 (tax year 2026-27); section 112 replaces s.72 and keeps the eight-year carry-forward (per secondary section mapping, patronaccounting.com; confirm on inco 14 Dec 2026: for losses from 2026-27 the successor provision is s. 112 of the Income-tax Act, 2025 (see H83A).
+N1  - Source ID H83. Grade: Citation verified. 14 Dec 2026: for losses from 2026-27 the successor provision is s. 112 of the Income-tax Act, 2025 (see H83A).
 ER  - 
 
 TY  - NEWS
@@ -748,7 +694,7 @@ AB  - GE commitment of ~20 engines Jun-Dec 2026 (HAL model Base FY27 lever)
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: HAL
-N1  - Source ID H84. Status: Verified as reporting. Date as recorded: 3 Sep 2026. Used in: HAL model. Verification note: Opened (3 Sep 2026): 3 engines in Aug 2026; no cumulative total. The ~20 engines Jun-Dec 2026 is ex-CMD D.K. Sunil's April statement of GE's assurance, not a fresh GE commitment. | Title was: GE Aerospace delivers 3 more F404 engines to HAL in August | Status was: Secondary
+N1  - Source ID H84. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -764,13 +710,14 @@ AB  - 113 engines ordered 7 Nov 2025, delivery 2027-2032 (also IC14)
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H85. Status: Verified as reporting. Date as recorded: Nov 2025. Used in: HAL model. Verification note: Opened: 113 F404-GE-IN20 ordered 7 Nov (year not printed; 2025 by context), deliveries 2027 into 2032, value undisclosed. HAL filing not located (search budget exhausted). | Author / institution was: Janes | Status was: Secondary
+N1  - Source ID H85. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
 ID  - H86
 AU  - Chopra, Anil
 TI  - First LCA Tejas Mk1A Squadron By March 2027 — Engines Trickle As India Solves Integration Issues
+T2  - Air Power Asia
 PY  - 2026
 DA  - 2026/09/01/
 UR  - https://airpowerasia.com/2026/09/01/first-lca-tejas-mk1a-squadron-by-march-2027-engines-trickle-as-india-solves-integration-issues/
@@ -779,13 +726,13 @@ AB  - No Mk1A delivered; ~20 airframes awaiting engines; HAL target 24-30 a year
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: HAL
-N1  - Source ID H86. Status: Verified as reporting. Date as recorded: 1 Sep 2026. Used in: HAL model. Verification note: Opened (1 Sep 2026; first written 26 Jul 2026 for Eurasian Times). No Mk1A delivered; HAL says 20 built and flight-tested; 7 engines received; 24-30/yr target confirmed. | Title was: First LCA Tejas Mk1A squadron by March 2027 | Author / institution was: Air Power Asia | Status was: Secondary
+N1  - Source ID H86. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
 ID  - H92
 TI  - HAL-GE F404 engines deal: Tejas Mk1A delivery update
-T2  - Indian Masterminds Bureau
+T2  - Indian Masterminds
 PY  - 2026
 DA  - 2026/09/29/
 UR  - https://indianmasterminds.com/news/hal-ge-f404-engines-deal-tejas-mk1a-delivery-update-2026-237708/
@@ -794,7 +741,7 @@ AB  - 10 F404-IN20 delivered to HAL by end-Aug 2026 (three in August); 12 more '
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: HAL
-N1  - Source ID H92. Status: Verified as reporting. Date as recorded: 29 Sep 2026. Used in: HAL model (engine lever). Verification note: 3 Nov 2026 review: Opened (Indian Masterminds Bureau, 29 Sep 2026): all three points confirmed. Added at the HAL model reviewer's request.
+N1  - Source ID H92. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -803,14 +750,14 @@ AU  - Kumar, Bhaswar
 TI  - In a 1st for pvt sector, Bharat Forge-led consortium to build AMCA prototypes in Rs 15,000 crore project
 T2  - ThePrint
 PY  - 2026
-DA  - 2026/07/12/
+DA  - 2026/12/07/
 UR  - https://theprint.in/defence/in-a-1st-for-pvt-sector-bharat-forge-led-consortium-to-build-amca-prototypes-in-rs-15000-crore-project/3120324/
 M3  - Press
-AB  - Unnamed source: Bharat Forge-led consortium (BEML, Data Patterns; MoU 26 Sep 2025) selected as L1 for AMCA prototype development with ADA. Other bidders TASL (solo) and L&T-BEL-Dynamatic; HAL failed the order-book-to-turnover test. New company within 3 months; partners and shares frozen until completion. Milestones from purchase order: P1 flies month 30 (indicative), P4 month 52 (mandatory), P5 mo
+AB  - Unnamed source: Bharat Forge-led consortium (BEML, Data Patterns; MoU 26 Sep 2025) selected as L1 for AMCA prototype development with ADA. Other bidders TASL (solo) and L&T-BEL-Dynamatic; HAL failed the order-book-to-turnover test. New company within 3 months; partners and shares frozen until completion. Milestones from purchase order: P1 flies month 30 (indicative), P4 month 52 (mandatory), P5 month 64, structural test specimen month 54, 1,800 sorties by month 84. ADA owns design, configuration and IP. Series production not guaranteed; prototype cost sets the production price basis.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H93. Status: Verified as reporting. Date as recorded: 2026-12-07. Used in: AMCA Deal Model Compare (actual-winner variant, rows 77-80); Control F7 note; Hub Configurations. Verification note: 11 Dec 2026: opened ThePrint (7 Dec 2026, 11:10 pm IST). No official announcement on the page; selection reported via a source.
+N1  - Source ID H93. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -819,19 +766,19 @@ AU  - Singh, Akshita
 TI  - Bharat Forge consortium bags Rs 15,000-cr AMCA prototype bid: What we know
 T2  - Business Standard
 PY  - 2026
-DA  - 2026/08/12/
+DA  - 2026/12/08/
 UR  - https://www.business-standard.com/amp/companies/news/bharat-forge-consortium-bags-15-000-cr-amca-prototype-bid-126120800439_1.html
 M3  - Press reporting an on-record official
 AB  - BEML CMD (on record): consortium shares Bharat Forge 50%, BEML 30%, Data Patterns 20%. Rs 15,000 cr is the programme outlay, not the bid price; split of work and money not yet set. First prototype at 30 months, fifth by month 64 (2032-33 per Roy); programme 84 months.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H94. Status: Verified as reporting. Date as recorded: 2026-12-08. Used in: AMCA Deal Model Compare B78 (BEML share 30%). Verification note: 11 Dec 2026: opened. Bloomberg (7 Dec 2026, people familiar) gives the same 50/30/20; Investing.com reports 40/30/30 - conflict noted; the on-record CMD figure is used.
+N1  - Source ID H94. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
 ID  - H95
-TI  - BEML Ltd - shareholding pattern (Central Government / President of India)
+TI  - BEML Ltd: Shareholding Pattern
 T2  - Emkay Global
 PY  - 2026
 DA  - 2026/03/31/
@@ -841,7 +788,21 @@ AB  - President of India holds 22,500,000 shares = 54.03% of BEML (31 Mar 2026 f
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H95. Status: Verified as reporting. Date as recorded: 2026-03-31. Used in: AMCA Deal Model Compare B79. Verification note: 11 Dec 2026: opened via search; filing figures consistent across Emkay, Trendlyne, Upstox (23 Nov 2026).
+N1  - Source ID H95. Grade: Verified as reporting (attribute in the sentence).
+ER  - 
+
+TY  - ELEC
+ID  - HB21
+AU  - Hindustan Aeronautics Ltd,
+TI  - Annual Report 2022-23
+PY  - 2023
+UR  - https://www.bseindia.com/xml-data/corpfiling/AttachHis/89b72e9c-4ab7-474f-bbbc-6238b2a832ce.pdf
+M3  - Company
+AB  - 22 new aircraft & helicopters produced in 2022-23; 15 LCH produced against 15-LCH contract ahead of schedule; LCH inducted 3 Oct 2022; HTT-40 internally funded, contract for 70 on 6 Mar 2023 (per HAL); IJT 12-LSP contract pending, 72 SP at Kanpur, Rs 265.89 cr WIP provided for
+KW  - Verified
+KW  - Cited in paper
+KW  - Topic: Schedule
+N1  - Source ID HB21. Grade: Verified.
 ER  - 
 
 TY  - NEWS
@@ -856,7 +817,7 @@ AB  - Contract schedule 12 in year 1, 8 in year 2, 20/yr thereafter; deliveries 
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID HB25. Status: Verified as reporting. Date as recorded: 2025-12-12. Used in: Fighter Schedule Panel. Verification note: idrw 12 Dec 2025 (AFI, citing HT) confirms 12/8/20 schedule, Sept 2025 start, FY26 target 12 to 3, TPE331-12B slip to Jan 2026. Low-reliability relay; HT original blocked. PIB (via GlobalSecurity) confirms only the six-year delivery period. | Status was: Secondary
+N1  - Source ID HB25. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -871,7 +832,7 @@ AB  - First series HTT-40 (TH-4001) flew; HAL had promised first aircraft by Sep
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID HB26. Status: Verified as reporting. Date as recorded: c. 24 Oct 2025 (flight 'on Friday'). Used in: Fighter Schedule Panel. Verification note: Confirms TH 4001 first series flight, Sept 2025 promise missed due to Honeywell TPE331-12B engine delay, and Nashik second line inaugurated by Rajnath Singh 'last week'. No byline; New Delhi dateline. | Date was: c.2025-10 (not shown) | Status was: Secondary
+N1  - Source ID HB26. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -886,13 +847,13 @@ AB  - First series-production HTT-40 TH-4001 maiden flight at Bengaluru, 24 Oct 
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Schedule
-N1  - Source ID HB27. Status: Verified as reporting. Date as recorded: 2025-10-24. Used in: Fighter Schedule Panel. Verification note: India TV 24 Oct 2025 confirms maiden flight at HAL Bengaluru. Flight date is implied by the publication date, not stated. | Status was: Secondary
+N1  - Source ID HB27. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - RPRT
 ID  - HB29
 AU  - Comptroller and Auditor General of India,
-TI  - Report No. 34 of 2014 (Air Force and Navy), Chapter II, para 2.1 Procurement of trainer aircraft
+TI  - Report No. 34 of 2014 (Air Force and Navy)
 PY  - 2014
 UR  - https://cag.gov.in/uploads/download_audit_report/2014/Union_Compliance_Defence_Air_force_Navy_34_2014_Chapter_2.pdf
 M3  - Audit
@@ -900,7 +861,7 @@ AB  - IJT: D&D sanction Jul 1999 Rs 180 cr; revised Rs 467 cr Apr 2005; IOC/FOC 
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID HB29. Status: Verified. Date as recorded: 2014. Used in: Fighter Schedule Panel.
+N1  - Source ID HB29. Grade: Verified. Chapter II, para 2.1, Procurement of trainer aircraft.
 ER  - 
 
 TY  - ELEC
@@ -915,7 +876,7 @@ AB  - F404 contract date 19 Aug 2021, 99 engines + support, US$716m, all 99 to b
 KW  - Verified
 KW  - Used in workbook only
 KW  - Topic: Schedule
-N1  - Source ID IC01. Status: Verified. Date as recorded: 2021-08-19. Used in: Fighter Schedule Panel. Verification note: 3 Nov 2026 review: GE release opened: 19 Aug 2021; 99 F404-GE-IN20 + support services; 'Valued at $716 million'; deliveries 'by 2029' - confirmed.
+N1  - Source ID IC01. Grade: Verified.
 ER  - 
 
 TY  - ELEC
@@ -930,7 +891,7 @@ AB  - First of 99 F404-IN20 delivered 25 Mar 2025; 65 F404-IN20 delivered for Te
 KW  - Verified
 KW  - Used in workbook only
 KW  - Topic: Schedule
-N1  - Source ID IC02. Status: Verified. Date as recorded: 2025-03-26. Used in: Fighter Schedule Panel. Verification note: 3 Nov 2026 review: GE article opened: first of 99 delivered Tuesday 25 Mar (2025); 'By 2016 ... delivered 65 F404-IN20 engines for the Tejas LCA'; 99 ordered 2021 - confirmed. | 3 Nov 2026 review: Also covers 'state-designed Indian fighters fly imported engines': GE delivered 65 F404-IN20 for the Tejas LCA by 2016 and 99 more ordered 2021 for Mk1A (primary).
+N1  - Source ID IC02. Grade: Verified.
 ER  - 
 
 TY  - NEWS
@@ -939,14 +900,14 @@ AU  - Banerjee, Ajay
 TI  - Tejas hits engine supply hurdle, jet production to remain sluggish
 T2  - The Tribune
 PY  - 2025
-DA  - 2025/07/02/
+DA  - 2025/02/07/
 UR  - https://www.tribuneindia.com/news/india/tejas-hits-engine-supply-hurdle-jet-production-to-remain-sluggish
 M3  - Press
 AB  - Contract 2021, $716m; supplies were to start Apr 2023 at 16/yr; Defence Secretary on GE revised timeline (from Mar 2025, 12 next year, 20 thereafter)
 KW  - Verified as reporting (attribute in the sentence)
-KW  - Used in workbook only
+KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID IC04. Status: Verified as reporting. Date as recorded: 2025-02-07. Used in: Fighter Schedule Panel. Verification note: Tribune (Ajay Banerjee, 7 Feb 2025) opened: 2021 contract for 99 F404, $716m; supply was to start Apr 2023 at 16/yr; Def Sec R.K. Singh: GE revised timeline from March, 12 next year, 20 thereafter. Matches. | Status was: Secondary
+N1  - Source ID IC04. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -955,14 +916,14 @@ AU  - Philip, Snehesh Alex
 TI  - GE delivers sixth F404 engine for Tejas Mk1A to HAL, but delays continue
 T2  - ThePrint
 PY  - 2026
-DA  - 2026/01/04/
+DA  - 2026/04/01/
 UR  - https://theprint.in/defence/ge-delivers-sixth-f404-engine-for-tejas-mk1a-to-hal-cites-war-in-gulf-for-delay/2894360/
 M3  - Press
 AB  - GE spokesperson confirms 6th engine handed over (~1 Apr 2026); 5th in Dec 2025; only 6 vs 11 promised under revised timeline for FY2025-26; GE cites Gulf war
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Schedule
-N1  - Source ID IC09. Status: Verified as reporting. Date as recorded: 2026-04-01. Used in: Fighter Schedule Panel. Verification note: ThePrint (Philip, 1 Apr 2026) opened: GE spokesperson confirms 6th F404 handed over (date unstated, possibly in US); 5th in Dec 2025; 6 vs 11 promised for FY25-26; Gulf/Iran war cited by defence sources, not GE. | Status was: Secondary | 3 Nov 2026 review: Re-opened (Philip, 1 Apr 2026): GE spokesperson 'has handed over the sixth F404-IN20 engine'; 5th in Dec; 6 vs 11 promised for FY26 - confirmed
+N1  - Source ID IC09. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -970,29 +931,14 @@ ID  - IC11
 TI  - GE Ships Three More Engines for Tejas
 T2  - Raksha Anirveda
 PY  - 2026
-DA  - 2026/04/09/
+DA  - 2026/09/04/
 UR  - https://raksha-anirveda.com/ge-ships-three-more-engines-for-tejas/
 M3  - Press
 AB  - 3 engines shipped Aug 2026; cumulative 10
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Schedule
-N1  - Source ID IC11. Status: Verified as reporting. Date as recorded: 2026-09-04. Used in: Fighter Schedule Panel. Verification note: Raksha Anirveda News Desk (4 Sep 2026) opened: 3 F404-IN20 shipped Aug 2026, cumulative 10. Consistent with 6 by Apr + 7th Jul + 3 Aug; ThePrint 18 Sep also says 10 received. | Status was: Secondary | 3 Nov 2026 review: Re-opened (RA News Desk, 4 Sep 2026): three engines in Aug 2026, 'taking the total ... to 10' - confirmed.
-ER  - 
-
-TY  - NEWS
-ID  - IC13
-TI  - GE ships four F404 engines to HAL in September, count hits 14
-T2  - idrw.org
-PY  - 2026
-DA  - 2026/07/10/
-UR  - https://idrw.org/ge-ships-four-f404-engines-to-hal-in-september-count-hits-14/
-M3  - Press
-AB  - 4 engines in Sep 2026, cumulative 14; 8 more targeted by end-2026; ~30/yr from 2027, backlog cleared by 2028 (weak source)
-KW  - Secondary (do not cite for a claim)
-KW  - Used in workbook only
-KW  - Topic: Schedule
-N1  - Source ID IC13. Status: Secondary - lead only, do not cite. Date as recorded: 2026-10-07. Used in: Fighter Schedule Panel. Verification note: idrw/AFI (7 Oct 2026) opened; matches: 4 in Sep, cumulative 14, 8 more by end-2026, ~30/yr from 2027, backlog cleared 2028. No sources named; low reliability. | Status was: Unverified
+N1  - Source ID IC11. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -1000,14 +946,14 @@ ID  - IC14
 TI  - HAL orders GE engines for LCA Mk1A
 T2  - StratPost
 PY  - 2025
-DA  - 2025/08/11/
+DA  - 2025/11/08/
 UR  - https://stratpost.com/hal-orders-ge-engines-for-lca-mk1a/
 M3  - Press
 AB  - HAL-GE agreement 7 Nov 2025 for 113 F404-GE-IN20 + support for 97-aircraft Mk1A order; deliveries 2027-2032
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Schedule
-N1  - Source ID IC14. Status: Verified as reporting. Date as recorded: 2025-11-08. Used in: Fighter Schedule Panel. Verification note: StratPost (8 Nov 2025) opened: joint HAL-GE announcement 7 Nov 2025 for 113 F404-GE-IN20 + support for 97 Mk1A, deliveries 2027-2032. HAL exchange filing/GE release not opened. | Status was: Secondary
+N1  - Source ID IC14. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - ELEC
@@ -1022,7 +968,7 @@ AB  - F414 MoU 22 Jun 2023 for potential joint production in India for LCA Mk2; 
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID IC15. Status: Verified. Date as recorded: 2023-06-22. Used in: Fighter Schedule Panel.
+N1  - Source ID IC15. Grade: Verified.
 ER  - 
 
 TY  - NEWS
@@ -1038,7 +984,7 @@ AB  - As of 22 Oct 2026 no F414 agreement; reported per-engine cost escalation (
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID IC19. Status: Verified as reporting. Date as recorded: 2026-10-22. Used in: Fighter Schedule Panel. Verification note: The Wire (Rahul Bedi, 22 Oct 2026) opened: no F414 agreement; per-engine Rs 70-80 cr to >Rs 200 cr (June media reports, unnamed officials); GE sought ~$800m for facility (unsourced). Matches row's caveats. | Status was: Secondary
+N1  - Source ID IC19. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - RPRT
@@ -1053,7 +999,25 @@ AB  - FAL inaugurated 28 Oct 2024; 6 of 16 fly-away inducted; last fly-away by A
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID IC37. Status: Verified. Date as recorded: 2024-10-28. Used in: Fighter Schedule Panel.
+N1  - Source ID IC37. Grade: Verified.
+ER  - 
+
+TY  - BOOK
+ID  - LT14
+AU  - Taylor, Mark Zachary
+TI  - The Politics of Innovation: Why Some Countries Are Better Than Others at Science and Technology
+PB  - Oxford University Press
+CY  - Oxford
+PY  - 2016
+DO  - 10.1093/acprof:oso/9780190464127.001.0001
+UR  - https://doi.org/10.1093/acprof:oso/9780190464127.001.0001
+M3  - Scholarly book (course reading, Session 2)
+AB  - pp. 13-14: creative insecurity = balance of external threat over domestic rivalry; national level of analysis
+KW  - Verified
+KW  - Cited in paper
+KW  - Topic: Literature (syllabus)
+KW  - Course reading
+N1  - Source ID LT14. Grade: Verified. Chapter 1 is the course reading.
 ER  - 
 
 TY  - JOUR
@@ -1074,7 +1038,7 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT15. Status: Verified (text read). Date as recorded: 2021. Used in: Worked example, Framework. Verification note: 12 Dec 2026: course-folder PDF read; p. 786 'the framework can also be used to look at lower levels such as at the industry sector'
+N1  - Source ID LT15. Grade: Verified.
 ER  - 
 
 TY  - JOUR
@@ -1096,7 +1060,7 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT16. Status: Verified (text read). Date as recorded: 2023 (online 22 Mar 2022). Used in: Worked example, Framework. Verification note: 12 Dec 2026: course-folder PDF read; stages on pp. 100-101, adoption and diffusion on p. 102
+N1  - Source ID LT16. Grade: Verified.
 ER  - 
 
 TY  - BOOK
@@ -1110,12 +1074,12 @@ PY  - 2020
 DO  - 10.1017/9781108887243
 UR  - https://doi.org/10.1017/9781108887243
 M3  - Monograph (course reading, Session 4)
-AB  - p. 23: projects hard to stop once interest groups depend on them; p. 26: producer groups are large domestic monopolies dependent on defence and awarded non-competitive contracts; pp. 39-40: cost-plus 'blank cheque' contracts notorious for overruns and delays; fixed price shifts risk to the contractor; US fixed-price total package procurement led to overruns, delays and near-bankruptcies, UK Hawk s
+AB  - p. 23: projects hard to stop once interest groups depend on them; p. 26: producer groups are large domestic monopolies dependent on defence and awarded non-competitive contracts; pp. 39-40: cost-plus 'blank cheque' contracts notorious for overruns and delays; fixed price shifts risk to the contractor; US fixed-price total package procurement led to overruns, delays and near-bankruptcies, UK Hawk succeeded
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT19. Status: Verified (text read). Date as recorded: 2020. Used in: Worked example, Framework and configurations. Verification note: 12 Dec 2026: course-folder PDF read
+N1  - Source ID LT19. Grade: Verified.
 ER  - 
 
 TY  - JOUR
@@ -1136,7 +1100,7 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT20. Status: Verified (text read). Date as recorded: 2021 (online 30 May 2019). Used in: Worked example, Recommendation. Verification note: 12 Dec 2026: course-folder PDF read
+N1  - Source ID LT20. Grade: Verified.
 ER  - 
 
 TY  - JOUR
@@ -1157,13 +1121,15 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT21. Status: Verified (text read). Date as recorded: 2015. Used in: Worked example, Framework and robustness. Verification note: 12 Dec 2026: course-folder PDF read
+N1  - Source ID LT21. Grade: Verified.
 ER  - 
 
 TY  - RPRT
 ID  - LT22
 AU  - Béraud-Sudreau, Lucie
-AU  - others
+AU  - Liang, Xiao
+AU  - Wezeman, Siemon T.
+AU  - Sun, Ming
 TI  - Arms-Production Capabilities in the Indo-Pacific Region: Measuring Self-Reliance
 PB  - Stockholm International Peace Research Institute
 CY  - Stockholm
@@ -1176,7 +1142,7 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT22. Status: Verified (text read). Date as recorded: 2022. Used in: Worked example, Pipeline section. Verification note: 12 Dec 2026: course-folder PDF read
+N1  - Source ID LT22. Grade: Verified.
 ER  - 
 
 TY  - CHAP
@@ -1195,7 +1161,7 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT23. Status: Verified (text read). Date as recorded: 2022. Used in: Worked example, Framework. Verification note: 12 Dec 2026: course-folder PDF read; chapter 6, pp. 250-72
+N1  - Source ID LT23. Grade: Verified.
 ER  - 
 
 TY  - CHAP
@@ -1216,7 +1182,7 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT24. Status: Verified (text read). Date as recorded: 1994. Used in: Worked example, delay robustness. Verification note: 12 Dec 2026: course-folder PDF read
+N1  - Source ID LT24. Grade: Verified. Chapter 2 of the book.
 ER  - 
 
 TY  - CHAP
@@ -1238,7 +1204,7 @@ KW  - Citation verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT25. Status: Citation verified. Date as recorded: 2018. Used in: Worked example, Configuration C. Verification note: 12 Dec 2026: Crossref confirms chapter; pages taken from Kit's journal, PDF chunk not re-opened
+N1  - Source ID LT25. Grade: Citation verified.
 ER  - 
 
 TY  - RPRT
@@ -1258,7 +1224,7 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT26. Status: Verified (text read). Date as recorded: 7 Jun 2021. Used in: Worked example, Pipeline section. Verification note: 12 Dec 2026: course-folder PDF read (file name says 'Export Control Reform Initiative' but the document is R46814, updated 7 Jun 2021)
+N1  - Source ID LT26. Grade: Verified.
 ER  - 
 
 TY  - JOUR
@@ -1279,7 +1245,7 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT27. Status: Verified (text read). Date as recorded: 2007. Used in: Worked example, Framework, Pipeline, Configuration C, robustness. Verification note: 12 Dec 2026: course-folder PDF read
+N1  - Source ID LT27. Grade: Verified.
 ER  - 
 
 TY  - CHAP
@@ -1300,7 +1266,7 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT28. Status: Verified (text read). Date as recorded: 2020 (online 2019). Used in: Worked example, comparison section. Verification note: 12 Dec 2026: course-folder PDF read
+N1  - Source ID LT28. Grade: Verified.
 ER  - 
 
 TY  - BOOK
@@ -1318,16 +1284,18 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT29. Status: Verified (text read). Date as recorded: 2020. Used in: Worked example, comparison section. Verification note: 12 Dec 2026: course-folder PDF read (ch. 3, pp. 37-62)
+N1  - Source ID LT29. Grade: Verified.
 ER  - 
 
 TY  - JOUR
 ID  - RC12
 AU  - Cooper, Julian
-TI  - Military Production in Russia Before and After the Start of the War With Ukraine (DOI 10.1080/03071847.2024.2392990)
+TI  - Military Production in Russia Before and After the Start of the War With Ukraine
 T2  - RUSI Journal
 VL  - 169
 IS  - 4
+SP  - 26
+DO  - 10.1080/03071847.2024.2392990
 PY  - 2024
 DA  - 2024/08/29/
 UR  - https://www.rusi.org/explore-our-research/publications/rusi-journal/military-production-russia-and-after-start-war-ukraine
@@ -1336,114 +1304,57 @@ AB  - Abstract only read (full text not reachable): output growth since 2022 and
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID RC12. Status: Verified (text read). Date as recorded: 2024-08-29. Used in: Comparative Cases. Verification note: RUSI page confirms Julian Cooper, RUSI Journal 169:4, 29 Aug 2024, DOI 10.1080/03071847.2024.2392990. Full text paywalled; abstract has no aircraft figures. | Status was: Secondary | 12 Dec 2026: course-folder PDF read; p. 26: state-owned companies 'can readily be ordered to increase production'
-ER  - 
-
-TY  - RPRT
-ID  - RF01
-AU  - Press Information Bureau,
-TI  - Contract for 97 LCA Mk1A signed with HAL
-PY  - 2025
-DA  - 2025/09/25/
-UR  - https://pib.gov.in/PressReleasePage.aspx?PRID=2171108
-M3  - Primary - official
-AB  - MoD signed the 97 Mk1A contract (S4 signatory)
-KW  - Verified
-KW  - Cited in paper
-KW  - Topic: Pipeline authority
-N1  - Source ID RF01. Status: Verified. Date as recorded: 2025-09-25. Used in: Authority map; framework v2 §5.
-ER  - 
-
-TY  - RPRT
-ID  - RF04
-AU  - Press Information Bureau,
-TI  - MoD signs contract with HAL for 83 LCA Tejas
-PY  - 2021
-DA  - 2021/03/02/
-UR  - https://pib.gov.in/PressReleasePage.aspx?PRID=1694844
-M3  - Primary - official
-AB  - MoD signed 83 Mk1A after CCS approval (13 Jan 2021)
-KW  - Verified
-KW  - Cited in paper
-KW  - Topic: Pipeline authority
-N1  - Source ID RF04. Status: Verified. Date as recorded: 2021-02-03. Used in: Authority map; intro fn 18.
-ER  - 
-
-TY  - RPRT
-ID  - RF06
-AU  - Press Information Bureau,
-TI  - AMCA programme execution model approved
-PY  - 2025
-DA  - 2025/05/27/
-UR  - https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2131528
-M3  - Primary - official
-AB  - ADA executes AMCA through industry partnership; public and private eligible
-KW  - Verified
-KW  - Cited in paper
-KW  - Topic: Pipeline authority
-N1  - Source ID RF06. Status: Verified. Date as recorded: 2025-05-27. Used in: Authority map. Verification note: 3 Nov 2026 review: PIB original opened (PRID 2131528, 27 May 2025): 'ADA is set to execute the programme through Industry partnership'; equal opportunity to private and public sectors; bid independently, as JV or consortia. Same release as H06. URL was: https://www.globalsecurity.org/wmd/library/news/india/2025/india-250527-india-pib03.htm | Status was: Verified via mirror; find the PIB original
+N1  - Source ID RC12. Grade: Verified.
 ER  - 
 
 TY  - NEWS
 ID  - RF09
 TI  - Govt clears project to develop AMCA 5th-generation stealth fighter
-T2  - ANI
+T2  - Business Standard
 PY  - 2024
-DA  - 2024/07/03/
+DA  - 2024/03/07/
 UR  - https://business-standard.com/india-news/govt-clears-project-to-develop-amca-5th-generation-stealth-fighter-aircraft-124030701007_1.html
 M3  - Press
 AB  - CCS sanction of AMCA development (~Rs 15,000 cr), Mar 2024
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Pipeline authority
-N1  - Source ID RF09. Status: Verified as reporting. Date as recorded: 2024-03-07. Used in: Authority map. Verification note: BS/ANI 7 Mar 2024: CCS cleared AMCA design and development by DRDO/ADA, ~Rs 15,000 cr, ~5 prototypes. No PIB release for the March 2024 CCS sanction found; PIB 27 May 2025 (execution model) does not mention it. | Author / institution was: Business Standard | Status was: Secondary
+N1  - Source ID RF09. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - RPRT
-ID  - RF14
-AU  - Ministry of Defence,
-TI  - Defence Acquisition Procedure 2020
-PY  - 2020
-UR  - https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf
+ID  - RF22
+AU  - Defence Research and Development Organisation,
+TI  - Design Organisation Approval Scheme: FAQs
+PY  - 2026
+UR  - https://drdo.gov.in/drdo/sites/default/files/inline-files/FAQsDOAS.pdf
 M3  - Primary - official
-AB  - AoN thresholds: SPB up to Rs 300 cr, DPB 300-500, DAC above 500; SQR drafting (Ch I-II)
+AB  - CEMILAC type certification; DOAS delegation for non-critical items
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Pipeline authority
-N1  - Source ID RF14. Status: Verified (text read). Date as recorded: 2020. Used in: Authority map; intro fn 18. Verification note: 3 Nov 2026 review: Old URL returns HTTP 404 (checked 3 Nov 2026); replaced with the ddpmod.gov.in copy of DAP 2020 (same document as H78, text read). URL was: https://www.mod.gov.in/sites/default/files/DAP2030new_0.pdf
+N1  - Source ID RF22. Grade: Verified. The CEMILAC certification-services page is recorded with it.
 ER  - 
 
 TY  - RPRT
 ID  - RF23
-AU  - Ministry of Defence,
-TI  - Indian Military Airworthiness Bill, 2024 (draft)
+AU  - Defence Research and Development Organisation,
+TI  - Indian Military Airworthiness Bill, 2024
 PY  - 2024
+DA  - 2024/02//
 UR  - https://drdo.gov.in/drdo/sites/default/files/inline-files/Rev_IMAA_Bill_Feb2024.pdf
 M3  - Primary - official (draft)
 AB  - CEMILAC may approve design organisations (Pt I cl 7(xviii)); DGAQA may entrust firms with quality (Pt II cl 7(4)); covers private firms
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Pipeline authority
-N1  - Source ID RF23. Status: Verified (draft text, OCR scan). Date as recorded: 2024-02. Used in: Intro fn 17; authority map.
-ER  - 
-
-TY  - RPRT
-ID  - RF26
-AU  - DGAQA,
-TI  - Role and functions; quality rating of firms and self-certification
-UR  - https://dgaeroqa.gov.in/role-function.html
-M3  - Primary - official
-AB  - DGAQA QA and acceptance (confirmed on page). Self-certification pilot from 2016 at two HAL divisions: NOT on this page - source still needed.
-KW  - Verified
-KW  - Cited in paper
-KW  - Topic: Pipeline authority
-N1  - Source ID RF26. Status: Verified. Date as recorded: undated. Used in: Intro fn 18; authority map. Verification note: 3 Nov 2026 review: Page opened: confirms DGAQA as regulatory authority for QA and final acceptance of military aircraft. It does NOT mention a self-certification pilot (2016, two HAL divisions) - that part needs another source (Authority_Map DGAQA row cites RF23, RF26 for it).
+N1  - Source ID RF23. Grade: Verified. Draft text.
 ER  - 
 
 TY  - RPRT
 ID  - RF33
 AU  - Press Information Bureau,
-TI  - LCA Mk1A wing assemblies handed over by L&T (list of private partners)
+TI  - LCA Mk1A Wing Assemblies Handed Over by L&T
 PY  - 2025
 DA  - 2025/07/17/
 UR  - https://www.pib.gov.in/PressReleasePage.aspx?PRID=2145547
@@ -1452,13 +1363,13 @@ AB  - L&T wings; VEM centre fuselage; Alpha Tocol rear fuselage; LMW intakes; TA
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Pipeline authority
-N1  - Source ID RF33. Status: Verified. Date as recorded: 2025-07-17. Used in: Intro fn 15; authority map. Verification note: 3 Nov 2026 review: PIB original opened (PRID 2145547, 17 Jul 2025, headline 'HAL receives first set of wing assemblies for LCA Mk1A from L&T'): L&T wings; VEM centre fuselage; Alpha Tocol rear fuselage; LMW air intakes; TASL fin and rudder; Amphenol looms - all confirmed. Deck footnote '(via mirror)' can be dropped. URL was: https://www.globalsecurity.org/wmd/library/news/india/2025/india-250717-i
+N1  - Source ID RF33. Grade: Verified.
 ER  - 
 
 TY  - RPRT
 ID  - RF40
 AU  - Directorate General of Aeronautical Quality Assurance,
-TI  - Quality Rating of Firms (QA model and self-certification pilot)
+TI  - Quality Rating of Firms
 PY  - 2026
 UR  - https://dgaeroqa.gov.in/quality-rating-of-firms.htm
 M3  - Primary - official
@@ -1466,7 +1377,7 @@ AB  - QA model presented to MoD on 28 Jan 2016 (Secretary Defence Production in 
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Pipeline authority
-N1  - Source ID RF40. Status: Verified. Date as recorded: undated (accessed 11 Dec 2026). Used in: Hub Authority_Map DGAQA row; intro fn 18. Verification note: 11 Dec 2026: page text read via search; the 2016 pilot and both divisions stated on the page.
+N1  - Source ID RF40. Grade: Verified.
 ER  - 
 
 TY  - RPRT
@@ -1480,7 +1391,7 @@ AB  - 30 Jun 1982 fixed-price contract with IG JAS (development, 5 prototypes, 3
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID SJ01. Status: Verified. Date as recorded: 1993. Used in: Comparative Cases.
+N1  - Source ID SJ01. Grade: Verified. Pages read on lagen.nu on 14 December 2026: p. 15 (contract of 30 June 1982), p. 33 (22 months behind schedule by June 1989), pp. 33-34 (industry would not claim compensation).
 ER  - 
 
 TY  - RPRT
@@ -1494,20 +1405,21 @@ AB  - Fixed prices with indexation; industry bears 'not insignificant' financial
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID SJ02. Status: Verified. Date as recorded: 1983. Used in: Comparative Cases. 14 Dec 2026, pages read on lagen.nu: p. 4 (industry to bear a not insignificant financial risk), p. 24 (fixed prices with index adjustment), p. 27 (fixed-price contract).
+N1  - Source ID SJ02. Grade: Verified. 14 Dec 2026, pages read on lagen.nu: p. 4 (industry to bear a not insignificant financial risk), p. 24 (fixed prices with index adjustment), p. 27 (fixed-price contract).
 ER  - 
 
 TY  - ELEC
 ID  - SJ03
-AU  - saabaircraftindustry.com,
+AU  - Saab AB,
 TI  - The Gripen story
+PY  - 2026
 UR  - https://saabaircraftindustry.com/en/the-driving-forces-behind-the-journey/a-journey/the-gripen-story/
 M3  - Company
 AB  - Index-regulated fixed price 'with extensive guarantees'; politicians wished to transfer financial responsibility to industry; IG JAS paid 50% of definition phase; type work and sub-series 1 entailed a loss for industry
 KW  - Secondary (do not cite for a claim)
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID SJ03. Status: Secondary. Date as recorded: n.d.. Used in: Comparative Cases. Verification note: All four points confirmed on the page (1982 FMV-IG JAS agreement for development + 30 aircraft, index-regulated fixed price; IG JAS paid half of definition phase; loss on type work/sub-series 1). Publisher unclear; seek FMV/Riksrevisionen.
+N1  - Source ID SJ03. Grade: Secondary (do not cite for a claim).
 ER  - 
 
 TY  - NEWS
@@ -1521,7 +1433,7 @@ AB  - First flight 9 Dec 1988; first series delivery Jun 1993; 1./F7 operational
 KW  - Secondary (do not cite for a claim)
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID SJ04. Status: Secondary. Date as recorded: n.d. (entries to 2007). Used in: Comparative Cases. Verification note: All entries match: first flight 9 Dec 1988; 39102 to F7 8 Jun 1993 (FMV 11 Jun); 1./F7 operational 1 Nov 1997; Batch 2 (96A+14B) 3 Jun 1992; Batch 3 (64) 26 Jun 1997. Enthusiast site; needs official source.
+N1  - Source ID SJ04. Grade: Secondary (do not cite for a claim).
 ER  - 
 
 TY  - ELEC
@@ -1536,7 +1448,7 @@ AB  - Gripen E framework SEK 47.2 bn incl. possible Swiss order; initial develop
 KW  - Verified
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID SJ05. Status: Verified. Date as recorded: 2013-02-15. Used in: Comparative Cases.
+N1  - Source ID SJ05. Grade: Verified.
 ER  - 
 
 TY  - ELEC
@@ -1544,13 +1456,14 @@ ID  - SJ06
 AU  - Saab AB,
 TI  - AGM presentation 2013
 PY  - 2013
+DA  - 2013/04//
 UR  - https://www.saab.com/globalassets/corporate/corporate-governance/annual-general-meeting/2013/en/hakan-buskhe_agm-presentation-2013.pdf
 M3  - Company
 AB  - Development orders from FMV SEK 13.2 bn; 'The complete development of Gripen E'
 KW  - Verified
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID SJ06. Status: Verified. Date as recorded: 2013-04. Used in: Comparative Cases.
+N1  - Source ID SJ06. Grade: Verified.
 ER  - 
 
 TY  - ELEC
@@ -1565,7 +1478,7 @@ AB  - Gripen E first flight 15 Jun 2017
 KW  - Verified
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID SJ07. Status: Verified. Date as recorded: 2017-06-15. Used in: Comparative Cases.
+N1  - Source ID SJ07. Grade: Verified.
 ER  - 
 
 TY  - NEWS
@@ -1581,7 +1494,35 @@ AB  - First operational Gripen E to Swedish AF at Såtenäs (F 7) on 20 Oct 2025
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID SJ08. Status: Verified as reporting. Date as recorded: 2025-10-21. Used in: Comparative Cases. Verification note: TWZ (Newdick, 21 Oct 2025) confirms first operational Gripen E received 20 Oct 2025 at Satenas (F 7), first of 60, and Brazil 36 with 15 built locally. Saab/FMV release not reached (search budget exhausted). | Status was: Secondary
+N1  - Source ID SJ08. Grade: Verified as reporting (attribute in the sentence).
+ER  - 
+
+TY  - ELEC
+ID  - SJ22
+AU  - Turkish Aerospace,
+TI  - KAAN
+PY  - 2026
+UR  - https://www.tusas.com/en/products/aircraft/indigenous-development/tf
+M3  - Company
+AB  - Agreement signed with SSB 5 Aug 2016 (preliminary design phase); first flight 21 Feb 2024; 'led by Turkish Aerospace as the main contractor'; TA a subsidiary of TAFF and SSB
+KW  - Verified
+KW  - Cited in paper
+KW  - Topic: Comparative
+N1  - Source ID SJ22. Grade: Verified.
+ER  - 
+
+TY  - ELEC
+ID  - SJ23
+AU  - Turkish Aerospace,
+TI  - HÜRJET
+PY  - 2026
+UR  - https://www.tusas.com/en/products/aircraft/indigenous-development/hurjet
+M3  - Company
+AB  - Developed by TAI engineers; first flight 25 Apr 2023; P2 12 Nov 2024; GE F404; delivery to Air Force scheduled 2026
+KW  - Verified
+KW  - Cited in paper
+KW  - Topic: Comparative
+N1  - Source ID SJ23. Grade: Verified.
 ER  - 
 
 TY  - JOUR
@@ -1593,6 +1534,7 @@ AU  - Egeli, Sıtkı
 TI  - Balancing aspiration and reality: autarky in Turkish defence industrial policy
 T2  - Defence Studies
 VL  - 25
+IS  - 2
 SP  - 383
 EP  - 406
 PY  - 2025
@@ -1602,7 +1544,7 @@ AB  - p.397: KAAN expected more expensive than foreign competitors due to infras
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID SJ26. Status: Verified. Date as recorded: 2025. Used in: Comparative Cases.
+N1  - Source ID SJ26. Grade: Verified.
 ER  - 
 
 TY  - NEWS
@@ -1617,21 +1559,21 @@ AB  - TAI launched Hürjet in 2017; 16 aircraft first stage; TuAF entry anticipa
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID SJ31. Status: Verified as reporting. Date as recorded: 2023-04-26. Used in: Comparative Cases. Verification note: Overt Defense: first flight 25 Apr (2023), 26 min. Confirms TAI launched Hurjet in 2017 (T-38/F-5 replacement), 16 aircraft first stage and Turkish AF entry expected by 2025. No byline; year inferred from URL. | Status was: Secondary
+N1  - Source ID SJ31. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - RPRT
 ID  - TA01
 AU  - Comptroller and Auditor General of India,
-TI  - Report No. 17 of 2015: Performance Audit on Design, Development, Manufacture and Induction of Light Combat Aircraft (Air Force)
+TI  - Report No. 17 of 2015: Performance Audit on Design, Development, Manufacture and Induction of Light Combat Aircraft
 PY  - 2015
 UR  - https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2015/Union_Performance_Defense_Design__Manufacture_Light_Combat%20Aircraft_17_2015.pdf
 M3  - Audit
-AB  - 1983 sanction Rs 560 cr; FSED I/II/III sanctions, costs and milestone tables (planned vs actual); IOC Dec 2013; IOC/FOC series contracts (Mar 2006, Dec 2010) with contracted delivery windows; Kaveri sanction/cost/spend; Annexure-I financial progress. Read in full by agent.
+AB  - 1983 sanction Rs 560 cr; FSED I/II/III sanctions, costs and milestone tables (planned vs actual); IOC Dec 2013; IOC/FOC series contracts (Mar 2006, Dec 2010) with contracted delivery windows; Kaveri sanction/cost/spend; Annexure-I financial progress. Read in full by agent. LCA FSED Phase II cost +75%; IOC Dec 2013 vs Dec 2005 sanction HAL built facilities for 4 aircraft a year against 8 sanctioned; limited-series aircraft 4–51 months late, each to a different configuration as ADA changed the design; ADA used aircraft for its own testing.
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID TA01. Status: Verified. Date as recorded: 2015 (audit position Jan 2015). Used in: Fighter Schedule Panel. Verification note: 3 Nov 2026 review: URL cell held extra text; landing page moved here: https://cag.gov.in/en/audit-report/details/1718. Re-checked 3 Nov 2026: IOC planned Dec 2005 / achieved Dec 2013 and FOC planned Dec 2008 (Table II, para 2.2, p.10); 1983 sanction Rs 560 cr; FSED-II Rs 3,301.78 cr (Nov 2001) + Rs 2,475.78 cr; ASR Oct 1985 (Executive Summary).
+N1  - Source ID TA01. Grade: Verified. Also recorded earlier as H08, H67. Chapter II (Project Progress) is filed as chapter_5 on cag.gov.in.
 ER  - 
 
 TY  - RPRT
@@ -1639,20 +1581,20 @@ ID  - TA04
 AU  - Press Information Bureau,
 TI  - Progress in Production of Tejas Aircraft
 PY  - 2019
-DA  - 2019/11/02/
+DA  - 2019/02/11/
 UR  - https://pib.gov.in/PressReleasePage.aspx?PRID=1563888
 M3  - Official
 AB  - FOC contract 23 Dec 2010 to complete Dec 2016; ADA released FOC documents 31 Dec 2018; 12 of 16 IOC fighters delivered; first IOC fighter delivered 2016-17; balance 4 by Mar 2019; Rs 1381.04 cr (Mar 2017) to raise capacity 8->16/yr.
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID TA04. Status: Verified. Date as recorded: 2019-02-11. Used in: Fighter Schedule Panel.
+N1  - Source ID TA04. Grade: Verified.
 ER  - 
 
 TY  - RPRT
 ID  - TA05
 AU  - Public Accounts Committee,
-TI  - 114th Report: Design, Development, Manufacture and Induction of LCA (on CAG Report 17 of 2015)
+TI  - 114th Report: Design, Development, Manufacture and Induction of LCA
 PY  - 2018
 DA  - 2018/12/14/
 UR  - https://eparlib.sansad.in/bitstream/123456789/783969/1/16_Public_Accounts_114.pdf
@@ -1661,7 +1603,7 @@ AB  - Restates CAG tables; first IOC series-production aircraft handed to IAF Ja
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID TA05. Status: Verified. Date as recorded: 2018-12-14. Used in: Fighter Schedule Panel.
+N1  - Source ID TA05. Grade: Verified.
 ER  - 
 
 TY  - NEWS
@@ -1677,13 +1619,13 @@ AB  - Final 2 FOC trainers handed over 18 Sep 2026, completing 2006 and 2010 ord
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Schedule
-N1  - Source ID TA07. Status: Verified as reporting. Date as recorded: 2026-09-18. Used in: Fighter Schedule Panel. Verification note: ThePrint 18 Sep 2026 opened: last two Mk1 trainers handed over; 2006+2010 orders = 40; no Mk1A handed over; 10 F404 received; CMD Ravi Kota hopes Mk1A deliveries by FY-end. AIR/Swarajya corroborate. | Status was: Secondary
+N1  - Source ID TA07. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
-TY  - RPRT
+TY  - NEWS
 ID  - TA08
-AU  - All India Radio News,
 TI  - HAL hands over Tejas twin seater, HTT-40 trainer aircraft to Indian Air Force
+T2  - All India Radio News
 PY  - 2026
 DA  - 2026/09/18/
 UR  - https://newsonair.gov.in/hal-hands-over-tejas-twin-seater-htt-40-trainer-aircraft-to-indian-air-force/
@@ -1692,13 +1634,13 @@ AB  - Two Tejas FOC twin-seat trainers handed over 18 Sep 2026; HAL plans to del
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID TA08. Status: Verified. Date as recorded: 2026-09-18. Used in: Fighter Schedule Panel. Verification note: 3 Nov 2026 review: Opened (18 Sep 2026): two Tejas FOC twin-seat trainers handed over; 'HAL also handed over the first HTT-40 basic trainer aircraft to the Indian Air Force'; 29 Mk1A twin-seaters by 2033-34 - confirmed.
+N1  - Source ID TA08. Grade: Verified.
 ER  - 
 
-TY  - NEWS
+TY  - ELEC
 ID  - TA10
-TI  - IAF may get deliveries of LCA Tejas from Feb next year: Defence ministry
-T2  - Business Standard
+AU  - Press Information Bureau,
+TI  - Ministry of Defence release, 30 June 2023: Tejas Mk1A deliveries expected to commence in February 2024
 PY  - 2023
 DA  - 2023/06/30/
 UR  - https://pib.gov.in/PressReleasePage.aspx?PRID=1936373
@@ -1707,7 +1649,7 @@ AB  - MoD: Mk1A deliveries expected to commence Feb 2024.
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID TA10. Status: Verified. Date as recorded: 2023-06-30. Used in: Fighter Schedule Panel. Verification note: Upgraded: PIB 30 Jun 2023 'LCA Tejas completes seven years of service' (PRID 1936373) states 'Contracted deliveries of the aircraft are expected to commence in February 2024.' BS/PTI copy matches. | Author / institution was: Business Standard / PTI (quoting Ministry of Defence) | URL was: https://www.business-standard.com/india-news/iaf-may-get-deliveries-of-lca-tejas-from-feb-next-year-defence-mi
+N1  - Source ID TA10. Grade: Verified.
 ER  - 
 
 TY  - ELEC
@@ -1715,14 +1657,14 @@ ID  - TA16
 AU  - Hindustan Aeronautics Limited,
 TI  - Clarification regarding LCA Mk1A Deliveries
 PY  - 2026
-DA  - 2026/05/02/
+DA  - 2026/02/05/
 UR  - https://hal-india.co.in/backend/?p=16271
 M3  - Company
 AB  - Five Mk1A 'fully ready for delivery'; nine more built and flown awaiting GE engines; five engines received; in discussion with IAF; no handover stated.
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID TA16. Status: Verified. Date as recorded: 2026-02-05. Used in: Fighter Schedule Panel.
+N1  - Source ID TA16. Grade: Verified.
 ER  - 
 
 TY  - NEWS
@@ -1737,7 +1679,7 @@ AB  - Primary (HAL NSE filing of the PIB release, 25 Sep 2025): contract date, 6
 KW  - Verified
 KW  - Used in workbook only
 KW  - Topic: Schedule
-N1  - Source ID TA17. Status: Verified. Date as recorded: 2026-09-14. Used in: Fighter Schedule Panel. Verification note: The Week quotes unnamed MoD document (idrw: 'annual report'): deliveries Sep 2027-Sep 2033. HAL NSE filing of PIB release (25 Sep 2025) confirms contract date, 68+29 aircraft, deliveries from 2027-28 over six years. Exact months press-only. | URL was: https://www.theweek.in/news/defence/2026/09/14/lca-tejas-mk1a-delivery-question-gets-a-clear-answer-defence-ministry-sets-timeline-for-97-aircraft-o
+N1  - Source ID TA17. Grade: Verified.
 ER  - 
 
 TY  - NEWS
@@ -1752,7 +1694,7 @@ AB  - First Mk1A originally due Mar 2024, none delivered as of 19 Sep 2026; GE m
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Schedule
-N1  - Source ID TA23. Status: Verified as reporting. Date as recorded: 2026-09-19. Used in: Fighter Schedule Panel. Verification note: Swarajya Staff (19 Sep 2026) opened: first Mk1A due Mar 2024, none delivered; GE missed Mar 2026 engine deadline; MoD target 18-24 ready by end-2026; Rajnath remarks at 18 Sep Bengaluru handover. Matches. | Status was: Secondary | 3 Nov 2026 review: Re-opened (Swarajya Staff, 19 Sep 2026): 'not a single aircraft has been delivered'; first due Mar 2024; GE missed Mar 2026 deadline; MoD target 18-24
+N1  - Source ID TA23. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -1760,14 +1702,14 @@ ID  - TA30
 TI  - Tejas MK-2 to fill capability void: IAF chief
 T2  - The Pioneer
 PY  - 2022
-DA  - 2022/02/09/
+DA  - 2022/09/02/
 UR  - https://www.dailypioneer.com/2022/india/tejas-mk-2-to-fill-capability-void--iaf-chief.html
 M3  - Press
 AB  - CCS sanctioned Rs 10,000 cr for Mk2; first flight in 2-3 years; series production from 2028.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID TA30. Status: Verified as reporting. Date as recorded: 2022-09-02. Used in: Fighter Schedule Panel. Verification note: Pioneer News Service (2 Sep 2022) opened: CAS VR Chaudhari - CCS Rs 10,000 cr, first flight in 2-3 years, series production 2028. Matches. ThePrint/Times Now clips give Rs 6,500 cr + 2,500 cr earlier (~9,000). | Status was: Secondary
+N1  - Source ID TA30. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -1783,7 +1725,7 @@ AB  - AMCA feasibility from 2009 with Rs 90 cr; ~Rs 400 cr for detailed design p
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID TA32. Status: Verified as reporting. Date as recorded: 2019-02-19. Used in: Fighter Schedule Panel. Verification note: Onmanorama (Anantha Krishnan M.) opened; all figures match (2009 feasibility Rs 90 cr, ~Rs 400 cr design phase, PDP ended 2017, flight before 2025, CCS pending). Actual headline differs; page timestamp shows 10 Dec 2020 update. | Title was: India stealth fighter project AMCA | Status was: Secondary
+N1  - Source ID TA32. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -1798,7 +1740,7 @@ AB  - Kaveri ~72 kN vs 83-85 kN needed; delinked from LCA in 2008; dry derivativ
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID TA36. Status: Verified as reporting. Date as recorded: 2026-02-02. Used in: Fighter Schedule Panel. Verification note: The Week News Desk (2 Feb 2026) opened: Kamat - 72 kN vs 83-85 kN needed; delinked 2008; dry derivative for UCAVs; new engine ready 2035-36 if CCS sanctions in 2026; first two AMCA sqns on F414. Matches. | Status was: Secondary
+N1  - Source ID TA36. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -1806,14 +1748,14 @@ ID  - TA41
 TI  - GE delivers another F404-IN20 engine for Tejas Mk1A, total supply to HAL stands at 16
 T2  - India TV News
 PY  - 2026
-DA  - 2026/07/12/
+DA  - 2026/12/07/
 UR  - https://www.indiatvnews.com/news/india/ge-delivers-another-f404-in20-engine-for-tejas-mk1a-total-supply-to-hal-stands-at-16-latest-updates-2026-12-07-1061313
 M3  - Press
 AB  - 16th F404-IN20 delivered (arriving within a week); 2021 contract for 99 engines worth Rs 5,375 cr.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID TA41. Status: Verified as reporting. Date as recorded: 2026-12-07. Used in: Fighter Schedule Panel Deliveries row 18; HAL model Control C68. Verification note: 11 Dec 2026: opened. India Strategic (Dec 2026) and NKTV (8 Dec 2026): 16th delivered, four more due by end-December (a forecast, not used).
+N1  - Source ID TA41. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -1829,7 +1771,7 @@ AB  - ACM Dixit: 'Within this financial year, we will have a squadron'; Mk1A joi
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID TA42. Status: Verified as reporting. Date as recorded: 2026-11-16. Used in: HAL model Control rows 78, 80; stakes figure. Verification note: 11 Dec 2026: opened. HAL's own commitment of 16-18 aircraft by 31 Mar 2027 reported by Indian Defence News (2 Dec 2026, agencies) - lead only.
+N1  - Source ID TA42. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -1844,13 +1786,13 @@ AB  - Three engines in August and four in September 2026 (cumulative 14); none i
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Schedule
-N1  - Source ID TA43. Status: Verified as reporting. Date as recorded: c. 2026-11-23. Used in: Fighter Schedule Panel Deliveries rows 16-17. Verification note: 11 Dec 2026: from search snippet and defence.in (Nov 2026) giving the same 3/4/0/1 path; supersedes IC13 (Unverified) for the 30 Sep count of 14.
+N1  - Source ID TA43. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - ELEC
 ID  - TU01
 AU  - Turkish Aerospace,
-TI  - About Us (corporate history and stakeholders)
+TI  - About Us
 PY  - 2026
 UR  - https://www.tusas.com/en/corporate/about-us
 M3  - Company
@@ -1858,7 +1800,7 @@ AB  - Founded 28 Jun 1973; TAI JV 1984 for F-16; foreign shares bought 2005 and 
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID TU01. Status: Verified. Date as recorded: accessed 2026-10-27. Used in: Comparative Cases (deep pass).
+N1  - Source ID TU01. Grade: Verified.
 ER  - 
 
 TY  - NEWS
@@ -1866,14 +1808,14 @@ ID  - TU13
 TI  - ATAK turns A129 decidedly Turkish
 T2  - AIN Online
 PY  - 2007
-DA  - 2007/06/11/
+DA  - 2007/11/06/
 UR  - https://oldain.ainonline.com/aviation-news/2007-11-06/atak-turns-a129-decidedly-turkish
 M3  - Press
 AB  - Contract finalised 7 Sep 2007; 51 + 41 options; USD 2.7 bn programme (AW ~USD 1.7 bn); deliveries from 2013; TAI prime contractor; LHTEC CTS800-4N; mission computer and software by the AsMaTa consortium (Aselsan, TÜBİTAK-MAM, TAI); Aselsan helmet cueing, Aselflir-300T and EW suite (3 Nov 2026: used for T129 leap item 4)
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID TU13. Status: Verified as reporting. Date as recorded: 2007-11-06. Used in: Comparative Cases (deep pass). Verification note: Opened (AIN, 6 Nov 2007, no byline): finalised 7 Sep 2007; 51 + 41 options; $2.7bn; AW ~$1.7bn (Finmeccanica sources); 2013 deliveries; TAI prime; CTS800-4N. | Status was: Secondary | 3 Nov 2026: re-opened for the T129 mission-system item: 'Aselsan, TüBiTak-MAM and TAI formed a consortium known as AsMaTa' for the mission computer and software.
+N1  - Source ID TU13. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -1881,14 +1823,14 @@ ID  - TU14
 TI  - Military strives to finalize attack helicopter project
 T2  - Hürriyet Daily News
 PY  - 2012
-DA  - 2012/02/12/
+DA  - 2012/12/02/
 UR  - https://www.hurriyetdailynews.com/amp/military-strives-to-finalize-attack-helicopter-project-35972
 M3  - Press
 AB  - 9 urgent T129s due year-end 2012; rest from 2013; agreement worth USD 3.2 bn effective 22 Jun 2008; order raised to 60 in Nov 2010
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID TU14. Status: Verified as reporting. Date as recorded: 2012-12-02. Used in: Comparative Cases (deep pass). Verification note: Opened. HDN 2 Dec 2012: first nine by end-2012; rest from 2013; ~$3.2bn deal effective 22 Jun 2008; nine added Nov 2010 to 60. | Status was: Secondary
+N1  - Source ID TU14. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -1904,7 +1846,7 @@ AB  - 9 early-delivery T-129As entered inventory 22 Apr 2014; 4 handed over in 2
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID TU15. Status: Verified as reporting. Date as recorded: 2014-04-25. Used in: Comparative Cases (deep pass). Verification note: Opened. Tringham, Shephard 25 Apr 2014: SSM said nine EDH T-129As 'included in the inventory' on 22 Apr; four handed over in 2013. | Status was: Secondary
+N1  - Source ID TU15. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -1912,19 +1854,19 @@ ID  - TU28
 TI  - Hürjet projesinde önemli gelişme: Üretilen ilk ön gövde montaj hattına taşındı
 T2  - İHA via Milliyet
 PY  - 2022
-DA  - 2022/11/06/
+DA  - 2022/06/11/
 UR  - https://www.milliyet.com.tr/ekonomi/hurjet-projesinde-onemli-gelisme-uretilen-ilk-on-govde-montaj-hattina-tasindi-6771166
 M3  - Press
 AB  - Hürjet launched by TUSAŞ in 2017 with its own resources
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID TU28. Status: Verified as reporting. Date as recorded: 2022-06-11. Used in: Comparative Cases (deep pass). Verification note: Opened. Milliyet/İHA 11 Jun 2022: 'TUSAŞ ... 2017 yılında kendi öz kaynakları ile başlattığı HÜRJET'. | Status was: Secondary
+N1  - Source ID TU28. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
 ID  - TU29
-TI  - 2025'ten sonra her ay hangardan 2 Hürjet çıkacak (Kotil)
+TI  - 2025’ten sonra her ay hangardan 2 Hürjet çıkacak
 T2  - haber.aero
 PY  - 2022
 DA  - 2022/01/16/
@@ -1934,7 +1876,7 @@ AB  - Kotil: project carried on own funds since 2018 until SSİK order; 6-7 airc
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID TU29. Status: Verified as reporting. Date as recorded: 2022-01-16. Used in: Comparative Cases (deep pass). Verification note: Opened. haber.aero 16 Jan 2022, Kotil: own funds since 2018, waiting for an order; 6-7 in first year then 24/yr; 2 per month after 2025. | Status was: Secondary
+N1  - Source ID TU29. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -1950,7 +1892,7 @@ AB  - TF-X rollout and Hürjet first flight planned 18 Mar 2023; TF-X first flig
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID TU30. Status: Verified as reporting. Date as recorded: 2022-07-20. Used in: Comparative Cases (deep pass). Verification note: Opened. Tim Martin, 20 Jul 2022: TF-X rollout and Hürjet first flight planned 18 Mar 2023; F110 already delivered; TF-X first flight Mar 2025; deliveries from 2028. | Title was: Turkish Aerospace to mark Çanakkale victory anniversary with TF-X rollout and Hürjet first flight | Status was: Secondary
+N1  - Source ID TU30. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -1965,12 +1907,12 @@ AB  - First Hürjet for TuAF flew 30 Aug 2026 (18 min); 6 planned in first stage
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID TU31. Status: Verified as reporting. Date as recorded: 2026-08-30. Used in: Comparative Cases (deep pass). Verification note: Opened. NTV 30 Aug 2026: first Hürjet for TuAF flew 30 Aug, 18 minutes; initial production plan of six. | Status was: Secondary
+N1  - Source ID TU31. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
 ID  - TU34
-TI  - TAI TF-X Stealth Fighter (project profile)
+TI  - TAI TF-X Stealth Fighter
 T2  - Airforce Technology
 PY  - 2020
 DA  - 2020/07/16/
@@ -1980,7 +1922,7 @@ AB  - Aug 2016 four-year SSM contract for preliminary design; BAE GBP 100 m; pre
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID TU34. Status: Verified as reporting. Date as recorded: 2020-07-16. Used in: Comparative Cases (deep pass). Verification note: Opened (16 Jul 2020): Aug 2016 four-year SSM contract; BAE £100m deal (Jan 2017); preliminary design concluded Dec 2017; first flight 2025; service 2028. | Status was: Secondary
+N1  - Source ID TU34. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - STAT
@@ -1994,5 +1936,19 @@ AB  - A business loss other than a speculation loss may be carried forward for u
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: HAL
-N1  - Source ID H83A. Read on the Income Tax Department site on 14 Dec 2026. Successor to s. 72 of the Income-tax Act, 1961 (H83).
+N1  - Source ID H83A. Grade: Verified. Read on the Income Tax Department site on 14 December 2026. Successor to s. 72 of the Income-tax Act, 1961 (H83).
+ER  - 
+
+TY  - ELEC
+ID  - SJ04A
+AU  - Aeroseum,
+TI  - The Gripen: An All-Rounder
+PY  - 2026
+UR  - https://aeroseum.se/?p=15453
+M3  - Museum history page
+AB  - First flight of the first Gripen prototype, 39-1, on 9 December 1988.
+KW  - Verified as reporting (attribute in the sentence)
+KW  - Cited in paper
+KW  - Topic: Sweden
+N1  - Source ID SJ04A. Grade: Verified as reporting (attribute in the sentence). Read on 14 December 2026. Aeroseum is the Swedish aviation museum at Gothenburg. Carries the first-flight date in the panel in place of SJ04, which is Secondary.
 ER  - 
