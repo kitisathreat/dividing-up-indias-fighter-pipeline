@@ -304,7 +304,7 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
 KW  - Course reading
-N1  - Source ID FU22. Grade: Verified. The syllabus lists this volume as published in 2019 (New York: Routledge). The record and the paper give 2020 (London).
+N1  - Source ID FU22. Grade: Verified. The syllabus lists this volume as published in 2019 (New York: Routledge). The record and the paper give 2020 (London). The volume was published in November 2019 with a copyright year of 2020, the year used here. The syllabus lists it as 2019.
 ER  - 
 
 TY  - RPRT
@@ -1271,7 +1271,7 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
-N1  - Source ID LT28. Grade: Verified.
+N1  - Source ID LT28. Grade: Verified. The volume was published in November 2019 with a copyright year of 2020, the year used here. The syllabus lists it as 2019.
 ER  - 
 
 TY  - CHAP
@@ -1534,6 +1534,27 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
 N1  - Source ID SJ23. Grade: Verified.
+ER  - 
+
+TY  - JOUR
+ID  - SJ21
+AU  - Evron, Yoram
+TI  - Israel's defence industry: adaptation and growth in a changing arms market
+T2  - Defence Studies
+VL  - 25
+IS  - 2
+SP  - 301
+EP  - 321
+PY  - 2025
+DO  - 10.1080/14702436.2025.2472720
+UR  - https://doi.org/10.1080/14702436.2025.2472720
+M3  - Journal article (course reading)
+AB  - p. 305: the United States had funded much of the Lavi fighter's research and development, decided to stop backing the programme, and the Lavi was cancelled in 1987. The United States then offered Israel advanced F-16s.
+KW  - Verified
+KW  - Cited in paper
+KW  - Topic: Comparative
+KW  - Course reading
+N1  - Source ID SJ21. Grade: Verified. Page 305 read in the course PDF.
 ER  - 
 
 TY  - JOUR
