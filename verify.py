@@ -469,7 +469,7 @@ I, HH, E, CK, SN, EN = (wb[n] for n in ("Inputs", "HeadToHead", "Evidence", "Che
 inp = {I[f"A{r}"].value: float(I[f"C{r}"].value) for r in range(4, 20)}
 p, x, m, t, g, s, fee = inp["I01"], inp["I02"], inp["I03"], inp["I04"], inp["I05"], inp["I08"], inp["I16"]
 # ---- the panel, recomputed from the dates and from the grades in references.ris
-ORDER = {"Verified": 3, "Citation verified": 3, "Verified as reporting": 2, "Secondary": 1, "Unverified": 0, "": -1}
+ORDER = {"Verified": 3, "Citation verified": 2, "Verified as reporting": 2, "Secondary": 1, "Unverified": 0, "": -1}
 NAME = {3: "Verified", 2: "Verified as reporting", 1: "Secondary", 0: "Unverified", -1: "no grade"}
 ids_in = lambda cell: re.findall(r"[A-Z]{1,2}\d{2,3}A?", str(cell or ""))
 panel = []
