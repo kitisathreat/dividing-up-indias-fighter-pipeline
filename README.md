@@ -63,13 +63,13 @@ PA is the Paper Analysis workbook and HAL the HAL Financial Model. Percentages a
 | HAL cash and deposits: Rs 46,197 crore | PA, Inputs C15 (I12), and HAL, KPIs I27 |
 | AMCA first-flight target: September 2028 | PA, Inputs C16 (I13, coded 2028.71) |
 | Years late, split programmes: mean 3.88 (n = 5), median 2.8 | PA, Evidence I18, I19 and I20 |
-| Years late, aligned programmes: mean 1.56 (n = 7), median 1.0 | PA, Evidence I21, I22 and I23 |
-| Gap from C to D: 2.3 years, first flight August 2032 (A to C) and April 2030 (D) | PA, HeadToHead E23, B17 and E17 |
+| Years late, aligned programmes: mean 1.50 (n = 7), median 1.0 | PA, Evidence I21, I22 and I23 |
+| Gap from C to D: 2.4 years, first flight August 2032 (A to C) and March 2030 (D) | PA, HeadToHead E23, B17 and E17 |
 | Gap on medians: 1.8 years | PA, Sensitivity E5 |
-| Without India: split 1.4, aligned 1.65, gap −0.25 | PA, Sensitivity C6, D6 and E6 |
-| Sweden's Gripen E/F left out: aligned 0.60, gap 3.3, and without India 0.52 and 0.9 | PA, Sensitivity D7, E7, D8 and E8 |
-| Brazil's Gripen E/F coded aligned: split 4.35, aligned 1.61, gap 2.7, and without India 0.8, 1.70 and −0.9 | PA, Sensitivity C9, D9, E9, C10, D10 and E10 |
-| HJT-36 added at 7.3 years: aligned 2.28, gap 1.6 | PA, Sensitivity C14, D11 and E11 |
+| Without India: split 1.4, aligned 1.58, gap −0.18 | PA, Sensitivity C6, D6 and E6 |
+| Sweden's Gripen E/F left out: aligned 0.53, gap 3.3, and without India 0.44 and 1.0 | PA, Sensitivity D7, E7, D8 and E8 |
+| Brazil's Gripen E/F coded aligned: split 4.35, aligned 1.56, gap 2.8, and without India 0.8, 1.64 and −0.8 | PA, Sensitivity C9, D9, E9, C10, D10 and E10 |
+| HJT-36 added at 7.3 years: aligned 2.225, gap 1.655 (printed 1.7) | PA, Sensitivity C14, D11 and E11 |
 | Each programme's years late (Table A1) | PA, Evidence I4 to I15 |
 | Cost growth: LCA 75 percent, T129 19 percent, Gripen E/F 2 percent, KF-21 −5 percent | PA, Evidence J6, J5, J4 and J11 |
 | Split mean cost growth without the LCA: about 10 percent | PA, Evidence I26 (10.2 percent) |
