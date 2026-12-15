@@ -10,7 +10,7 @@ The paper compares four ways of dividing the design, building and financing of I
 |---|---|
 | `Paper Analysis - DTIA Fall 2026.xlsx` | Every number in the paper's comparison. Tabs: **README**, **HeadToHead** (the four configurations and the effect of each single change, the paper's Table 1), **Inputs** (each input with its source), **Evidence** (the 12-programme delay and cost panel, with the source of each planned and actual date), **Sensitivity** (the robustness checks quoted in the paper), **Engines** (the F404 delivery record), **Checks** (nine checks and one information row). |
 | `HAL Financial Model (Consolidated) - DTIA Fall 2026.xlsx` | A three-statement model of Hindustan Aeronautics Ltd (HAL), built from its stock-exchange filings and annual reports since its listing in 2018 and reconciled to the audited totals. Its Sensitivities tab holds the Tejas Mk1A delivery series plotted in Figure 1. Its README tab lists the tabs the paper uses. |
-| `references.ris` | The 124 sources that the paper cites or the workbooks use, in RIS format. |
+| `references.ris` | The 125 sources that the paper cites or the workbooks use, in RIS format. |
 | `verify.py` | One script that recomputes both workbooks from their inputs, checks the panel's grades and every source ID the workbooks use against `references.ris`, and checks the paper's headline figures, typed into the script by hand, against the workbooks. |
 | `figures.py` and `figures/` | The script that draws Figures 1 and 2 from the workbooks, and the two images. |
 
@@ -20,7 +20,7 @@ Import `references.ris` into Zotero with File > Import. Each record carries:
 
 - its source ID (for example `H41`) in the ID field and in the note, which is the ID the workbooks cite,
 - a tag for its grade, in the words the file uses: *Verified*, *Verified as reporting (attribute in the sentence)*, *Citation verified* or *Secondary (do not cite for a claim)*,
-- a tag saying whether the paper cites it (*Cited in paper*, 92 records) or only a workbook uses it (*Used in workbook only*, 32 records),
+- a tag saying whether the paper cites it (*Cited in paper*, 93 records) or only a workbook uses it (*Used in workbook only*, 32 records),
 - an abstract saying what the source gives.
 
 A Verified source may carry a claim in the paper without attribution. A Verified-as-reporting source is attributed in the sentence. A Citation-verified source has a confirmed reference, but its text was not re-read for the paper. A Secondary source carries no claim. Undated web pages carry their access date in place of a publication date.
