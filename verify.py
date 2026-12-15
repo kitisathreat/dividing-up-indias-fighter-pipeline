@@ -509,6 +509,9 @@ printed = {"overrun Rs 4,768 cr": (ov, 0, 4768), "A share 102%": (exp["B8"] * 10
            "state bears Rs 4,869 / 4,093 / 2,104 cr": (exp["B9"] + exp["C9"] / 1e5 + exp["D9"] / 1e10, 0, round(4869 + 4093 / 1e5 + 2104 / 1e10))}
 bad = [(k, round(a_, d_), w) for k, (a_, d_, w) in printed.items() if round(a_, d_) != w]
 rec("Paper Analysis: the figures printed in the paper's Table 1 follow from the inputs at printed rounding", not bad, str(bad))
+rec("Paper Analysis: Configuration A at a zero fee is in cells (100%, Rs 19,768 cr, -14 points, -Rs 3,178 cr) and the mean overrun without the LCA is about 10%",
+    HH["B28"].value == 1 and round(HH["B29"].value) == round(p + ov) == 19768 and round(HH["B30"].value) == -14 and round(HH["B31"].value) == -3178 and round(E["I26"].value * 100) == 10,
+    f"{HH['B29'].value:.0f} / {HH['B30'].value:.1f} / {HH['B31'].value:.0f} / {E['I26'].value:.3f}")
 ok = all((1 + f * (1 - rcv) >= 1 >= mm + (1 - mm) * rcv > mm + (1 - mm) * s) for mm in [i / 100 for i in range(100)] for f in (0, 0.05, 0.1, 0.2))
 rec("Paper Analysis: ranking A >= B > C holds for every I03 from 0% to 99% and every fee tested from 0% to 20%", ok)
 def tdate(y): yy = int(y); return ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][int((y - yy) * 12)] + f" {yy}"
