@@ -57,7 +57,7 @@ prog = [(E[f"A{r}"].value, E[f"D{r}"].value, E[f"I{r}"].value, E[f"B{r}"].value 
 trainer = ("Super Tucano", "T-50", "Hürjet", "HTT-40")
 for grp, yy, mean, wo in (("SPLIT", 1, S["C4"].value, S["C6"].value), ("ALIGNED", 0, S["D4"].value, S["D6"].value)):
     for i, p in enumerate(sorted((p for p in prog if p[1] == grp), key=lambda p: p[2])):
-        j = (i % 3 - 1) * 0.12
+        j = (i % 3 - 1) * 0.16
         a.scatter(p[2], yy + j, s=70, marker="s" if any(t in p[0] for t in trainer) else "o", facecolor=v(0.15) if p[3] else "white", edgecolor=v(0.15), zorder=3)
         if p[4]: a.annotate("", xy=(p[2] + 0.45, yy + j), xytext=(p[2] + 0.12, yy + j), arrowprops=dict(arrowstyle="->", color=v(0.15), lw=1))
     a.plot([mean, mean], [yy - 0.3, yy + 0.3], color=v(0.6), lw=2.5); a.plot([wo, wo], [yy - 0.3, yy + 0.3], color=v(0.6), lw=1.5, ls=":")
