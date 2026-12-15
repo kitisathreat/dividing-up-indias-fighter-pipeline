@@ -408,7 +408,7 @@ if True:
     bad = [(t, _st.get(t)) for t in used if t not in _st or _st[t] in ("", "Secondary", "Unverified")]
     rec("Sources rows 61-67 (evidence for the Base Mk1A levers) cite sources in references.ris of a usable grade (no lead-only IC13)",
         not bad and "IC13" not in used and len(used) >= 6, f"used={used} bad={bad}")
-rec("Evidence: Base FY27 Mk1A deliveries = the promised first squadron (16), below the 18 engines on hand; none delivered by 11-Dec-2026 "
+rec("Evidence: Base FY27 Mk1A deliveries = the promised first squadron (16), below the 18 engines expected on hand at 31-Mar-2027; none delivered by 11-Dec-2026 "
     "(TA42). Re-check at 31-Mar-2027", False,
     f"Base delivers {base['_dl'][3]:.0f} in FY27; review after 31-Mar-2027", kind="flag")
 
