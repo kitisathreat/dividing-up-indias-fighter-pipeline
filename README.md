@@ -11,7 +11,7 @@ The paper compares four ways of dividing the design, building and financing of I
 | `Paper Analysis - DTIA Fall 2026.xlsx` | Every number in the paper's comparison. Tabs: **README**, **HeadToHead** (the four configurations and the effect of each single change, the paper's Table 1), **Inputs** (each input with its source), **Evidence** (the 12-programme delay and cost panel, with the source of each planned and actual date), **Sensitivity** (the robustness checks quoted in the paper), **Engines** (the F404 delivery record), **Checks** (nine checks and one information row). |
 | `HAL Financial Model (Consolidated) - DTIA Fall 2026.xlsx` | A three-statement model of Hindustan Aeronautics Ltd (HAL), built from its stock-exchange filings and annual reports since its listing in 2018 and reconciled to the audited totals. Its Sensitivities tab holds the Tejas Mk1A delivery series plotted in Figure 1. Its README tab lists the tabs the paper uses. |
 | `references.ris` | The 124 sources that the paper cites or the workbooks use, in RIS format. |
-| `verify.py` | One script that recomputes both workbooks from their inputs, checks the panel's grades and the figures printed in the paper, and checks that every source ID the workbooks use is in `references.ris`. |
+| `verify.py` | One script that recomputes both workbooks from their inputs, checks the panel's grades and every source ID the workbooks use against `references.ris`, and checks the paper's headline figures, typed into the script by hand, against the workbooks. |
 | `figures.py` and `figures/` | The script that draws Figures 1 and 2 from the workbooks, and the two images. |
 
 ## Sources
@@ -34,7 +34,7 @@ python3 verify.py
 python3 figures.py
 ```
 
-On 14 December 2026 `verify.py` passed 68 of 68 tests. The script reads cached formula values. If you edit a workbook, recalculate it in Excel or LibreOffice before you run it.
+On 14 December 2026 `verify.py` printed "68 PASS, 0 FAIL of 68 integrity tests". The script does not read the paper. It checks the workbooks and the source file, and the table below ties each figure in the paper to its cell. The script reads cached formula values. If you edit a workbook, recalculate it in Excel or LibreOffice before you run it.
 
 The output ends with a short "Reminders (not tests)" section. These lines are not failures. "ok" marks a known gap that is within tolerance. "FLAG" marks an evidence date that should be checked again later, such as the Mk1A deliveries due by 31 March 2027.
 
@@ -91,7 +91,7 @@ PA is the Paper Analysis workbook and HAL the HAL Financial Model. Percentages a
   - The Ministry of Defence accepts one third of any overrun as scope change. The risk ranking holds for any value from 0 to 100 percent.
   - The AMCA slips like the panel average for programmes with the same design-build arrangement.
   - The fee on extra cost under cost-plus is set at 10 percent. It changes only the level of Configuration A.
-- **Data as of 11 to 14 December 2026.** The panel is coded to 11 December 2026. The workbooks and the source file are dated 14 December 2026. The AMCA award is reported and has not been officially announced. The request for proposals is not public, so the fixed price in Configurations B to D is a modelling choice.
+- **Data as of 11 to 14 December 2026.** The panel is coded to 11 December 2026. Dates follow the convention written in cell A28 of the Evidence tab. It is applied by hand when each date is entered. The workbooks and the source file are dated 14 December 2026. The AMCA award is reported and has not been officially announced. The request for proposals is not public, so the fixed price in Configurations B to D is a modelling choice.
 - **The panel is small.** It has 12 programmes. India's own programmes make up three of the five split cases, and four of the seven aligned cases are trainers or light attack aircraft. Without India's programmes the delay gap reverses on the base coding. The Sensitivity tab shows how far the gap moves under other codings.
 - **Use of AI.** An AI assistant (Claude, Anthropic) was used to transcribe HAL's filings, build the workbooks, write the scripts, search for and grade sources, and draft the figures. The same assistant wrote `verify.py`, so it checks internal arithmetic and the consistency of the source file. It cannot show whether the inputs are true. The independent checks are the HAL model's reconciliation to audited totals and the author's figure-by-figure check against sources. The paper's appendix gives the full disclosure.
 
