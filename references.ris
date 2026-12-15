@@ -1,4 +1,4 @@
-TY  - ELEC
+TY  - RPRT
 ID  - BK05
 AU  - Embraer S.A.,
 TI  - Annual Report on Form 20-F for fiscal year 2002
@@ -47,7 +47,7 @@ TY  - ELEC
 ID  - BK17
 AU  - Korea Aerospace Industries,
 TI  - 연혁 [Company History]
-PY  - 2026
+Y2  - 2026/11/03/
 UR  - https://www.koreaaero.com/KO/Company/History.aspx
 M3  - Company
 AB  - Founding meeting 1999-10-01; KF-16 follow-on contract 2000-07-07; KT-1 first production flight/rollout 2000; T-50 first flight 2002-08-20; T-50 production No.1 2005-08-30; FA-50 first flight 2011-05-04; IPO 2011-06-30; KF-X preferred bidder 2015-03-30; KF-21 first flight 2022-07-19; first KF-21 production contract 2024-06-25; production No.1 rollout 2026-03-25; exports (Indonesia, Thailand, Peru, Poland).
@@ -84,7 +84,7 @@ UR  - https://www.koreatimes.co.kr/www/nation/2024/08/113_380706.html
 M3  - Press
 AB  - Programme 8.1tn won trimmed to 7.6tn; shares govt 60/KAI 20/Indonesia 20; Indonesia cut 1.6tn->0.6tn; 20-unit production deal 1.96tn won (June 2024); first deliveries 2026; 120 by 2032.
 KW  - Verified as reporting (attribute in the sentence)
-KW  - Used in workbook only
+KW  - Cited in paper
 KW  - Topic: Comparative
 N1  - Source ID BK20. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
@@ -175,7 +175,7 @@ UR  - https://news.lockheedmartin.com/2006-02-22-First-T-50-Golden-Eagles-Delive
 M3  - Company document
 AB  - First two production T-50s delivered to the ROKAF in December 2005; eight to be delivered in 2006; KAI prime contractor, Lockheed Martin principal subcontractor.
 KW  - Verified
-KW  - Used in workbook only
+KW  - Cited in paper
 KW  - Topic: Comparative
 N1  - Source ID BK40. Grade: Verified.
 ER  - 
@@ -205,7 +205,7 @@ UR  - https://www.flightglobal.com/brazilian-air-force-orders-76-alxs-/39107.art
 M3  - Press
 AB  - US$380m contract for 76 ALX (25 single-seat, 51 two-seat) + 23 options (body paywalled).
 KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
+KW  - Used in workbook only
 KW  - Topic: Comparative
 N1  - Source ID BZ10. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
@@ -220,12 +220,12 @@ UR  - https://flightglobal.com/brazil-accepts-first-super-tucano-/52179.article
 M3  - Press
 AB  - First A/AT-29 ALX delivered to FAB 18 Dec 2003 at Gavião Peixoto.
 KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
+KW  - Used in workbook only
 KW  - Topic: Comparative
 N1  - Source ID BZ11. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
-TY  - ELEC
+TY  - RPRT
 ID  - BZ13
 AU  - Embraer S.A.,
 TI  - Annual Report on Form 20-F for fiscal year 2004
@@ -299,16 +299,17 @@ ED  - Belin, Jean
 PY  - 2020
 UR  - https://oskar-bordeaux.fr/handle/20.500.12278/1075
 M3  - Scholarly
-AB  - Kit's assigned reading; repository record only (no full text; HAL hal-02145117 blocked) — not cited for any figure
+AB  - Course reading. Course-folder PDF read on 12 December 2026, including p. 152 on the separation of the DGA's industrial and state activities. The paper cites p. 159 n. 10 for the DGA as owner and technical authority of its programmes.
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID FU22. Grade: Verified.
+KW  - Course reading
+N1  - Source ID FU22. Grade: Verified. The syllabus lists this volume as published in 2019 (New York: Routledge). The record and the paper give 2020 (London).
 ER  - 
 
-TY  - ELEC
+TY  - RPRT
 ID  - H02
-AU  - Hindustan Aeronautics Limited,
+AU  - Hindustan Aeronautics Ltd,
 TI  - Annual Report 2024-25
 PY  - 2025
 DA  - 2025/07//
@@ -324,7 +325,7 @@ ER  -
 TY  - RPRT
 ID  - H03
 AU  - Press Information Bureau,
-TI  - Contract for 83 LCA Tejas Mk1A
+TI  - MoD Signs Contract with HAL for 83 LCA Tejas
 PY  - 2021
 DA  - 2021/02/03/
 UR  - https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1694844
@@ -492,12 +493,12 @@ ER  -
 
 TY  - RPRT
 ID  - H31
-AU  - JSA Advocates & Solicitors,
-TI  - JSA Prism | Defence: DAP 2026
+AU  - JSA Advocates and Solicitors,
+TI  - JSA Prism: Defence, DAP 2026
 PY  - 2026
 DA  - 2026/03/01/
 UR  - https://www.jsalaw.com/wp-content/uploads/2026/03/JSA-Prism-Defence.March-2026-DAP-2026.Final_.pdf
-M3  - Secondary — law firm analysis
+M3  - Law-firm analysis of the draft DAP 2026 (attributed in the paper)
 AB  - Indigenous design qualifies "only where the Indian entity owns the design documents, software source code, system architecture and critical technical data". Buy (Indian) removed, leaving four routes. States the draft is not yet notified.
 KW  - Verified
 KW  - Cited in paper
@@ -558,7 +559,7 @@ UR  - https://hal-india.co.in/investors/annual-report
 M3  - Primary — annual reports
 AB  - Revenue by type (Note 36: ROH, spares, new build, development, exports); customer advances (Notes 29, 33); inventories; year-end order book; R&D spend
 KW  - Verified
-KW  - Used in workbook only
+KW  - Cited in paper
 KW  - Topic: HAL
 N1  - Source ID H39. Grade: Verified.
 ER  - 
@@ -628,9 +629,11 @@ ER  -
 TY  - RPRT
 ID  - H50
 AU  - Aeronautical Development Agency,
-TI  - Tender Details: Development of Advanced Medium Combat Aircraft
+TI  - Development of Advanced Medium Combat Aircraft
 T2  - Defence eProcurement Portal
 PY  - 2026
+DA  - 2026/05/27/
+Y2  - 2026/09/29/
 UR  - https://defproc.gov.in
 M3  - Primary — government e-procurement portal
 AB  - Limited tender (invited bidders only); two covers (technical; financial = BOQ + 'Composite Manhour Rate'); EMD Rs 25 crore; tender value NA; period of work 2,557 days (7 years); bid validity 180 days; pre-bid meeting 22 Jun 2026; published 27 May 2026; documents Tendernotice_1.pdf (RFP), AMCARFP.pdf (RFP, 1.5 MB), BOQ_860298.xls; corrigenda: 1 due-date extension, 2 change in RFP/SOW, 3 change in RFP/SOW/BOQ (type: Retender).
@@ -671,7 +674,7 @@ ER  -
 TY  - STAT
 ID  - H83
 AU  - Government of India,
-TI  - Income-tax Act 1961, s. 72
+TI  - Income-tax Act, 1961, s. 72
 PY  - 1961
 UR  - https://incometaxindia.gov.in
 M3  - Primary - statute
@@ -778,9 +781,11 @@ ER  -
 
 TY  - NEWS
 ID  - H95
+AU  - BEML Ltd,
 TI  - BEML Ltd: Shareholding Pattern
 T2  - Emkay Global
 PY  - 2026
+Y2  - 2026/12/11/
 DA  - 2026/03/31/
 UR  - https://www.emkayglobal.com/company-info/shareholding/beml-ltd
 M3  - Secondary - aggregator of a stock-exchange filing
@@ -791,7 +796,7 @@ KW  - Topic: HAL
 N1  - Source ID H95. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
-TY  - ELEC
+TY  - RPRT
 ID  - HB21
 AU  - Hindustan Aeronautics Ltd,
 TI  - Annual Report 2022-23
@@ -1290,21 +1295,23 @@ ER  -
 TY  - JOUR
 ID  - RC12
 AU  - Cooper, Julian
-TI  - Military Production in Russia Before and After the Start of the War With Ukraine
+TI  - Military Production in Russia Before and After the Start of the War With Ukraine: To What Extent Has It Increased and How Has This Been Achieved?
 T2  - RUSI Journal
 VL  - 169
 IS  - 4
-SP  - 26
+SP  - 10
+EP  - 29
 DO  - 10.1080/03071847.2024.2392990
 PY  - 2024
 DA  - 2024/08/29/
 UR  - https://www.rusi.org/explore-our-research/publications/rusi-journal/military-production-russia-and-after-start-war-ukraine
 M3  - Scholarly
-AB  - Abstract only read (full text not reachable): output growth since 2022 and Soviet-era institutional legacies; no aircraft-specific figures on the landing page
+AB  - Course reading, full text read. p. 26: Russia moved to a wartime regime with relative ease because most defence companies are state-owned and "can readily be ordered to increase production".
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID RC12. Grade: Verified.
+KW  - Course reading
+N1  - Source ID RC12. Grade: Verified. The paper cites p. 26.
 ER  - 
 
 TY  - NEWS
@@ -1326,18 +1333,18 @@ TY  - RPRT
 ID  - RF22
 AU  - Defence Research and Development Organisation,
 TI  - Design Organisation Approval Scheme: FAQs
-PY  - 2026
 UR  - https://drdo.gov.in/drdo/sites/default/files/inline-files/FAQsDOAS.pdf
 M3  - Primary - official
 AB  - CEMILAC type certification; DOAS delegation for non-critical items
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Pipeline authority
-N1  - Source ID RF22. Grade: Verified. The CEMILAC certification-services page is recorded with it.
+N1  - Source ID RF22. Grade: Verified. Undated document. The paper no longer cites the separate CEMILAC certification-services page, for which no URL is recorded.
 ER  - 
 
 TY  - RPRT
 ID  - RF23
+AU  - Ministry of Defence,
 AU  - Defence Research and Development Organisation,
 TI  - Indian Military Airworthiness Bill, 2024
 PY  - 2024
@@ -1354,7 +1361,7 @@ ER  -
 TY  - RPRT
 ID  - RF33
 AU  - Press Information Bureau,
-TI  - LCA Mk1A Wing Assemblies Handed Over by L&T
+TI  - HAL Receives First Set of Wing Assemblies for LCA Mk1A from L&T
 PY  - 2025
 DA  - 2025/07/17/
 UR  - https://www.pib.gov.in/PressReleasePage.aspx?PRID=2145547
@@ -1370,7 +1377,7 @@ TY  - RPRT
 ID  - RF40
 AU  - Directorate General of Aeronautical Quality Assurance,
 TI  - Quality Rating of Firms
-PY  - 2026
+Y2  - 2026/12/11/
 UR  - https://dgaeroqa.gov.in/quality-rating-of-firms.htm
 M3  - Primary - official
 AB  - QA model presented to MoD on 28 Jan 2016 (Secretary Defence Production in the chair); pilot approved in two HAL divisions (Aircraft Manufacturing Division, Nasik; MRO Helicopter Division, Bangalore) leading to self-certification; quality performance indicators developed by an HAL-DGAQA-IAF core team.
@@ -1383,7 +1390,8 @@ ER  -
 TY  - RPRT
 ID  - SJ01
 AU  - Statens offentliga utredningar,
-TI  - SOU 1993:119 JAS 39 Gripen
+TI  - JAS 39 Gripen
+M1  - SOU 1993:119
 PY  - 1993
 UR  - https://lagen.nu/sou/1993:119
 M3  - Official
@@ -1397,7 +1405,7 @@ ER  -
 TY  - RPRT
 ID  - SJ02
 AU  - Regeringen,
-TI  - Prop. 1982/83:119 om riktlinjer för JAS-projektet
+TI  - Proposition 1982/83:119 om riktlinjer för JAS-projektet
 PY  - 1983
 UR  - https://lagen.nu/prop/1982/83:119
 M3  - Parliament
@@ -1446,7 +1454,7 @@ UR  - https://www.saab.com/newsroom/press-releases/2013/saab-signs-agreement-for
 M3  - Company
 AB  - Gripen E framework SEK 47.2 bn incl. possible Swiss order; initial development order SEK 2.5 bn; 60 Gripen C to E for Sweden 2013-2026; initial deliveries to Sweden in 2018
 KW  - Verified
-KW  - Used in workbook only
+KW  - Cited in paper
 KW  - Topic: Comparative
 N1  - Source ID SJ05. Grade: Verified.
 ER  - 
@@ -1492,7 +1500,7 @@ UR  - https://www.twz.com/air/gripen-e-fighter-officially-joins-the-swedish-air-
 M3  - Press
 AB  - First operational Gripen E to Swedish AF at Såtenäs (F 7) on 20 Oct 2025; first of 60; Brazil first export customer (36, 15 built in Brazil)
 KW  - Verified as reporting (attribute in the sentence)
-KW  - Used in workbook only
+KW  - Cited in paper
 KW  - Topic: Comparative
 N1  - Source ID SJ08. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
@@ -1501,7 +1509,7 @@ TY  - ELEC
 ID  - SJ22
 AU  - Turkish Aerospace,
 TI  - KAAN
-PY  - 2026
+Y2  - 2026/10/27/
 UR  - https://www.tusas.com/en/products/aircraft/indigenous-development/tf
 M3  - Company
 AB  - Agreement signed with SSB 5 Aug 2016 (preliminary design phase); first flight 21 Feb 2024; 'led by Turkish Aerospace as the main contractor'; TA a subsidiary of TAFF and SSB
@@ -1515,7 +1523,7 @@ TY  - ELEC
 ID  - SJ23
 AU  - Turkish Aerospace,
 TI  - HÜRJET
-PY  - 2026
+Y2  - 2026/10/27/
 UR  - https://www.tusas.com/en/products/aircraft/indigenous-development/hurjet
 M3  - Company
 AB  - Developed by TAI engineers; first flight 25 Apr 2023; P2 12 Nov 2024; GE F404; delivery to Air Force scheduled 2026
@@ -1567,13 +1575,13 @@ ID  - TA01
 AU  - Comptroller and Auditor General of India,
 TI  - Report No. 17 of 2015: Performance Audit on Design, Development, Manufacture and Induction of Light Combat Aircraft
 PY  - 2015
-UR  - https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2015/Union_Performance_Defense_Design__Manufacture_Light_Combat%20Aircraft_17_2015.pdf
+UR  - https://calm.cag.gov.in//storage/media/vpRHhLbblhN12eTPq2Dj5l4oPkyp8vTWYFebOrgM.pdf
 M3  - Audit
 AB  - 1983 sanction Rs 560 cr; FSED I/II/III sanctions, costs and milestone tables (planned vs actual); IOC Dec 2013; IOC/FOC series contracts (Mar 2006, Dec 2010) with contracted delivery windows; Kaveri sanction/cost/spend; Annexure-I financial progress. Read in full by agent. LCA FSED Phase II cost +75%; IOC Dec 2013 vs Dec 2005 sanction HAL built facilities for 4 aircraft a year against 8 sanctioned; limited-series aircraft 4–51 months late, each to a different configuration as ADA changed the design; ADA used aircraft for its own testing.
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID TA01. Grade: Verified. Also recorded earlier as H08, H67. Chapter II (Project Progress) is filed as chapter_5 on cag.gov.in.
+N1  - Source ID TA01. Grade: Verified. Also recorded earlier as H08, H67. The URL is the copy the paper cites. Another copy is at https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2015/Union_Performance_Defense_Design__Manufacture_Light_Combat%20Aircraft_17_2015.pdf. Chapter II (Project Progress) is filed as chapter_5 on cag.gov.in.
 ER  - 
 
 TY  - RPRT
@@ -1637,24 +1645,24 @@ KW  - Topic: Schedule
 N1  - Source ID TA08. Grade: Verified.
 ER  - 
 
-TY  - ELEC
+TY  - RPRT
 ID  - TA10
 AU  - Press Information Bureau,
-TI  - Ministry of Defence release, 30 June 2023: Tejas Mk1A deliveries expected to commence in February 2024
+TI  - LCA Tejas Completes Seven Years of Service
 PY  - 2023
 DA  - 2023/06/30/
 UR  - https://pib.gov.in/PressReleasePage.aspx?PRID=1936373
-M3  - Press
+M3  - Primary — government release
 AB  - MoD: Mk1A deliveries expected to commence Feb 2024.
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Schedule
-N1  - Source ID TA10. Grade: Verified.
+N1  - Source ID TA10. Grade: Verified. Ministry of Defence release (PRID 1936373) stating that contracted Mk1A deliveries are expected to commence in February 2024. A Press Trust of India copy ran in Business Standard on the same day.
 ER  - 
 
 TY  - ELEC
 ID  - TA16
-AU  - Hindustan Aeronautics Limited,
+AU  - Hindustan Aeronautics Ltd,
 TI  - Clarification regarding LCA Mk1A Deliveries
 PY  - 2026
 DA  - 2026/02/05/
@@ -1673,13 +1681,13 @@ TI  - LCA Tejas Mk1A delivery question gets a clear answer: Defence ministry set
 T2  - The Week
 PY  - 2026
 DA  - 2026/09/14/
-UR  - https://nsearchives.nseindia.com/corporate/HAL_25092025192703_PIB_LCA_MK1A_.pdf
+UR  - https://www.theweek.in/news/defence/2026/09/14/lca-tejas-mk1a-delivery-question-gets-a-clear-answer-defence-ministry-sets-timeline-for-97-aircraft-order-for-iaf.html
 M3  - Press
 AB  - Primary (HAL NSE filing of the PIB release, 25 Sep 2025): contract date, 68+29 aircraft, deliveries from 2027-28 over six years. The exact window Sep 2027 - Sep 2033 is The Week (14 Sep 2026) reporting an MoD document - cite that part as reporting.
 KW  - Verified
 KW  - Used in workbook only
 KW  - Topic: Schedule
-N1  - Source ID TA17. Grade: Verified.
+N1  - Source ID TA17. Grade: Verified. The contract facts rest on HAL's NSE filing of the PIB release, https://nsearchives.nseindia.com/corporate/HAL_25092025192703_PIB_LCA_MK1A_.pdf. The Sep 2027 to Sep 2033 window is The Week's reporting.
 ER  - 
 
 TY  - NEWS
@@ -1793,7 +1801,7 @@ TY  - ELEC
 ID  - TU01
 AU  - Turkish Aerospace,
 TI  - About Us
-PY  - 2026
+Y2  - 2026/10/27/
 UR  - https://www.tusas.com/en/corporate/about-us
 M3  - Company
 AB  - Founded 28 Jun 1973; TAI JV 1984 for F-16; foreign shares bought 2005 and TAI/TUSAŞ merged; shareholders TSKGV 54.49%, SSB 45.45%, THK 0.06%
@@ -1852,7 +1860,7 @@ ER  -
 TY  - NEWS
 ID  - TU28
 TI  - Hürjet projesinde önemli gelişme: Üretilen ilk ön gövde montaj hattına taşındı
-T2  - İHA via Milliyet
+T2  - Milliyet
 PY  - 2022
 DA  - 2022/06/11/
 UR  - https://www.milliyet.com.tr/ekonomi/hurjet-projesinde-onemli-gelisme-uretilen-ilk-on-govde-montaj-hattina-tasindi-6771166
@@ -1861,7 +1869,7 @@ AB  - Hürjet launched by TUSAŞ in 2017 with its own resources
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Comparative
-N1  - Source ID TU28. Grade: Verified as reporting (attribute in the sentence).
+N1  - Source ID TU28. Grade: Verified as reporting (attribute in the sentence). İhlas News Agency (İHA) report carried by Milliyet.
 ER  - 
 
 TY  - NEWS
@@ -1943,7 +1951,7 @@ TY  - ELEC
 ID  - SJ04A
 AU  - Aeroseum,
 TI  - The Gripen: An All-Rounder
-PY  - 2026
+Y2  - 2026/12/14/
 UR  - https://aeroseum.se/?p=15453
 M3  - Museum history page
 AB  - First flight of the first Gripen prototype, 39-1, on 9 December 1988.
