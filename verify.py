@@ -488,7 +488,7 @@ use = [q for q in panel if q["low"] >= 2]
 sp = [q["late"] for q in use if q["al"] == "SPLIT"]; al = [q["late"] for q in use if q["al"] == "ALIGNED"]
 cg = [float(q["cost"]) for q in panel if q["al"] == "SPLIT" and q["cost"] not in (None, "")]
 rec("Paper Analysis: split mean and n match I14 (3.88 years, n = 5)", abs(st.mean(sp) - inp["I14"]) < 1e-9 and len(sp) == 5 and round(st.mean(sp), 2) == 3.88, f"{st.mean(sp):.3f} n={len(sp)}")
-rec("Paper Analysis: aligned mean and n match I15 (1.56 years, n = 7)", abs(st.mean(al) - inp["I15"]) < 1e-9 and len(al) == 7 and round(st.mean(al), 2) == 1.56, f"{st.mean(al):.3f} n={len(al)}")
+rec("Paper Analysis: aligned mean and n match I15 (1.50 years, n = 7)", abs(st.mean(al) - inp["I15"]) < 1e-9 and len(al) == 7 and round(st.mean(al), 2) == 1.5, f"{st.mean(al):.3f} n={len(al)}")
 rec("Paper Analysis: medians on Evidence equal the recomputation (2.8 and 1.0)", abs(E["I20"].value - st.median(sp)) < 1e-9 and abs(E["I23"].value - st.median(al)) < 1e-9, f"{E['I20'].value} / {E['I23'].value}")
 rec("Paper Analysis: overrun I02 = mean cost growth of the split programmes with cost data (31.8%, n = 3)", abs(st.mean(cg) - x) < 1e-9 and len(cg) == 3 and round(x * 100, 1) == 31.8, f"{x:.4f}")
 rec("Paper Analysis: I08 = I06 x I07", abs(inp["I06"] * inp["I07"] - s) < 1e-12)
@@ -505,7 +505,7 @@ rec("Paper Analysis: HeadToHead risk, cost, funding and delay cells equal the cl
 printed = {"overrun Rs 4,768 cr": (ov, 0, 4768), "A share 102%": (exp["B8"] * 100, 0, 102), "B share 86%": (exp["C8"] * 100, 0, 86), "C and D share 44%": (exp["D8"] * 100, 0, 44),
            "A bill Rs 20,244 cr": (exp["B10"], 0, 20244), "B-D bill Rs 16,589 cr": (exp["C10"], 0, 16589), "A bill at zero fee Rs 19,768 cr": (p + ov, 0, 19768),
            "contractor finances Rs 3,178 cr": (exp["C11"], 0, 3178), "6.9% of HAL cash": (exp["C13"] * 100, 1, 6.9), "advance Rs 2,250 cr": (exp["B14"], 0, 2250),
-           "A->B -16 points": (exp["B21"], 0, -16), "A->B -Rs 3,655 cr": (exp["C21"], 0, -3655), "B->C -42 points": (exp["B22"], 0, -42), "C->D -2.3 years": (exp["E23"], 1, -2.3),
+           "A->B -16 points": (exp["B21"], 0, -16), "A->B -Rs 3,655 cr": (exp["C21"], 0, -3655), "B->C -42 points": (exp["B22"], 0, -42), "C->D -2.4 years": (exp["E23"], 1, -2.4),
            "state bears Rs 4,869 / 4,093 / 2,104 cr": (exp["B9"] + exp["C9"] / 1e5 + exp["D9"] / 1e10, 0, round(4869 + 4093 / 1e5 + 2104 / 1e10))}
 bad = [(k, round(a_, d_), w) for k, (a_, d_, w) in printed.items() if round(a_, d_) != w]
 rec("Paper Analysis: the figures printed in the paper's Table 1 follow from the inputs at printed rounding", not bad, str(bad))
@@ -515,7 +515,7 @@ rec("Paper Analysis: Configuration A at a zero fee is in cells (100%, Rs 19,768 
 ok = all((1 + f * (1 - rcv) >= 1 >= mm + (1 - mm) * rcv > mm + (1 - mm) * s) for mm in [i / 100 for i in range(100)] for f in (0, 0.05, 0.1, 0.2))
 rec("Paper Analysis: ranking A >= B > C holds for every I03 from 0% to 99% and every fee tested from 0% to 20%", ok)
 def tdate(y): yy = int(y); return ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][int((y - yy) * 12)] + f" {yy}"
-rec("Paper Analysis: projected first flights (Aug 2032 split, Apr 2030 aligned)", HH["B17"].value == tdate(inp["I13"] + st.mean(sp)) == "Aug 2032" and HH["E17"].value == tdate(inp["I13"] + st.mean(al)) == "Apr 2030", f"{HH['B17'].value} / {HH['E17'].value}")
+rec("Paper Analysis: projected first flights (Aug 2032 split, Mar 2030 aligned)", HH["B17"].value == tdate(inp["I13"] + st.mean(sp)) == "Aug 2032" and HH["E17"].value == tdate(inp["I13"] + st.mean(al)) == "Mar 2030", f"{HH['B17'].value} / {HH['E17'].value}")
 rec("Paper Analysis: exactly two labelled assumptions (I03 for risk and cost, I15 for delay) and one illustrative input (I16)",
     sorted(I[f"A{r}"].value for r in range(4, 20) if I[f"E{r}"].value == "KEY ASSUMPTION") == ["I03", "I15"] and [I[f"A{r}"].value for r in range(4, 20) if I[f"E{r}"].value == "ILLUSTRATIVE"] == ["I16"])
 rec("Paper Analysis: workbook Checks summary = ALL PASS (nine checks)", CK["C14"].value == "ALL PASS" and sum(1 for r in range(4, 14) if str(CK[f"A{r}"].value).startswith("C0")) == 9, str(CK["C14"].value))
@@ -530,8 +530,8 @@ exp_s = {4: (st.mean(sp), st.mean(al)), 5: (st.median(sp), st.median(al)), 6: (s
 bad = [(r, SN[f"C{r}"].value, SN[f"D{r}"].value, e) for r, e in exp_s.items() if abs(SN[f"C{r}"].value - e[0]) > 1e-9 or abs(SN[f"D{r}"].value - e[1]) > 1e-9 or abs(SN[f"E{r}"].value - (e[0] - e[1])) > 1e-9]
 rec("Paper Analysis: Sensitivity tab equals an independent recomputation of all eight codings", not bad, str(bad[:2]))
 gaps = {r: round(e[0] - e[1], 2) for r, e in exp_s.items()}
-rec("Paper Analysis: sensitivity gaps as printed in the paper (2.32; without India -0.25; Sweden out 3.28 and 0.88; Brazil recoded 2.74 and -0.90; HJT-36 added 1.6)",
-    (gaps[4], gaps[6], gaps[7], gaps[8], gaps[9], gaps[10], round(gaps[11], 1)) == (2.32, -0.25, 3.28, 0.88, 2.74, -0.9, 1.6), str(gaps))
+rec("Paper Analysis: sensitivity gaps as printed in the paper (2.38; without India -0.18; Sweden out 3.35 and 0.96; Brazil recoded 2.79 and -0.84; HJT-36 added 1.655, printed 1.7)",
+    (gaps[4], gaps[6], gaps[7], gaps[8], gaps[9], gaps[10], round(exp_s[11][0] - exp_s[11][1] + 1e-9, 1)) == (2.38, -0.18, 3.35, 0.96, 2.79, -0.84, 1.7), str(gaps))
 rec("Paper Analysis: HJT-36 lower bound of 7.3 years recomputes from the CAG dates", abs(SN["C14"].value - round((_d2.date(2014, 7, 1) - _d2.date(2007, 3, 31)).days / 365.25, 1)) < 1e-9 and hjt == SN["C14"].value)
 due = min(99, round((_d2.date(2026, 12, 7) - _d2.date(2023, 4, 15)).days / 365.25 * 16)); rr = 15 / ((_d2.date(2026, 12, 7) - _d2.date(2025, 3, 25)).days / 365.25)
 rec("Paper Analysis: Engines tab gives 58 engines due and a realised rate of 8.8 a year", EN["C10"].value == due == 58 and abs(EN["C11"].value - rr) < 1e-9 and round(rr, 1) == 8.8, f"{EN['C10'].value} / {EN['C11'].value:.3f}")
