@@ -63,7 +63,7 @@ for grp, yy, mean, wo in (("SPLIT", 1, S["C4"].value, S["C6"].value), ("ALIGNED"
     a.plot([mean, mean], [yy - 0.3, yy + 0.3], color=v(0.6), lw=2.5); a.plot([wo, wo], [yy - 0.3, yy + 0.3], color=v(0.6), lw=1.5, ls=":")
     a.text(mean + 0.12, yy + 0.33, f"mean {mean:.2f}", ha="left", va="bottom", fontsize=11, color=v(0.45))
 a.set_yticks([1, 0]); a.set_yticklabels([f"Split (A–C)\nn = {E['I19'].value:.0f}", f"Aligned (D)\nn = {E['I22'].value:.0f}"], fontsize=11.5); a.set_ylim(-0.6, 1.7); a.set_xlim(-0.5, 9)
-a.set_xlabel("years late", fontsize=11.5); a.set_title("Delay: years late, by programme (panel data)", loc="left", fontsize=12.5)
+a.set_xlabel("years late (below zero: ahead of plan)", fontsize=11.5); a.set_title("Delay: years late, by programme (panel data)", loc="left", fontsize=12.5)
 h = [Line2D([], [], marker="o", ls="", mfc=v(0.15), mec=v(0.15), label="Indian programme"), Line2D([], [], marker="o", ls="", mfc="white", mec=v(0.15), label="Other country"),
      Line2D([], [], marker="s", ls="", mfc="white", mec=v(0.15), label="Trainer or light attack"), Line2D([], [], marker=r"$\rightarrow$", ls="", color=v(0.15), markersize=10, label="Still running (lower bound)"),
      Line2D([], [], ls=":", color=v(0.6), lw=1.5, label="Mean without Indian programmes")]
