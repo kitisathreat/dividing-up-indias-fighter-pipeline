@@ -46,7 +46,7 @@ ER  -
 TY  - ELEC
 ID  - BK17
 AU  - Korea Aerospace Industries,
-TI  - 연혁 [Company History]
+TI  - Yeonhyeok (연혁) [Company History]
 Y2  - 2026/11/03/
 UR  - https://www.koreaaero.com/KO/Company/History.aspx
 M3  - Company
@@ -277,7 +277,7 @@ T2  - China News Service
 PY  - 2013
 DA  - 2013/03/29/
 UR  - https://www.chinanews.com.cn/mil/hd2011/2013/03-29/188647.shtml
-M3  - Primary - official media
+M3  - Official media
 AB  - COSTIND/SPC picked 611 + CAC May 1984; State Council/CMC approval Jan 1986
 KW  - Verified
 KW  - Cited in paper
@@ -314,7 +314,7 @@ TI  - Annual Report 2024-25
 PY  - 2025
 DA  - 2025/07//
 UR  - https://hal-india.co.in/backend/wp-content/uploads/2025/07/HAL_AR_2024-25.pdf
-M3  - Primary — company disclosure
+M3  - Company disclosure
 AB  - Turnover (total sales, standalone) Rs 30,105 crore (FY24: Rs 28,162 crore); revenue from operations Rs 30,981 crore (Rs 30,98,092 lakh; FY24 Rs 30,381 crore); order book Rs 1,89,302 crore at 31 Mar 2025; R&D Rs 2,482 crore, 8.25% of turnover.
 KW  - Verified
 KW  - Used in workbook only
@@ -329,7 +329,7 @@ TI  - MoD Signs Contract with HAL for 83 LCA Tejas
 PY  - 2021
 DA  - 2021/02/03/
 UR  - https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1694844
-M3  - Primary — government release
+M3  - Government release
 AB  - 73 Mk1A fighters and 10 Mk1 trainers; first 3 aircraft in year three then 16 a year; indigenous content 50% rising to 60%. Headline value 'Rs 48,000 crore' does not reconcile with the components given (Rs 45,696 crore + Rs 1,202 crore). MoD signed 83 Mk1A after CCS approval (13 Jan 2021)
 KW  - Verified
 KW  - Cited in paper
@@ -344,7 +344,7 @@ TI  - Contract for 97 LCA Tejas Mk1A
 PY  - 2025
 DA  - 2025/09/25/
 UR  - https://www.pib.gov.in/PressReleasePage.aspx?PRID=2171108
-M3  - Primary — government release
+M3  - Government release
 AB  - 68 fighters and 29 twin-seaters; Rs 62,370 crore excluding taxes; over 64% indigenous; deliveries from 2027-28 over six years. MoD signed the 97 Mk1A contract (S4 signatory)
 KW  - Verified
 KW  - Cited in paper
@@ -359,7 +359,7 @@ TI  - Third Tejas production line inaugurated at Nashik
 PY  - 2025
 DA  - 2025/10/17/
 UR  - https://www.pib.gov.in/PressReleasePage.aspx?PRID=2180339
-M3  - Primary — government release
+M3  - Government release
 AB  - Nashik adds 8 aircraft a year for 24 a year in total; Nashik also provides Su-30MKI overhaul and has overhauled over 1,900 aircraft.
 KW  - Verified
 KW  - Cited in paper
@@ -374,7 +374,7 @@ TI  - AMCA execution model approved
 PY  - 2025
 DA  - 2025/05/27/
 UR  - https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2131528
-M3  - Primary — government release
+M3  - Government release
 AB  - ADA implements; public and private firms compete on an equal footing, alone or in consortia. ADA executes AMCA through industry partnership; public and private eligible
 KW  - Verified
 KW  - Cited in paper
@@ -389,7 +389,7 @@ T2  - Business Standard
 PY  - 2026
 DA  - 2026/02/04/
 UR  - https://www.business-standard.com/external-affairs-defence-security/news/hal-won-t-build-amca-competition-between-tata-l-t-and-kalyani-now-source-126020400235_1.html
-M3  - Secondary — press
+M3  - Press
 AB  - HAL failed the EoI: an order book above three times turnover scores zero, and HAL's exceeded eight times its FY25 turnover of Rs 30,105 crore. Shortlisted: Tata Advanced Systems; L&T-BEL-Dynamatic; Bharat Forge-BEML-Data Patterns.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
@@ -404,7 +404,7 @@ TI  - Contract for 12 Su-30MKI
 PY  - 2024
 DA  - 2024/12/12/
 UR  - https://www.globalsecurity.org/wmd/library/news/india/2024/india-241212-india-pib02.htm
-M3  - Primary — government release (via mirror)
+M3  - Government release (via mirror)
 AB  - About Rs 13,500 crore; built at Nashik; 62.6% indigenous content.
 KW  - Verified
 KW  - Used in workbook only
@@ -420,7 +420,7 @@ T2  - ThePrint
 PY  - 2025
 DA  - 2025/09/08/
 UR  - https://theprint.in/defence/iaf-set-to-welcome-first-2-tejas-mk-1as-soon-earlier-order-of-40-mk-1-yet-to-be-completed/2738031/
-M3  - Secondary — press
+M3  - Press
 AB  - 38 of 40 Mk1 delivered (all 32 fighters, 6 of 8 trainers); the remaining trainers blocked by engine supply.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
@@ -436,7 +436,7 @@ T2  - Quwa
 PY  - 2026
 DA  - 2026/05/22/
 UR  - https://quwa.org/india-defence-news/hal-iaf-tejas-mk1a-review-pushed-to-june-as-radar-engine-and-weapons-integration-challenges-compound/
-M3  - Secondary — trade press
+M3  - Trade press
 AB  - About 30 airframes built against 6 engines received versus 16 a year planned; radar, EW, mission computer and Astra integration also cited.
 KW  - Secondary (do not cite for a claim)
 KW  - Used in workbook only
@@ -452,7 +452,7 @@ T2  - ThePrint
 PY  - 2025
 DA  - 2025/02/11/
 UR  - https://theprint.in/defence/overheard-in-aero-india-iaf-chief-ap-singh-says-not-confident-of-hal-its-not-in-mission-mode/2489682/
-M3  - Secondary — press
+M3  - Press
 AB  - 'I am just not confident of HAL, which is a very wrong thing to happen'; 'HAL is just not in mission mode'; 11 Mk1A promised, none ready.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
@@ -468,7 +468,7 @@ T2  - ThePrint
 PY  - 2025
 DA  - 2025/01/07/
 UR  - https://theprint.in/defence/iaf-chief-expresses-frustration-with-sluggish-pace-of-tejas-production-tech-delayed-is-tech-denied/2435334/
-M3  - Secondary — press
+M3  - Press
 AB  - Air Chief Marshal A.P. Singh at the Subroto Mukerjee Seminar.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
@@ -483,7 +483,7 @@ TI  - DAP 2026 Proposes Transformative Leap in India’s Defence Procurement Fra
 PY  - 2026
 DA  - 2026/02/13/
 UR  - https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2227775
-M3  - Primary — government release
+M3  - Government release
 AB  - Official announcement of the DRAFT DAP 2026. Procurement categories cut from 5 to 4; indigenous content in Buy (Indian-IDDM) raised from 50% to 60%; indigenous design defined within the DAP. No mention of offsets.
 KW  - Verified
 KW  - Cited in paper
@@ -513,7 +513,7 @@ T2  - Indian Defence News
 PY  - 2026
 DA  - 2026/09/19/
 UR  - https://www.indiandefensenews.in/2026/09/final-tejas-mk-1-delivery-highlights.html
-M3  - Secondary — trade press
+M3  - Trade press
 AB  - Mk1 order of 40 complete with the final two trainers in Sept 2026. 27 Mk1A airframes built, about 10 F404 engines received, and not one Mk1A delivered to the IAF. First delivery expected Dec 2026.
 KW  - Secondary (do not cite for a claim)
 KW  - Used in workbook only
@@ -528,7 +528,7 @@ T2  - OpIndia
 PY  - 2026
 DA  - 2026/02//
 UR  - https://www.opindia.com/2026/02/hal-out-of-amca-program-private-player-to-build-5th-generation-stealth-fighters-for-the-first-time-read-which-companies-are-shortlisted-as-the-psu-denies-knowledge/
-M3  - Secondary — news site
+M3  - News site
 AB  - HAL chairman D.K. Sunil on the EoI criteria: "The EoI says if a company's order book is three times its turnover, then it will get zero marks. In HAL's case, it is almost 8X." HAL told the stock exchanges it had received no official communication from DRDO and could not comment.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
@@ -542,7 +542,7 @@ AU  - Hindustan Aeronautics Ltd,
 TI  - Financial Results, Q1 FY19 to Q1 FY27
 PY  - 2026
 UR  - https://hal-india.co.in/investors/financial-results
-M3  - Primary — company filings (stock-exchange results)
+M3  - Company filings (stock-exchange results)
 AB  - Consolidated quarterly P&L (33 quarters); half-yearly balance sheet and cash flow (Sep filings)
 KW  - Verified
 KW  - Used in workbook only
@@ -556,7 +556,7 @@ AU  - Hindustan Aeronautics Ltd,
 TI  - Annual Reports, 2018-19 to 2025-26
 PY  - 2026
 UR  - https://hal-india.co.in/investors/annual-report
-M3  - Primary — annual reports
+M3  - Annual reports
 AB  - Revenue by type (Note 36: ROH, spares, new build, development, exports); customer advances (Notes 29, 33); inventories; year-end order book; R&D spend
 KW  - Verified
 KW  - Cited in paper
@@ -571,7 +571,7 @@ TI  - Annual Report 2025-26
 PY  - 2026
 DA  - 2026/07//
 UR  - https://hal-india.co.in/backend/wp-content/uploads/2026/07/HAL_AR-2025-26.pdf
-M3  - Primary — annual report
+M3  - Annual report
 AB  - Order book Rs 2,54,53,848 lakh at 31 Mar 2026; R&D expenditure Rs 2,79,447 lakh; headcount 23,502; ten-year standalone highlights
 KW  - Verified
 KW  - Cited in paper
@@ -586,7 +586,7 @@ TI  - Raksha Mantri and AP CM Lay Foundation Stones for AMCA Core Integration & 
 PY  - 2026
 DA  - 2026/05/15/
 UR  - https://www.pib.gov.in/PressReleasePage.aspx?PRID=2261387
-M3  - Primary — government release
+M3  - Government release
 AB  - AMCA programme outlay 'around Rs 15,000 crore'; ADA's Core Integration & Flight Testing Centre at Puttaparthi 'at a cost of approx. Rs 2,000 crore'.
 KW  - Verified
 KW  - Cited in paper
@@ -602,7 +602,7 @@ T2  - ThePrint
 PY  - 2026
 DA  - 2026/05/27/
 UR  - https://theprint.in/defence/5th-gen-fighter-amca-tender-issued-hal-sits-out-as-private-sector-takes-centre-stage/2943139/
-M3  - Secondary — press (named reporter citing the RFP document)
+M3  - Press (named reporter citing the RFP document)
 AB  - RFP: first flight within 30 months of contract; 1,800 sorties within a mandatory 84 months; new company within 3 months; control with resident Indians; 'the programme will continue to remain under the design control of ADA, which retains ownership over the aircraft's configuration and architecture'; bidder does 'end-to-end realisation of the prototypes'.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
@@ -618,7 +618,7 @@ T2  - Livefist Defence
 PY  - 2026
 DA  - 2026/09/28/
 UR  - https://www.livefistdefence.com/its-official-lca-mk2-first-flight-sept-2027-amca-sept-2028/
-M3  - Secondary — trade press reporting an on-record official
+M3  - Trade press reporting an on-record official
 AB  - Defence Secretary R.K. Singh (NDTV Defence Summit, 27 Sep 2026): AMCA first flight targeted September 2028; HAL failed to qualify on "routine technical grounds".
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
@@ -635,7 +635,7 @@ PY  - 2026
 DA  - 2026/05/27/
 Y2  - 2026/09/29/
 UR  - https://defproc.gov.in
-M3  - Primary — government e-procurement portal
+M3  - Government e-procurement portal
 AB  - Limited tender (invited bidders only); two covers (technical; financial = BOQ + 'Composite Manhour Rate'); EMD Rs 25 crore; tender value NA; period of work 2,557 days (7 years); bid validity 180 days; pre-bid meeting 22 Jun 2026; published 27 May 2026; documents Tendernotice_1.pdf (RFP), AMCARFP.pdf (RFP, 1.5 MB), BOQ_860298.xls; corrigenda: 1 due-date extension, 2 change in RFP/SOW, 3 change in RFP/SOW/BOQ (type: Retender).
 KW  - Verified
 KW  - Cited in paper
@@ -649,7 +649,7 @@ AU  - Defence Research and Development Organisation,
 TI  - DRDO Procurement Manual 2025
 PY  - 2025
 UR  - https://www.drdo.gov.in/drdo/sites/default/files/form_formats/DRDO_ProcurementManual2025Latest.pdf
-M3  - Primary — government manual
+M3  - Government manual
 AB  - Development contracts: LDs 0.25%/week capped at 10% (6.43.2(e), 10.8.1); advance caps 30% private / 40% PSU, ~110% guarantee (6.44.2); stage payments against verifiable milestones, secured if ahead of deliveries (6.44.3); no performance security, 3-5% warranty bond (12.11, 6.43.2(b)); contract types incl. re-determination and FPIF for ab-initio development (12.6)
 KW  - Verified
 KW  - Cited in paper
@@ -663,7 +663,7 @@ AU  - Ministry of Defence,
 TI  - Defence Acquisition Procedure 2020
 PY  - 2020
 UR  - https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf
-M3  - Primary - regulation
+M3  - Regulation
 AB  - 15% advance vs APBG (p.262); 5% PWBG (p.268); DPSU BG exemption (p.36); Make-I 70% (p.322); LD cap 10% (pp.425-426) AoN thresholds: SPB up to Rs 300 cr, DPB 300-500, DAC above 500; SQR drafting (Ch I-II)
 KW  - Verified
 KW  - Cited in paper
@@ -677,7 +677,7 @@ AU  - Government of India,
 TI  - Income-tax Act, 1961, s. 72
 PY  - 1961
 UR  - https://incometaxindia.gov.in
-M3  - Primary - statute
+M3  - Statute
 AB  - Eight-year loss carry-forward
 KW  - Citation verified
 KW  - Cited in paper
@@ -692,7 +692,7 @@ T2  - ANI
 PY  - 2026
 DA  - 2026/09/03/
 UR  - https://www.aninews.in/news/national/general-news/ge-aerospace-delivers-3-more-f404-engines-to-hal-for-lca-tejas-mk1a-in-august20260903170116/
-M3  - Secondary - wire
+M3  - Wire
 AB  - GE commitment of ~20 engines Jun-Dec 2026 (HAL model Base FY27 lever)
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
@@ -708,7 +708,7 @@ T2  - Janes
 PY  - 2025
 DA  - 2025/11//
 UR  - https://www.janes.com/osint-insights/defence-news/defence/hal-orders-additional-ge-f404-in20-engines
-M3  - Secondary - trade press
+M3  - Trade press
 AB  - 113 engines ordered 7 Nov 2025, delivery 2027-2032 (also IC14)
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
@@ -724,7 +724,7 @@ T2  - Air Power Asia
 PY  - 2026
 DA  - 2026/09/01/
 UR  - https://airpowerasia.com/2026/09/01/first-lca-tejas-mk1a-squadron-by-march-2027-engines-trickle-as-india-solves-integration-issues/
-M3  - Secondary - trade press
+M3  - Trade press
 AB  - No Mk1A delivered; ~20 airframes awaiting engines; HAL target 24-30 a year
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
@@ -788,7 +788,7 @@ PY  - 2026
 Y2  - 2026/12/11/
 DA  - 2026/03/31/
 UR  - https://www.emkayglobal.com/company-info/shareholding/beml-ltd
-M3  - Secondary - aggregator of a stock-exchange filing
+M3  - Aggregator of a stock-exchange filing
 AB  - President of India holds 22,500,000 shares = 54.03% of BEML (31 Mar 2026 filing); Trendlyne shows 54.0% unchanged through Sep 2026.
 KW  - Verified as reporting (attribute in the sentence)
 KW  - Cited in paper
@@ -1274,16 +1274,19 @@ KW  - Course reading
 N1  - Source ID LT28. Grade: Verified.
 ER  - 
 
-TY  - BOOK
+TY  - CHAP
 ID  - LT29
 AU  - Calcara, Antonio
-TI  - European Defence Decision-Making: Dilemmas of Collaborative Arms Procurement
+TI  - Defence-Industrial Decision-Making: France, Germany, Italy and the UK
+T2  - European Defence Decision-Making: Dilemmas of Collaborative Arms Procurement
+SP  - 37
+EP  - 62
 PB  - Routledge
 CY  - London
 PY  - 2020
 DO  - 10.4324/9780367853792
 UR  - https://doi.org/10.4324/9780367853792
-M3  - Scholarly book (course reading, Session 8)
+M3  - Book chapter (course reading, Session 8)
 AB  - p. 59: Dassault Aviation, formally private, has always maintained a very close relationship with the French procurement agency and the government
 KW  - Verified
 KW  - Cited in paper
@@ -1334,7 +1337,7 @@ ID  - RF22
 AU  - Defence Research and Development Organisation,
 TI  - Design Organisation Approval Scheme: FAQs
 UR  - https://drdo.gov.in/drdo/sites/default/files/inline-files/FAQsDOAS.pdf
-M3  - Primary - official
+M3  - Official
 AB  - CEMILAC type certification; DOAS delegation for non-critical items
 KW  - Verified
 KW  - Cited in paper
@@ -1350,7 +1353,7 @@ TI  - Indian Military Airworthiness Bill, 2024
 PY  - 2024
 DA  - 2024/02//
 UR  - https://drdo.gov.in/drdo/sites/default/files/inline-files/Rev_IMAA_Bill_Feb2024.pdf
-M3  - Primary - official (draft)
+M3  - Official (draft)
 AB  - CEMILAC may approve design organisations (Pt I cl 7(xviii)); DGAQA may entrust firms with quality (Pt II cl 7(4)); covers private firms
 KW  - Verified
 KW  - Cited in paper
@@ -1365,7 +1368,7 @@ TI  - HAL Receives First Set of Wing Assemblies for LCA Mk1A from L&T
 PY  - 2025
 DA  - 2025/07/17/
 UR  - https://www.pib.gov.in/PressReleasePage.aspx?PRID=2145547
-M3  - Primary - official
+M3  - Official
 AB  - L&T wings; VEM centre fuselage; Alpha Tocol rear fuselage; LMW intakes; TASL fin and rudder; Amphenol looms
 KW  - Verified
 KW  - Cited in paper
@@ -1379,7 +1382,7 @@ AU  - Directorate General of Aeronautical Quality Assurance,
 TI  - Quality Rating of Firms
 Y2  - 2026/12/11/
 UR  - https://dgaeroqa.gov.in/quality-rating-of-firms.htm
-M3  - Primary - official
+M3  - Official
 AB  - QA model presented to MoD on 28 Jan 2016 (Secretary Defence Production in the chair); pilot approved in two HAL divisions (Aircraft Manufacturing Division, Nasik; MRO Helicopter Division, Bangalore) leading to self-certification; quality performance indicators developed by an HAL-DGAQA-IAF core team.
 KW  - Verified
 KW  - Cited in paper
@@ -1413,7 +1416,7 @@ AB  - Fixed prices with indexation; industry bears 'not insignificant' financial
 KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Comparative
-N1  - Source ID SJ02. Grade: Verified. 14 Dec 2026, pages read on lagen.nu: p. 4 (industry to bear a not insignificant financial risk), p. 24 (fixed prices with index adjustment), p. 27 (fixed-price contract).
+N1  - Source ID SJ02. Grade: Verified. 14 Dec 2026, pages read on lagen.nu: p. 4 (industry to bear a not insignificant financial risk), p. 24 (fixed prices with index adjustment), p. 27 (fixed-price contract), p. 31 (first test aircraft delivered in 1987).
 ER  - 
 
 TY  - ELEC
@@ -1652,7 +1655,7 @@ TI  - LCA Tejas Completes Seven Years of Service
 PY  - 2023
 DA  - 2023/06/30/
 UR  - https://pib.gov.in/PressReleasePage.aspx?PRID=1936373
-M3  - Primary — government release
+M3  - Government release
 AB  - MoD: Mk1A deliveries expected to commence Feb 2024.
 KW  - Verified
 KW  - Cited in paper
@@ -1939,7 +1942,7 @@ AU  - Government of India,
 TI  - Income-tax Act, 2025, s. 112: Carry forward and set off of business loss
 PY  - 2025
 UR  - https://www.incometaxindia.gov.in/w/section-112-102
-M3  - Primary - statute
+M3  - Statute
 AB  - A business loss other than a speculation loss may be carried forward for up to eight tax years and set off against business profits. Applies to losses from tax year 2026-27. Losses from earlier years carry forward under the saving clause within the original eight-year limit.
 KW  - Verified
 KW  - Cited in paper
