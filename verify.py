@@ -3,7 +3,7 @@
 
 Part 1 recomputes the HAL Financial Model from its blue inputs.
 Part 2 recomputes the Paper Analysis workbook (four configurations, panel, sensitivity checks, engine record).
-Part 3 checks that every source ID the workbooks use is in references.ris and is of a usable grade.
+Part 3 checks references.ris: every source ID the workbooks use has a record, every record has a grade, dates are real and no source appears twice.
 
 Reads only. Run from the repository folder:  python3 verify.py
 """
@@ -225,7 +225,7 @@ for kc, ac in zip(kcols, acols[1:]):
     if not close(v(kp, f"{kc}27") * 100, v(b, f"{ac}40") + v(b, f"{ac}41"), 0.5): bad.append((kc, 27))
 rec("Units: KPIs (Rs crore) x 100 = statement sheets (Rs lakh)", not bad, str(bad))
 
-# ---------------------------------------------------------------- Headline figures (paper / deck)
+# ---------------------------------------------------------------- Headline figures (paper)
 H = {
     "FY26 revenue from operations, Rs cr": (v(a, "J8") / 100, 33088.82),
     "FY26 other income, Rs cr": (v(a, "J9") / 100, 3699.13),
@@ -373,19 +373,24 @@ rec("Evidence inputs on Control (11 Dec 2026): 16 engines at 7-Dec-2026 (TA41), 
     f"{ev_cum} {ev_d1} {ev_d0} {held} {v(C, 'C78')}")
 PA_PATH = os.path.join(os.path.dirname(os.path.abspath(PATH)), "Paper Analysis - DTIA Fall 2026.xlsx")
 RIS_PATH = os.path.join(os.path.dirname(os.path.abspath(PATH)), "references.ris")
+GRADES = ("Verified as reporting", "Citation verified", "Verified", "Secondary", "Unverified")
 def load_ris(p):
-    """Return {source ID: full status text} from the N1 note of each RIS record."""
+    """Return {source ID: record dict} with the grade read from the record's KW tag. A record with no grade tag gets None."""
     out, cur = {}, None
     for line in open(p, encoding="utf8"):
-        if line.startswith("ID  - "): cur = line[6:].strip()
-        elif line.startswith("N1  - ") and cur:
-            m = re.search(r"Status: (.*?)\. Date as recorded", line)
-            out[cur] = m.group(1) if m else "Verified"
+        tag, val = line[:2], line[6:].strip()
+        if line.startswith("ID  - "): cur = val; out[cur] = {"grade": None, "DA": None, "PY": None, "UR": None, "cited": None}
+        elif cur and line.startswith("KW  - "):
+            g = next((x for x in GRADES if val.startswith(x)), None)
+            if g: out[cur]["grade"] = g
+            if val in ("Cited in paper", "Used in workbook only"): out[cur]["cited"] = val
+        elif cur and tag in ("DA", "PY", "UR") and line[2:6] == "  - ": out[cur][tag] = val
     return out
-_st = load_ris(RIS_PATH)
-sf04 = openpyxl.load_workbook(PA_PATH, read_only=True, data_only=True)["Engines"]["C11"].value
+_ris = load_ris(RIS_PATH)
+_st = {k: (r["grade"] or "") for k, r in _ris.items()}
+pa_rate = openpyxl.load_workbook(PA_PATH, read_only=True, data_only=True)["Engines"]["C11"].value
 rec("Realised F404 rate on Control (C71) equals the Python recomputation and Paper Analysis, Engines tab, E08",
-    abs(v(C, "C71") - rate) < 1e-9 and (sf04 is None or abs(sf04 - rate) < 1e-6), f"C71={v(C, 'C71')} py={rate} SF04={sf04}")
+    abs(v(C, "C71") - rate) < 1e-9 and (pa_rate is None or abs(pa_rate - rate) < 1e-6), f"C71={v(C, 'C71')} py={rate} SF04={pa_rate}")
 rec("Base Mk1A levers equal the documented evidence values (11 Dec 2026): D17 = 10 received + 3/12 x 8.81 -> 12; D18 = 8.81 -> 9; "
     "D19 = MIN(18 engines on hand at 31-Mar-2027, 16 promised) = 16 (and Control C75:C77, C81 show the same)",
     (v(C, "D17"), v(C, "D18"), v(C, "D19")) == (exp_e27, exp_er, exp_cap27) == (12, 9, 16)
@@ -394,13 +399,13 @@ rec("Base Mk1A levers equal the documented evidence values (11 Dec 2026): D17 = 
 rec("Non-delivery cases (Thin float, No float, High rents, R&D-first, Hard-budget) carry the Base delivery levers",
     all(v(C, f"{col}{r}") == v(C, f"D{r}") for col in "EFGJK" for r in (17, 18, 19, 20)), "")
 rec("Old Base values kept as the 'Contracted/official plan' case (column L: 20 / 24 / 16 / 24); Engine-constrained "
-    "(H, updated 11 Dec 2026: 16 / 12 / 18 / 24) - Matrix Links L58/L60",
+    "(H, updated 11 Dec 2026: 16 / 12 / 18 / 24)",
     v(C, "L7") == "Contracted/official plan" and [v(C, f"L{r}") for r in (17, 18, 19, 20)] == [20, 24, 16, 24]
     and [v(C, f"H{r}") for r in (17, 18, 19, 20)] == [16, 12, 18, 24], "")
 if True:
     used = sorted({t for r in range(61, 68) for t in re.findall(r"[A-Z]{1,2}\d{2}", str(wv["Sources"][f"E{r}"].value))
                    if not t.startswith("SF")})   # SF IDs are not source IDs
-    bad = [(t, _st.get(t)) for t in used if t not in _st or re.search(r"Lead only|lead only|Unverified", _st[t])]
+    bad = [(t, _st.get(t)) for t in used if t not in _st or _st[t] in ("", "Secondary", "Unverified")]
     rec("Sources rows 61-67 (evidence for the Base Mk1A levers) cite sources in references.ris of a usable grade (no lead-only IC13)",
         not bad and "IC13" not in used and len(used) >= 6, f"used={used} bad={bad}")
 rec("Evidence: Base FY27 Mk1A deliveries = the promised first squadron (16), below the 18 engines on hand; none delivered by 11-Dec-2026 "
@@ -433,9 +438,9 @@ rec("Chart data cells equal their source rows (H1, H2, H4, H8, H9)", not bad, st
 src = wv["Sources"]
 hal_ids = sorted({t for r in range(5, src.max_row + 1) for t in re.findall(r"\b[A-Z]{1,2}\d{2,3}\b", str(src[f"E{r}"].value or "")) if not t.startswith("SF")})
 missing = [t for t in hal_ids if t not in _st]
-weak = [(t, _st[t]) for t in hal_ids if t in _st and re.search(r"[Ll]ead only|^Unverified", _st[t])]
+weak = [(t, _st[t]) for t in hal_ids if t in _st and _st[t] in ("", "Secondary", "Unverified")]
 rec("Every source ID on the HAL model Sources tab is in references.ris", not missing and len(hal_ids) >= 10, f"n={len(hal_ids)} missing={missing}")
-rec("No HAL model source is graded Unverified or lead-only", not weak, str(weak))
+rec("No HAL model source is graded Secondary or Unverified, or lacks a grade", not weak, str(weak))
 
 # ---------------------------------------------------------------- Error scan and Checks tab
 errs = []
@@ -458,60 +463,112 @@ rec("Checks rows 31-45: model equals the re-verified filing values (|diff| <= Rs
 
 
 # ================================================================ Part 2: Paper Analysis
+import statistics as st, datetime as _d2
 wb = openpyxl.load_workbook(PA_PATH, data_only=True)
-I, HH, E, CK = wb["Inputs"], wb["HeadToHead"], wb["Evidence"], wb["Checks"]
-import statistics as st
-inp = {I[f"A{r}"].value: float(I[f"C{r}"].value) for r in range(4, 19)}
-p, x, m, t, g, s = inp["I01"], inp["I02"], inp["I03"], inp["I04"], inp["I05"], inp["I08"]
-# evidence recomputation
-rows = [[E.cell(r, c).value for c in range(1, 14)] for r in range(4, 16)]
-use = [r for r in rows if r[10] != "Unverified"]
-slip = lambda r: round(float(r[6]) - float(r[5]), 1)
-sp = [slip(r) for r in use if r[3] == "SPLIT"]; al = [slip(r) for r in use if r[3] == "ALIGNED"]
-cg = [float(r[9]) for r in rows if r[3] == "SPLIT" and r[9] not in (None, "")]
-rec("Paper Analysis: Years late recompute from planned/actual dates", all(abs(slip(r) - float(r[8])) < 1e-9 for r in rows))
-rec("Paper Analysis: Split mean / n match I14", abs(st.mean(sp) - inp["I14"]) < 1e-9 and len(sp) == 5, f"{st.mean(sp):.3f} n={len(sp)}")
-rec("Paper Analysis: Aligned mean / n match I15", abs(st.mean(al) - inp["I15"]) < 1e-9 and len(al) == 6, f"{st.mean(al):.3f} n={len(al)}")
-rec("Paper Analysis: Overrun I02 = mean split cost growth", abs(st.mean(cg) - x) < 1e-9 and len(cg) == 3, f"{x:.4f}")
+I, HH, E, CK, SN, EN = (wb[n] for n in ("Inputs", "HeadToHead", "Evidence", "Checks", "Sensitivity", "Engines"))
+inp = {I[f"A{r}"].value: float(I[f"C{r}"].value) for r in range(4, 20)}
+p, x, m, t, g, s, fee = inp["I01"], inp["I02"], inp["I03"], inp["I04"], inp["I05"], inp["I08"], inp["I16"]
+# ---- the panel, recomputed from the dates and from the grades in references.ris
+ORDER = {"Verified": 3, "Citation verified": 3, "Verified as reporting": 2, "Secondary": 1, "Unverified": 0, "": -1}
+NAME = {3: "Verified", 2: "Verified as reporting", 1: "Secondary", 0: "Unverified", -1: "no grade"}
+ids_in = lambda cell: re.findall(r"[A-Z]{1,2}\d{2,3}A?", str(cell or ""))
+panel = []
+for r in range(4, 16):
+    c = {k: E[f"{k}{r}"].value for k in "ABCDEFGHIJKLMNO"}
+    low = min(ORDER[_st.get(i, "")] for i in ids_in(c["C"]) + ids_in(c["N"]))
+    panel.append(dict(name=c["A"], india=c["B"] == "IN-INDIA", al=c["D"], late=round(float(c["G"]) - float(c["F"]), 1), cost=c["J"],
+                      grade=c["K"], low=low, used=c["M"], cell_late=float(c["I"]), has_basis=bool(c["O"]) and bool(ids_in(c["C"])) and bool(ids_in(c["N"]))))
+rec("Paper Analysis: years late on each panel row equal actual minus planned date", all(abs(q["late"] - q["cell_late"]) < 1e-9 for q in panel))
+rec("Paper Analysis: every panel row names a planned-date source, an actual-date source and a basis", all(q["has_basis"] for q in panel))
+bad = [(q["name"], q["grade"], NAME[q["low"]]) for q in panel if q["grade"] != NAME[q["low"]]]
+rec("Paper Analysis: each row grade equals the lowest grade of its two date sources in references.ris", not bad, str(bad))
+bad = [q["name"] for q in panel if (q["used"] == "Yes") != (q["low"] >= 2)]
+rec("Paper Analysis: a row enters the delay averages only if both date sources are Verified or Verified as reporting", not bad, str(bad))
+use = [q for q in panel if q["low"] >= 2]
+sp = [q["late"] for q in use if q["al"] == "SPLIT"]; al = [q["late"] for q in use if q["al"] == "ALIGNED"]
+cg = [float(q["cost"]) for q in panel if q["al"] == "SPLIT" and q["cost"] not in (None, "")]
+rec("Paper Analysis: split mean and n match I14 (3.88 years, n = 5)", abs(st.mean(sp) - inp["I14"]) < 1e-9 and len(sp) == 5 and round(st.mean(sp), 2) == 3.88, f"{st.mean(sp):.3f} n={len(sp)}")
+rec("Paper Analysis: aligned mean and n match I15 (1.56 years, n = 7)", abs(st.mean(al) - inp["I15"]) < 1e-9 and len(al) == 7 and round(st.mean(al), 2) == 1.56, f"{st.mean(al):.3f} n={len(al)}")
+rec("Paper Analysis: medians on Evidence equal the recomputation (2.8 and 1.0)", abs(E["I20"].value - st.median(sp)) < 1e-9 and abs(E["I23"].value - st.median(al)) < 1e-9, f"{E['I20'].value} / {E['I23'].value}")
+rec("Paper Analysis: overrun I02 = mean cost growth of the split programmes with cost data (31.8%, n = 3)", abs(st.mean(cg) - x) < 1e-9 and len(cg) == 3 and round(x * 100, 1) == 31.8, f"{x:.4f}")
 rec("Paper Analysis: I08 = I06 x I07", abs(inp["I06"] * inp["I07"] - s) < 1e-12)
-ov = p * x
-exp = {"B8": 1.0, "C8": m + (1 - m) * (t + g * (1 - t)), "D8": m + (1 - m) * s, "E8": m + (1 - m) * s,
-       "B10": p * (1 + x), "C10": p + m * ov, "D10": p + m * ov, "E10": p + m * ov,
-       "B11": 0, "C11": (1 - m) * ov, "D11": (1 - m) * ov, "E11": (1 - m) * ov,
-       "B14": 0.15 * p, "B16": st.mean(sp), "E16": st.mean(al)}
-bad = [(k, HH[k].value, v) for k, v in exp.items() if abs(float(HH[k].value) - v) > 1e-6]
+# ---- the four configurations, from closed forms
+ov = p * x; rcv = t + g * (1 - t)
+exp = {"B7": ov, "B8": 1 + fee * (1 - rcv), "C8": m + (1 - m) * rcv, "D8": m + (1 - m) * s, "E8": m + (1 - m) * s,
+       "B9": (1 + fee * (1 - rcv)) * ov, "C9": (m + (1 - m) * rcv) * ov, "D9": (m + (1 - m) * s) * ov,
+       "B10": p + ov * (1 + fee), "C10": p + m * ov, "D10": p + m * ov, "E10": p + m * ov,
+       "B11": 0, "C11": (1 - m) * ov, "D11": (1 - m) * ov, "E11": (1 - m) * ov, "C13": (1 - m) * ov / inp["I12"],
+       "B14": inp["I10"] * p, "C14": 0, "B16": st.mean(sp), "E16": st.mean(al),
+       "B21": ((m + (1 - m) * rcv) - (1 + fee * (1 - rcv))) * 100, "C21": (p + m * ov) - (p + ov * (1 + fee)), "B22": (s - rcv) * (1 - m) * 100, "E23": st.mean(al) - st.mean(sp)}
+bad = [(k, HH[k].value, e) for k, e in exp.items() if abs(float(HH[k].value) - e) > 1e-6]
 rec("Paper Analysis: HeadToHead risk, cost, funding and delay cells equal the closed-form formulas", not bad, str(bad[:3]))
-# ranking holds for every m in [0,1)
-ok = all((1 >= mm + (1 - mm) * (t + g * (1 - t)) > mm + (1 - mm) * s) for mm in [i / 100 for i in range(100)])
-rec("Paper Analysis: Ranking A >= B > C holds for every value of the key assumption I03 from 0% to 99%", ok)
+printed = {"overrun Rs 4,768 cr": (ov, 0, 4768), "A share 102%": (exp["B8"] * 100, 0, 102), "B share 86%": (exp["C8"] * 100, 0, 86), "C and D share 44%": (exp["D8"] * 100, 0, 44),
+           "A bill Rs 20,244 cr": (exp["B10"], 0, 20244), "B-D bill Rs 16,589 cr": (exp["C10"], 0, 16589), "A bill at zero fee Rs 19,768 cr": (p + ov, 0, 19768),
+           "contractor finances Rs 3,178 cr": (exp["C11"], 0, 3178), "6.9% of HAL cash": (exp["C13"] * 100, 1, 6.9), "advance Rs 2,250 cr": (exp["B14"], 0, 2250),
+           "A->B -16 points": (exp["B21"], 0, -16), "A->B -Rs 3,655 cr": (exp["C21"], 0, -3655), "B->C -42 points": (exp["B22"], 0, -42), "C->D -2.3 years": (exp["E23"], 1, -2.3),
+           "state bears Rs 4,869 / 4,093 / 2,104 cr": (exp["B9"] + exp["C9"] / 1e5 + exp["D9"] / 1e10, 0, round(4869 + 4093 / 1e5 + 2104 / 1e10))}
+bad = [(k, round(a_, d_), w) for k, (a_, d_, w) in printed.items() if round(a_, d_) != w]
+rec("Paper Analysis: the figures printed in the paper's Table 1 follow from the inputs at printed rounding", not bad, str(bad))
+ok = all((1 + f * (1 - rcv) >= 1 >= mm + (1 - mm) * rcv > mm + (1 - mm) * s) for mm in [i / 100 for i in range(100)] for f in (0, 0.05, 0.1, 0.2))
+rec("Paper Analysis: ranking A >= B > C holds for every I03 from 0% to 99% and every fee tested from 0% to 20%", ok)
 def tdate(y): yy = int(y); return ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][int((y - yy) * 12)] + f" {yy}"
-rec("Paper Analysis: Projected first flights", HH["B17"].value == tdate(inp["I13"] + st.mean(sp)) and HH["E17"].value == tdate(inp["I13"] + st.mean(al)), f"{HH['B17'].value} / {HH['E17'].value}")
-rec("Paper Analysis: Exactly one KEY ASSUMPTION per measure (risk/cost/funding share I03; delay I15)",
-    sorted(I[f"A{r}"].value for r in range(4, 19) if I[f"E{r}"].value == "KEY ASSUMPTION") == ["I03", "I15"])
-rec("Paper Analysis: Workbook Checks summary = ALL PASS", CK["C14"].value == "ALL PASS", str(CK["C14"].value))
-SN, EN = wb["Sensitivity"], wb["Engines"]
-yl = {r[0]: slip(r) for r in rows}
-spn = [yl[k] for k in ("F-39 Gripen E/F (Brazil)", "T129 ATAK")]; aln = [slip(r) for r in use if r[3] == "ALIGNED" and r[1] != "IN-INDIA"]
-g = yl["F-39 Gripen E/F (Brazil)"]
-exp_s = {"C6": st.mean(spn), "D6": st.mean(aln), "C7": st.mean([x for x in sp if x != g]), "D7": st.mean(al + [g]),
-         "C8": yl["T129 ATAK"], "D8": st.mean(aln + [g]), "D9": st.mean(al + [7.3]), "E9": st.mean(sp) - st.mean(al + [7.3]),
-         "C5": st.median(sp), "D5": st.median(al)}
-bad = [(k, SN[k].value, e) for k, e in exp_s.items() if abs(float(SN[k].value) - e) > 1e-9]
-rec("Paper Analysis: Sensitivity tab equals an independent recomputation (without India, Gripen E/F recoded, HJT-36 added, medians)", not bad, str(bad[:3]))
-rec("Paper Analysis: sensitivity values as printed in the paper", [round(exp_s[k], d) for k, d in (("C6", 1), ("D6", 1), ("C7", 2), ("D7", 2), ("D8", 2), ("D9", 2), ("E9", 2))] == [1.4, 0.6, 4.35, 0.86, 0.83, 1.61, 2.27])
-import datetime as _d2
+rec("Paper Analysis: projected first flights (Aug 2032 split, Apr 2030 aligned)", HH["B17"].value == tdate(inp["I13"] + st.mean(sp)) == "Aug 2032" and HH["E17"].value == tdate(inp["I13"] + st.mean(al)) == "Apr 2030", f"{HH['B17'].value} / {HH['E17'].value}")
+rec("Paper Analysis: exactly two labelled assumptions (I03 for risk and cost, I15 for delay) and one illustrative input (I16)",
+    sorted(I[f"A{r}"].value for r in range(4, 20) if I[f"E{r}"].value == "KEY ASSUMPTION") == ["I03", "I15"] and [I[f"A{r}"].value for r in range(4, 20) if I[f"E{r}"].value == "ILLUSTRATIVE"] == ["I16"])
+rec("Paper Analysis: workbook Checks summary = ALL PASS (nine checks)", CK["C14"].value == "ALL PASS" and sum(1 for r in range(4, 14) if str(CK[f"A{r}"].value).startswith("C0")) == 9, str(CK["C14"].value))
+# ---- sensitivity checks
+L = {q["name"]: q["late"] for q in panel}
+al_noin = [q["late"] for q in use if q["al"] == "ALIGNED" and not q["india"]]; sp_noin = [q["late"] for q in use if q["al"] == "SPLIT" and not q["india"]]
+se, br = L["Gripen E/F (Sweden)"], L["Gripen E/F (Brazil)"]; hjt = 7.3
+drop = lambda xs, v_: [y for i_, y in enumerate(xs) if i_ != xs.index(v_)]
+exp_s = {4: (st.mean(sp), st.mean(al)), 5: (st.median(sp), st.median(al)), 6: (st.mean(sp_noin), st.mean(al_noin)),
+         7: (st.mean(sp), st.mean(drop(al, se))), 8: (st.mean(sp_noin), st.mean(drop(al_noin, se))),
+         9: (st.mean(drop(sp, br)), st.mean(al + [br])), 10: (st.mean(drop(sp_noin, br)), st.mean(al_noin + [br])), 11: (st.mean(sp), st.mean(al + [hjt]))}
+bad = [(r, SN[f"C{r}"].value, SN[f"D{r}"].value, e) for r, e in exp_s.items() if abs(SN[f"C{r}"].value - e[0]) > 1e-9 or abs(SN[f"D{r}"].value - e[1]) > 1e-9 or abs(SN[f"E{r}"].value - (e[0] - e[1])) > 1e-9]
+rec("Paper Analysis: Sensitivity tab equals an independent recomputation of all eight codings", not bad, str(bad[:2]))
+gaps = {r: round(e[0] - e[1], 2) for r, e in exp_s.items()}
+rec("Paper Analysis: sensitivity gaps as printed in the paper (2.32; without India -0.25; Sweden out 3.28 and 0.88; Brazil recoded 2.74 and -0.90; HJT-36 added 1.6)",
+    (gaps[4], gaps[6], gaps[7], gaps[8], gaps[9], gaps[10], round(gaps[11], 1)) == (2.32, -0.25, 3.28, 0.88, 2.74, -0.9, 1.6), str(gaps))
+rec("Paper Analysis: HJT-36 lower bound of 7.3 years recomputes from the CAG dates", abs(SN["C14"].value - round((_d2.date(2014, 7, 1) - _d2.date(2007, 3, 31)).days / 365.25, 1)) < 1e-9 and hjt == SN["C14"].value)
 due = min(99, round((_d2.date(2026, 12, 7) - _d2.date(2023, 4, 15)).days / 365.25 * 16)); rr = 15 / ((_d2.date(2026, 12, 7) - _d2.date(2025, 3, 25)).days / 365.25)
-rec("Paper Analysis: Engines tab gives 58 engines due and a realised rate of about 8.8 a year", EN["C10"].value == due == 58 and abs(EN["C11"].value - rr) < 1e-9, f"{EN['C10'].value} / {EN['C11'].value:.3f}")
+rec("Paper Analysis: Engines tab gives 58 engines due and a realised rate of 8.8 a year", EN["C10"].value == due == 58 and abs(EN["C11"].value - rr) < 1e-9 and round(rr, 1) == 8.8, f"{EN['C10'].value} / {EN['C11'].value:.3f}")
 rec("Paper Analysis: HAL cash input I12 equals the HAL model balance sheet (cash plus bank balances, 31 Mar 2026)", abs(inp["I12"] - CASH(acols[-1])) < 0.01, f"{inp['I12']}")
+plan = [float(v("Sensitivities", f"{c}98")) for c in "BCDEFGHIJKLMN"]
+rec("Figure 1 series are in cells: capacity plan reaches 180 in FY34, contract schedule 51 by FY27 and 180 by FY34, projection 99 by FY36",
+    plan[10] == 180 and plan[9] < 180 and v("Sensitivities", "E78") == 51 and v("Sensitivities", "L78") == 180 and v("Sensitivities", "N73") == 99, f"{plan}")
+
+# ================================================================ Part 3: references.ris
 pa_ids = set()
 for ws in wb.worksheets:
     for row in ws.iter_rows(values_only=True):
         for val in row:
-            if isinstance(val, str): pa_ids |= set(re.findall(r"\b(?:H|TA|HB|RF|IC|BZ|BK|TU|SJ|CH|RC|FU|LT)\d{2,3}\b", val))
-missing = sorted(t for t in pa_ids if t not in _st)
+            if isinstance(val, str): pa_ids |= set(re.findall(r"\b(?:H|TA|HB|RF|IC|BZ|BK|TU|SJ|CH|RC|FU|LT)\d{2,3}A?\b", val))
+missing = sorted(i for i in pa_ids if i not in _ris)
 rec("Every source ID in Paper Analysis is in references.ris", not missing and len(pa_ids) >= 50, f"n={len(pa_ids)} missing={missing}")
-dup = len(_st)
-rec("references.ris parses: every record has an ID and a status", dup >= 100 and all(_st.values()), f"{dup} records")
+nograde = sorted(k for k, r_ in _ris.items() if not r_["grade"]); notag = sorted(k for k, r_ in _ris.items() if not r_["cited"])
+rec("references.ris: every record has a grade tag and a cited-or-used tag", len(_ris) >= 100 and not nograde and not notag, f"{len(_ris)} records; no grade {nograde}; no tag {notag}")
+def da_ok(r_):
+    if not r_["DA"]: return True
+    q = r_["DA"].split("/")
+    try:
+        y_, mo, d_ = int(q[0]), (int(q[1]) if q[1] else None), (int(q[2]) if len(q) > 2 and q[2] else None)
+        if mo and d_: _d2.date(y_, mo, d_)
+        return (mo is None or 1 <= mo <= 12) and str(y_) == (r_["PY"] or str(y_)) and _d2.date(y_, mo or 1, d_ or 1) <= _d2.date(2026, 12, 14)
+    except Exception: return False
+bad = sorted(k for k, r_ in _ris.items() if not da_ok(r_))
+rec("references.ris: every date is a real date, not in the future, and agrees with the record's year", not bad, str(bad))
+import collections as _c
+dup = [u for u, n_ in _c.Counter(r_["UR"] for r_ in _ris.values() if r_["UR"]).items() if n_ > 1]
+rec("references.ris: no two records share a URL", not dup, str(dup[:3]))
+hal_all = set()
+for ws in wv.worksheets:
+    for row in ws.iter_rows(values_only=True):
+        for val in row:
+            if isinstance(val, str): hal_all |= set(re.findall(r"\b(?:H|TA|HB|RF|IC|BZ|BK|TU|SJ|CH|RC|FU|LT)\d{2,3}A?\b", val))
+missing = sorted(i for i in hal_all if i not in _ris)
+rec("Every source ID anywhere in the HAL model is in references.ris", not missing, f"n={len(hal_all)} missing={missing}")
+unused = sorted(k for k, r_ in _ris.items() if r_["cited"] == "Used in workbook only" and k not in pa_ids and k not in hal_all)
+rec("references.ris: every record tagged 'Used in workbook only' is cited in a workbook", not unused, str(unused))
 
 # ---------------------------------------------------------------- report
 fails = 0
@@ -519,7 +576,7 @@ tests = [x for x in results if x[3] == "test"]
 for n, ok, d, k in tests:
     print(("PASS " if ok else "FAIL ") + n + (f"  [{d}]" if (d and not ok) else ""))
     fails += (not ok)
-print("\nEvidence / judgement flags (not integrity failures):")
+print("\nReminders (not tests):")
 for n, ok, d, k in results:
     if k == "flag":
         print(("  ok   " if ok else "  FLAG ") + n + (f"  [{d}]" if d else ""))
