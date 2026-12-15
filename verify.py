@@ -534,6 +534,8 @@ due = min(99, round((_d2.date(2026, 12, 7) - _d2.date(2023, 4, 15)).days / 365.2
 rec("Paper Analysis: Engines tab gives 58 engines due and a realised rate of 8.8 a year", EN["C10"].value == due == 58 and abs(EN["C11"].value - rr) < 1e-9 and round(rr, 1) == 8.8, f"{EN['C10'].value} / {EN['C11'].value:.3f}")
 rec("Paper Analysis: HAL cash input I12 equals the HAL model balance sheet (cash plus bank balances, 31 Mar 2026)", abs(inp["I12"] - CASH(acols[-1])) < 0.01, f"{inp['I12']}")
 plan = [float(v("Sensitivities", f"{c}98")) for c in "BCDEFGHIJKLMN"]
+rec("HAL model: late-delivery damages printed in the paper (Rs 722 crore charged in 2025-26, Rs 1,814 crore provision, Rs 1,927 crore Mk1A exposure)",
+    round(v("Sensitivities", "B65")) == 722 and round(v("Sensitivities", "B64")) == 1814 and round(v("Sensitivities", "B94")) == 1927, f"{v('Sensitivities','B65')} / {v('Sensitivities','B64')} / {v('Sensitivities','B94')}")
 rec("Figure 1 series are in cells: capacity plan reaches 180 in FY34, contract schedule 51 by FY27 and 180 by FY34, projection 99 by FY36",
     plan[10] == 180 and plan[9] < 180 and v("Sensitivities", "E78") == 51 and v("Sensitivities", "L78") == 180 and v("Sensitivities", "N73") == 99, f"{plan}")
 
