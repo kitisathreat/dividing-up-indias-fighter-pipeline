@@ -533,6 +533,31 @@ gaps = {r: round(e[0] - e[1], 2) for r, e in exp_s.items()}
 rec("Paper Analysis: sensitivity gaps as printed in the paper (2.38; without India -0.18; Sweden out 3.35 and 0.96; Brazil recoded 2.79 and -0.84; HJT-36 added 1.655, printed 1.7)",
     (gaps[4], gaps[6], gaps[7], gaps[8], gaps[9], gaps[10], round(exp_s[11][0] - exp_s[11][1] + 1e-9, 1)) == (2.38, -0.18, 3.35, 0.96, 2.79, -0.84, 1.7), str(gaps))
 rec("Paper Analysis: HJT-36 lower bound of 7.3 years recomputes from the CAG dates", abs(SN["C14"].value - round((_d2.date(2014, 7, 1) - _d2.date(2007, 3, 31)).days / 365.25, 1)) < 1e-9 and hjt == SN["C14"].value)
+# ---- sensitivity checks added in v11 (S08 to S12, Sensitivity rows 20 to 34)
+br33 = round(2033.95 - float(E["F4"].value), 1)              # Brazil against its planned 2033 completion, year-end under Evidence A28
+sp33 = [br33 if v_ == br else v_ for v_ in sp]; sp33_noin = [br33 if v_ == br else v_ for v_ in sp_noin]
+s08 = (st.mean(sp33), st.mean(al)); s09 = (st.mean(sp33_noin), st.mean(al_noin))
+ada = [L["LCA Tejas (development)"], L["Tejas Mk1 (IOC-20 series)"], L["Tejas Mk1A (83)"]]; hal = [L["HTT-40"], hjt]
+s10 = (st.mean(ada), st.mean(hal))
+bad = [(r, e) for r, e in {20: s08, 21: s09, 22: s10}.items()
+       if abs(SN[f"C{r}"].value - e[0]) > 1e-9 or abs(SN[f"D{r}"].value - e[1]) > 1e-9 or abs(SN[f"E{r}"].value - (e[0] - e[1])) > 1e-9]
+rec("Paper Analysis: S08 to S10 recompute (Brazil to 2033: gap 3.78 full panel, 3.32 without India; HAL-built: ADA-designed 5.53, HAL-designed 4.15)",
+    not bad and br33 == SN["C31"].value == 9.0 and round(s08[0] - s08[1], 1) == 3.8 and round(s09[0] - s09[1], 1) == 3.3
+    and round(s10[0], 1) == 5.5 and abs(s10[1] - 4.15) < 1e-9, str(bad[:2]))
+half = float(SN["C32"].value)
+s11c, s11d = half + (1 - half) * s, m + (1 - m) * s
+s11b = p * (1 + half * x) - (p + m * ov)
+s12 = m + (1 - m) * (t + (1 - t) * s); fall12 = (exp["C8"] - s12) * 100
+ok11 = half == 0.5 and abs(SN["C25"].value - s11c) < 1e-9 and abs(SN["D25"].value - s11d) < 1e-9 and abs(SN["H25"].value - s11b) < 1e-6 \
+    and round((s11c - s11d) * 100) == 14 and round(s11b) == 795
+ok12 = abs(SN["C26"].value - s12) < 1e-9 and abs(SN["G26"].value - fall12) < 1e-9 and round(s12 * 100) == 58 and round(fall12) == 28 \
+    and round(fall12 / -exp["B21"], 1) == 1.7 and round(fall12 / ((1 - exp["C8"]) * 100), 2) == 1.95
+rec("Paper Analysis: S11 (C at one half against D at one third: 14 points, Rs 795 crore) and S12 (C with immediate tax relief: 58%, a fall of 28 points, 1.7 to 1.95 times A -> B) recompute",
+    ok11 and ok12, f"S11 {s11c:.4f}/{s11d:.4f}/{s11b:.1f}  S12 {s12:.4f}/{fall12:.2f}")
+rec("Paper Analysis: S11 and S12 compare against the right base cells (S11: D's share and bill, HeadToHead E8 and E10; S12: B's share and the unchanged bill, C8 and C10/D10)",
+    abs(SN["D25"].value - HH["E8"].value) < 1e-12 and abs(SN["F25"].value - HH["E10"].value) < 1e-9 and abs(SN["D26"].value - HH["C8"].value) < 1e-12
+    and abs(SN["E26"].value - HH["D10"].value) < 1e-9 and abs(SN["F26"].value - HH["C10"].value) < 1e-9 and SN["H26"].value == 0)
+rec("Paper Analysis: Sensitivity check cell C34 for S08 to S12 is TRUE and feeds Checks C09", SN["C34"].value is True and CK["D13"].value is True)
 due = min(99, round((_d2.date(2026, 12, 7) - _d2.date(2023, 4, 15)).days / 365.25 * 16)); rr = 15 / ((_d2.date(2026, 12, 7) - _d2.date(2025, 3, 25)).days / 365.25)
 rec("Paper Analysis: Engines tab gives 58 engines due and a realised rate of 8.8 a year", EN["C10"].value == due == 58 and abs(EN["C11"].value - rr) < 1e-9 and round(rr, 1) == 8.8, f"{EN['C10'].value} / {EN['C11'].value:.3f}")
 rec("Paper Analysis: HAL cash input I12 equals the HAL model balance sheet (cash plus bank balances, 31 Mar 2026)", abs(inp["I12"] - CASH(acols[-1])) < 0.01, f"{inp['I12']}")
