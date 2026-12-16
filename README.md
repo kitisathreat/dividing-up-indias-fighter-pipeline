@@ -34,7 +34,7 @@ python3 verify.py
 python3 figures.py
 ```
 
-On 14 December 2026 `verify.py` printed "68 PASS, 0 FAIL of 68 integrity tests". The script does not read the paper. It checks the workbooks and the source file, and the table below ties each figure in the paper to its cell. The script reads cached formula values. If you edit a workbook, recalculate it in Excel or LibreOffice before you run it.
+On 15 December 2026 `verify.py` printed "72 PASS, 0 FAIL of 72 integrity tests". The script does not read the paper. It checks the workbooks and the source file, and the table below ties each figure in the paper to its cell. The script reads cached formula values. If you edit a workbook, recalculate it in Excel or LibreOffice before you run it.
 
 The output ends with a short "Reminders (not tests)" section. These lines are not failures. "ok" marks a known gap that is within tolerance. "FLAG" marks an evidence date that should be checked again later, such as the Mk1A deliveries due by 31 March 2027.
 
@@ -70,6 +70,10 @@ PA is the Paper Analysis workbook and HAL the HAL Financial Model. Percentages a
 | Sweden's Gripen E/F left out: aligned 0.53, gap 3.3, and without India 0.44 and 1.0 | PA, Sensitivity D7, E7, D8 and E8 |
 | Brazil's Gripen E/F coded aligned: split 4.35, aligned 1.56, gap 2.8, and without India 0.8, 1.64 and −0.8 | PA, Sensitivity C9, D9, E9, C10, D10 and E10 |
 | HJT-36 added at 7.3 years: aligned 2.225, gap 1.655 (printed 1.7) | PA, Sensitivity C14, D11 and E11 |
+| Brazil's Gripen E/F measured against its planned 2033 completion (9.0 years late): split 5.28, gap 3.78 (printed 3.8), and without India 4.90 and 3.32 (printed 3.3) | PA, Sensitivity C20, E20, C21 and E21 (S08, S09); inputs C30 and C31 |
+| HAL-built programmes by designer: ADA-designed 5.53 years late (printed 5.5), HAL-designed 4.15 (printed 4.2) | PA, Sensitivity C22 and D22 (S10) |
+| Configuration C with the Ministry accepting one half, against D at one third: 14 points and Rs 795 crore | PA, Sensitivity G25, E25 and F25 (S11); input C32 |
+| Configuration C with immediate tax relief: 58 percent, fall from B of 28 points | PA, Sensitivity C26 and G26 (S12) |
 | Each programme's years late (Table A1) | PA, Evidence I4 to I15 |
 | Cost growth: LCA 75 percent, T129 19 percent, Gripen E/F 2 percent, KF-21 −5 percent | PA, Evidence J6, J5, J4 and J11 |
 | Split mean cost growth without the LCA: about 10 percent | PA, Evidence I26 (10.2 percent) |
