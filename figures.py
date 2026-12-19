@@ -37,7 +37,7 @@ plt.tight_layout(); plt.subplots_adjust(right=0.76); plt.savefig(os.path.join(HE
 # ---- Figure 2: four configurations (Paper Analysis, HeadToHead, Evidence and Sensitivity tabs)
 H, E, S = pa["HeadToHead"], pa["Evidence"], pa["Sensitivity"]
 cols = [v(0.0), v(0.3), v(0.55), v(0.8)]
-labels = ["A. Status quo", "B. Finance-first\n(HAL, fixed price)", "C. Risk-first\n(modelled at fixed price)", "D. Delay-first\n(private designer-builder)"]
+labels = ["A. Status quo", "B. Finance-first\n(HAL, fixed price)", "C. Risk-first\n(modeled at fixed price)", "D. Delay-first\n(private designer-builder)"]
 risk = [H[f"{c}8"].value * 100 for c in "BCDE"]          # A includes the illustrative fee (Inputs I16)
 cost = [H[f"{c}10"].value for c in "BCDE"]; over = H["B7"].value
 fig = plt.figure(figsize=(8.6, 8.4)); gs = fig.add_gridspec(2, 2, height_ratios=[1.25, 1], hspace=0.55, wspace=0.08)
@@ -63,10 +63,10 @@ for grp, yy, mean, wo in (("SPLIT", 1, S["C4"].value, S["C6"].value), ("ALIGNED"
     a.plot([mean, mean], [yy - 0.3, yy + 0.3], color=v(0.6), lw=2.5); a.plot([wo, wo], [yy - 0.3, yy + 0.3], color=v(0.6), lw=1.5, ls=":")
     a.text(mean + 0.12, yy + 0.33, f"mean {mean:.2f}", ha="left", va="bottom", fontsize=11, color=v(0.45))
 a.set_yticks([1, 0]); a.set_yticklabels([f"Split (A–C)\nn = {E['I19'].value:.0f}", f"Aligned (D)\nn = {E['I22'].value:.0f}"], fontsize=11.5); a.set_ylim(-0.6, 1.7); a.set_xlim(-0.5, 9)
-a.set_xlabel("years late (below zero: ahead of plan)", fontsize=11.5); a.set_title("Delay: years late, by programme (panel data)", loc="left", fontsize=12.5)
-h = [Line2D([], [], marker="o", ls="", mfc=v(0.15), mec=v(0.15), label="Indian programme"), Line2D([], [], marker="o", ls="", mfc="white", mec=v(0.15), label="Other country"),
+a.set_xlabel("years late (below zero: ahead of plan)", fontsize=11.5); a.set_title("Delay: years late, by program (panel data)", loc="left", fontsize=12.5)
+h = [Line2D([], [], marker="o", ls="", mfc=v(0.15), mec=v(0.15), label="Indian program"), Line2D([], [], marker="o", ls="", mfc="white", mec=v(0.15), label="Other country"),
      Line2D([], [], marker="s", ls="", mfc="white", mec=v(0.15), label="Trainer or light attack"), Line2D([], [], marker=r"$\rightarrow$", ls="", color=v(0.15), markersize=10, label="Still running (lower bound)"),
-     Line2D([], [], ls=":", color=v(0.6), lw=1.5, label="Mean without Indian programmes")]
+     Line2D([], [], ls=":", color=v(0.6), lw=1.5, label="Mean without Indian programs")]
 fig.legend(handles=h, fontsize=11, frameon=False, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 0.0), columnspacing=1.2, handletextpad=0.4)
 fig.subplots_adjust(left=0.27, right=0.97, top=0.93, bottom=0.17); plt.savefig(os.path.join(HERE, "figures", "figure-2-four-configurations.png"), dpi=200)
 print("figures written")
