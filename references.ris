@@ -175,7 +175,7 @@ UR  - https://news.lockheedmartin.com/2006-02-22-First-T-50-Golden-Eagles-Delive
 M3  - Company document
 AB  - First two production T-50s delivered to the ROKAF in December 2005; eight to be delivered in 2006; KAI prime contractor, Lockheed Martin principal subcontractor.
 KW  - Verified
-KW  - Cited in paper
+KW  - Used in workbook only
 KW  - Topic: Comparative
 N1  - Source ID BK40. Grade: Verified.
 ER  - 
@@ -444,38 +444,6 @@ KW  - Topic: HAL
 N1  - Source ID H13. Grade: Secondary (do not cite for a claim).
 ER  - 
 
-TY  - NEWS
-ID  - H15
-AU  - Philip, Snehesh Alex
-TI  - Overheard in Aero India: IAF chief AP Singh says 'not confident of HAL, it's not in mission mode'
-T2  - ThePrint
-PY  - 2025
-DA  - 2025/02/11/
-UR  - https://theprint.in/defence/overheard-in-aero-india-iaf-chief-ap-singh-says-not-confident-of-hal-its-not-in-mission-mode/2489682/
-M3  - Press
-AB  - 'I am just not confident of HAL, which is a very wrong thing to happen'; 'HAL is just not in mission mode'; 11 Mk1A promised, none ready.
-KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
-KW  - Topic: HAL
-N1  - Source ID H15. Grade: Verified as reporting (attribute in the sentence).
-ER  - 
-
-TY  - NEWS
-ID  - H16
-AU  - Deshpande, Smruti
-TI  - IAF chief expresses frustration with sluggish pace of Tejas production. 'Tech delayed is tech denied'
-T2  - ThePrint
-PY  - 2025
-DA  - 2025/01/07/
-UR  - https://theprint.in/defence/iaf-chief-expresses-frustration-with-sluggish-pace-of-tejas-production-tech-delayed-is-tech-denied/2435334/
-M3  - Press
-AB  - Air Chief Marshal A.P. Singh at the Subroto Mukerjee Seminar.
-KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
-KW  - Topic: HAL
-N1  - Source ID H16. Grade: Verified as reporting (attribute in the sentence).
-ER  - 
-
 TY  - RPRT
 ID  - H30
 AU  - Press Information Bureau,
@@ -519,21 +487,6 @@ KW  - Secondary (do not cite for a claim)
 KW  - Used in workbook only
 KW  - Topic: HAL
 N1  - Source ID H33. Grade: Secondary (do not cite for a claim).
-ER  - 
-
-TY  - NEWS
-ID  - H35
-TI  - HAL out of AMCA program as a private company will be selected
-T2  - OpIndia
-PY  - 2026
-DA  - 2026/02//
-UR  - https://www.opindia.com/2026/02/hal-out-of-amca-program-private-player-to-build-5th-generation-stealth-fighters-for-the-first-time-read-which-companies-are-shortlisted-as-the-psu-denies-knowledge/
-M3  - News site
-AB  - HAL chairman D.K. Sunil on the EoI criteria: "The EoI says if a company's order book is three times its turnover, then it will get zero marks. In HAL's case, it is almost 8X." HAL told the stock exchanges it had received no official communication from DRDO and could not comment.
-KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
-KW  - Topic: HAL
-N1  - Source ID H35. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - RPRT
@@ -711,7 +664,7 @@ UR  - https://www.janes.com/osint-insights/defence-news/defence/hal-orders-addit
 M3  - Trade press
 AB  - 113 engines ordered 7 Nov 2025, delivery 2027-2032 (also IC14)
 KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
+KW  - Used in workbook only
 KW  - Topic: HAL
 N1  - Source ID H85. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
@@ -826,21 +779,6 @@ N1  - Source ID HB25. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
-ID  - HB26
-TI  - India's first indigenous HTT-40 trainer aircraft takes flight in Bengaluru eight years after prototype debut
-T2  - Deccan Herald
-PY  - 2025
-DA  - 2025/10/24/
-UR  - https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Findias-first-indigenous-htt-40-trainer-aircraft-takes-flight-in-bengaluru-eight-years-after-prototype-debut-3774222
-M3  - Press
-AB  - First series HTT-40 (TH-4001) flew; HAL had promised first aircraft by Sep 2025; Honeywell engine delay; second line at Nashik
-KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
-KW  - Topic: Schedule
-N1  - Source ID HB26. Grade: Verified as reporting (attribute in the sentence). The page shows no date. The article reports the flight as "on Friday", and 24 October 2025 is the inferred date, so the paper gives it as c. 24 October 2025.
-ER  - 
-
-TY  - NEWS
 ID  - HB27
 TI  - HTT-40 soars: India's indigenous trainer aircraft makes maiden flight
 T2  - India TV News
@@ -879,7 +817,7 @@ UR  - https://www.geaerospace.com/news/press-releases/defense-engines/hindustan-
 M3  - Company
 AB  - F404 contract date 19 Aug 2021, 99 engines + support, US$716m, all 99 to be delivered by 2029
 KW  - Verified
-KW  - Used in workbook only
+KW  - Cited in paper
 KW  - Topic: Schedule
 N1  - Source ID IC01. Grade: Verified.
 ER  - 
@@ -910,7 +848,7 @@ UR  - https://www.tribuneindia.com/news/india/tejas-hits-engine-supply-hurdle-je
 M3  - Press
 AB  - Contract 2021, $716m; supplies were to start Apr 2023 at 16/yr; Defence Secretary on GE revised timeline (from Mar 2025, 12 next year, 20 thereafter)
 KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
+KW  - Used in workbook only
 KW  - Topic: Schedule
 N1  - Source ID IC04. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
@@ -992,21 +930,6 @@ KW  - Topic: Schedule
 N1  - Source ID IC19. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
-TY  - RPRT
-ID  - IC37
-AU  - Press Information Bureau,
-TI  - Prime Minister & his Spanish counterpart jointly inaugurate TATA Aircraft Complex for manufacturing of C-295 aircraft in Vadodara
-PY  - 2024
-DA  - 2024/10/28/
-UR  - https://www.pib.gov.in/PressReleasePage.aspx?PRID=2068818&reg=3&lang=2
-M3  - Official
-AB  - FAL inaugurated 28 Oct 2024; 6 of 16 fly-away inducted; last fly-away by Aug 2025; first Made-in-India by Sep 2026; remaining by Aug 2031
-KW  - Verified
-KW  - Cited in paper
-KW  - Topic: Schedule
-N1  - Source ID IC37. Grade: Verified.
-ER  - 
-
 TY  - BOOK
 ID  - LT14
 AU  - Taylor, Mark Zachary
@@ -1044,28 +967,6 @@ KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
 N1  - Source ID LT15. Grade: Verified.
-ER  - 
-
-TY  - JOUR
-ID  - LT16
-AU  - Horowitz, Michael C.
-AU  - Pindyck, Shira
-TI  - What Is a Military Innovation and Why It Matters
-T2  - Journal of Strategic Studies
-VL  - 46
-IS  - 1
-SP  - 85
-EP  - 114
-PY  - 2023
-DO  - 10.1080/01402390.2022.2038572
-UR  - https://doi.org/10.1080/01402390.2022.2038572
-M3  - Scholarly article (course reading, Session 3)
-AB  - pp. 100-102: innovation process = invention, incubation, implementation (adoption throughout a military); does not ask which organisation designed or built the system
-KW  - Verified
-KW  - Cited in paper
-KW  - Topic: Literature (syllabus)
-KW  - Course reading
-N1  - Source ID LT16. Grade: Verified.
 ER  - 
 
 TY  - BOOK
@@ -1129,27 +1030,6 @@ KW  - Course reading
 N1  - Source ID LT21. Grade: Verified.
 ER  - 
 
-TY  - RPRT
-ID  - LT22
-AU  - Béraud-Sudreau, Lucie
-AU  - Liang, Xiao
-AU  - Wezeman, Siemon T.
-AU  - Sun, Ming
-TI  - Arms-Production Capabilities in the Indo-Pacific Region: Measuring Self-Reliance
-PB  - Stockholm International Peace Research Institute
-CY  - Stockholm
-PY  - 2022
-DO  - 10.55163/XGRE7769
-UR  - https://doi.org/10.55163/XGRE7769
-M3  - Research report (course reading, Session 5)
-AB  - p. 4: domestic production defined by where the design takes place (country); p. 44 (Table 15.2): HAL ninth in the Indo-Pacific, arms sales US$2,968m in 2020
-KW  - Verified
-KW  - Cited in paper
-KW  - Topic: Literature (syllabus)
-KW  - Course reading
-N1  - Source ID LT22. Grade: Verified.
-ER  - 
-
 TY  - CHAP
 ID  - LT23
 AU  - Cheung, Tai Ming
@@ -1210,26 +1090,6 @@ KW  - Cited in paper
 KW  - Topic: Literature (syllabus)
 KW  - Course reading
 N1  - Source ID LT25. Grade: Verified. Page 706 read in the course PDF on 14 December 2026. Page 698 is from the research journal and has not been re-read.
-ER  - 
-
-TY  - RPRT
-ID  - LT26
-AU  - Kerr, Paul K.
-AU  - Casey, Christopher A.
-TI  - The U.S. Export Control System and the Export Control Reform Act of 2018
-PB  - Congressional Research Service
-CY  - Washington, DC
-M1  - CRS Report R46814
-PY  - 2021
-DA  - 2021/06/07/
-UR  - https://crsreports.congress.gov/product/pdf/R/R46814
-M3  - Government report (course reading, Session 6)
-AB  - p. 13: ITAR requires approval for re-exports of end products containing US-origin defence articles regardless of share (no de minimis); p. 24: ECRA requires a majority of relevant agencies to approve licences for hot-section jet engine technology
-KW  - Verified
-KW  - Cited in paper
-KW  - Topic: Literature (syllabus)
-KW  - Course reading
-N1  - Source ID LT26. Grade: Verified.
 ER  - 
 
 TY  - JOUR
@@ -1317,21 +1177,6 @@ KW  - Course reading
 N1  - Source ID RC12. Grade: Verified. The paper cites p. 26.
 ER  - 
 
-TY  - NEWS
-ID  - RF09
-TI  - Govt clears project to develop AMCA 5th-generation stealth fighter
-T2  - Business Standard
-PY  - 2024
-DA  - 2024/03/07/
-UR  - https://business-standard.com/india-news/govt-clears-project-to-develop-amca-5th-generation-stealth-fighter-aircraft-124030701007_1.html
-M3  - Press
-AB  - CCS sanction of AMCA development (~Rs 15,000 cr), Mar 2024
-KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
-KW  - Topic: Pipeline authority
-N1  - Source ID RF09. Grade: Verified as reporting (attribute in the sentence).
-ER  - 
-
 TY  - RPRT
 ID  - RF22
 AU  - Defence Research and Development Organisation,
@@ -1374,20 +1219,6 @@ KW  - Verified
 KW  - Cited in paper
 KW  - Topic: Pipeline authority
 N1  - Source ID RF33. Grade: Verified.
-ER  - 
-
-TY  - RPRT
-ID  - RF40
-AU  - Directorate General of Aeronautical Quality Assurance,
-TI  - Quality Rating of Firms
-Y2  - 2026/12/11/
-UR  - https://dgaeroqa.gov.in/quality-rating-of-firms.htm
-M3  - Official
-AB  - QA model presented to MoD on 28 Jan 2016 (Secretary Defence Production in the chair); pilot approved in two HAL divisions (Aircraft Manufacturing Division, Nasik; MRO Helicopter Division, Bangalore) leading to self-certification; quality performance indicators developed by an HAL-DGAQA-IAF core team.
-KW  - Verified
-KW  - Cited in paper
-KW  - Topic: Pipeline authority
-N1  - Source ID RF40. Grade: Verified.
 ER  - 
 
 TY  - RPRT
@@ -1590,7 +1421,7 @@ UR  - https://overtdefense.com/2023/04/26/turkeys-jet-trainer-and-light-attack-a
 M3  - Press
 AB  - TAI launched Hürjet in 2017; 16 aircraft first stage; TuAF entry anticipated by 2025
 KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
+KW  - Used in workbook only
 KW  - Topic: Comparative
 N1  - Source ID SJ31. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
@@ -1728,37 +1559,6 @@ KW  - Verified as reporting (attribute in the sentence)
 KW  - Used in workbook only
 KW  - Topic: Schedule
 N1  - Source ID TA23. Grade: Verified as reporting (attribute in the sentence).
-ER  - 
-
-TY  - NEWS
-ID  - TA30
-TI  - Tejas MK-2 to fill capability void: IAF chief
-T2  - The Pioneer
-PY  - 2022
-DA  - 2022/09/02/
-UR  - https://www.dailypioneer.com/2022/india/tejas-mk-2-to-fill-capability-void--iaf-chief.html
-M3  - Press
-AB  - CCS sanctioned Rs 10,000 cr for Mk2; first flight in 2-3 years; series production from 2028.
-KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
-KW  - Topic: Schedule
-N1  - Source ID TA30. Grade: Verified as reporting (attribute in the sentence).
-ER  - 
-
-TY  - NEWS
-ID  - TA32
-AU  - M., Anantha Krishnan
-TI  - AMCA, India's first stealth fighter, likely to be airborne before 2025
-T2  - Onmanorama
-PY  - 2019
-DA  - 2019/02/19/
-UR  - https://www.onmanorama.com/news/india/2019/02/19/india-stealth-fighter-project-amca.amp.html
-M3  - Press
-AB  - AMCA feasibility from 2009 with Rs 90 cr; ~Rs 400 cr for detailed design phase; PDP ended 2017; 2019 target first flight 'before 2025'; CCS approval pending.
-KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
-KW  - Topic: Schedule
-N1  - Source ID TA32. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
 
 TY  - NEWS
@@ -1938,7 +1738,7 @@ UR  - https://www.ntv.com.tr/turkiye/hava-kuvvetlerine-teslim-edilecek-ilk-hurje
 M3  - Press
 AB  - First Hürjet for TuAF flew 30 Aug 2026 (18 min); 6 planned in first stage
 KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
+KW  - Used in workbook only
 KW  - Topic: Comparative
 N1  - Source ID TU31. Grade: Verified as reporting (attribute in the sentence).
 ER  - 
@@ -1981,7 +1781,83 @@ UR  - https://aeroseum.se/?p=15453
 M3  - Museum history page
 AB  - First flight of the first Gripen prototype, 39-1, on 9 December 1988.
 KW  - Verified as reporting (attribute in the sentence)
-KW  - Cited in paper
+KW  - Used in workbook only
 KW  - Topic: Sweden
 N1  - Source ID SJ04A. Grade: Verified as reporting (attribute in the sentence). Read on 14 December 2026. Aeroseum is the Swedish aviation museum at Gothenburg. Carries the first-flight date in the panel in place of SJ04, which is Secondary.
+ER  - 
+
+TY  - RPRT
+ID  - H97
+AU  - Standing Committee on Defence (18th Lok Sabha),
+TI  - Second Report: Demands for Grants (2024-25), Army, Navy, Air Force, Joint Staff and Ex-Servicemen Contributory Health Scheme
+PY  - 2024
+DA  - 2024/12/17/
+UR  - https://eparlib.nic.in/bitstream/123456789/2982217/1/18_Defence_2.pdf
+M3  - Government
+AB  - Pt. II, para. 17 (pp. 80-81): authorised strength 42 fighter squadrons, 31 active as on date. Pt. I, para. 2.22(a) (p. 30): Tejas Mk1A deliveries planned from February 2024, delayed.
+KW  - Verified
+KW  - Cited in paper
+KW  - Topic: Schedule
+N1  - Source ID H97. Grade: Verified. Added 19 December 2026 for v12. Presented to Lok Sabha 17 December 2024.
+ER  - 
+
+TY  - ELEC
+ID  - H98
+AU  - Press Information Bureau,
+TI  - Development of Kaveri Engine
+PY  - 2021
+DA  - 2021/11/29/
+UR  - https://pib.gov.in/PressReleasePage.aspx?PRID=1776092
+M3  - Government
+AB  - Written reply in the Rajya Sabha (Raksha Rajya Mantri Ajay Bhatt): CCS sanctioned the Kaveri project in 1989; the Tejas FOC configuration demands higher thrust, so the Kaveri in its present architecture cannot be integrated.
+KW  - Verified
+KW  - Cited in paper
+KW  - Topic: Schedule
+N1  - Source ID H98. Grade: Verified. Added 19 December 2026 for v12.
+ER  - 
+
+TY  - NEWS
+ID  - H99
+AU  - IANS,
+TI  - BEML, Bharat Forge and Data Patterns say no official communication received on AMCA bid outcome
+T2  - The Hans India
+PY  - 2026
+DA  - 2026/12/08/
+UR  - https://www.thehansindia.com/business/beml-bharat-forge-and-data-patterns-say-no-official-communication-received-on-amca-bid-outcome-lead-1149558
+M3  - Press
+AB  - Reports the three companies clarifications to BSE and NSE: commercial bids opened at ADA, Bengaluru, on 7 December 2026; no official communication of the outcome from ADA or the Ministry of Defence.
+KW  - Verified as reporting (attribute in the sentence)
+KW  - Cited in paper
+KW  - Topic: HAL
+N1  - Source ID H99. Grade: Verified as reporting (attribute in the sentence). Added 19 December 2026 for v12. The exchange filings themselves were not located.
+ER  - 
+
+TY  - ELEC
+ID  - H100
+AU  - Press Information Bureau,
+TI  - Defence Secretary presents report of the Empowered Committee to Raksha Mantri for Capability Enhancement of IAF
+PY  - 2025
+DA  - 2025/03/03/
+UR  - https://pib.gov.in/PressReleasePage.aspx?PRID=2107847
+M3  - Government
+AB  - Committee chaired by the Defence Secretary; key thrust areas and short-, medium- and long-term recommendations to reach the IAF capability enhancement goals; Aatmanirbharta in aerospace with the private sector complementing DPSUs and DRDO; time-bound follow-up directed.
+KW  - Verified
+KW  - Cited in paper
+KW  - Topic: Pipeline authority
+N1  - Source ID H100. Grade: Verified. Added 19 December 2026 for v12.
+ER  - 
+
+TY  - ELEC
+ID  - SJ32
+AU  - Regeringskansliet,
+TI  - Den första av 60 Jas 39 Gripen E har levererats till Försvarsmakten
+PY  - 2025
+DA  - 2025/10/21/
+UR  - https://www.regeringen.se/artiklar/2025/10/den-forsta-av-60-jas-39-gripen-e-har-levererats-till-forsvarsmakten/
+M3  - Government
+AB  - First JAS 39 Gripen E delivered to F 7 Såtenäs on 20 October 2025; 60 aircraft to be delivered through 2030.
+KW  - Verified
+KW  - Cited in paper
+KW  - Topic: Sweden
+N1  - Source ID SJ32. Grade: Verified. Added 19 December 2026 for v12. Read from the archived copy at arkiv.regeringen.se.
 ER  - 
